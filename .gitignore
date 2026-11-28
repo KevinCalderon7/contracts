@@ -1,0 +1,16 @@
+# Secrets
+.env
+
+# Python / uv
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Runtime output
+cache.sqlite
+logs/
+out/
+
+# OS
+.DS_Store

@@ -1,0 +1,26 @@
+[project]
+name = "afs-capture-agent"
+version = "0.1.0"
+description = "Multi-agent bid/no-bid assistant for SAM.gov opportunities"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "anthropic>=2.14.0",
+    "httpx>=0.29.0",
+    "mcp[cli]>=2.3.0",
+    "pydantic>=2.14.4",
+    "python-dotenv>=1.2.4",
+]
+
+[tool.uv]
+# Not an installable package: modules are run from the repo root with `python -m`.
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
