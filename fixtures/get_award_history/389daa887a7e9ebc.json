@@ -1,0 +1,216 @@
+{
+  "args": {
+    "agency": "Department of Veterans Affairs",
+    "limit": 10,
+    "naics": "541512",
+    "sort": "recent",
+    "years": 3
+  },
+  "recorded_at": 1795904459.2485929,
+  "response": {
+    "limit": 10,
+    "messages": [
+      "For searches, time period start and end dates are currently limited to an earliest date of 2007-10-01.  For data going back to 2000-10-01, use either the Custom Award Download feature on the website or one of our download or bulk_download API endpoints as listed on https://api.usaspending.gov/docs/endpoints. "
+    ],
+    "page_metadata": {
+      "hasNext": true,
+      "last_record_sort_value": "1793145600000",
+      "last_record_unique_id": 363758690,
+      "page": 1
+    },
+    "results": [
+      {
+        "Award Amount": 42058.0,
+        "Award ID": "36C25027P0047",
+        "Awarding Agency": "Department of Veterans Affairs",
+        "Awarding Sub Agency": "Department of Veterans Affairs",
+        "Contract Award Type": "PURCHASE ORDER",
+        "Description": "RALS POC MIDDLEWARE",
+        "End Date": "2027-12-31",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "ABBOTT RAPID DIAGNOSTICS INFORMATICS, INC",
+        "Start Date": "2027-01-01",
+        "agency_slug": "department-of-veterans-affairs",
+        "awarding_agency_id": 561,
+        "generated_internal_id": "CONT_AWD_36C25027P0047_3600_-NONE-_-NONE-",
+        "internal_id": 363576902
+      },
+      {
+        "Award Amount": 545508.58,
+        "Award ID": "36C79127N0006",
+        "Awarding Agency": "Department of Veterans Affairs",
+        "Awarding Sub Agency": "Department of Veterans Affairs",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "PERIPHERAL SUPPLIES FOR RPM-HT.",
+        "End Date": "2026-12-21",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "GOVCIO, LLC",
+        "Start Date": "2026-11-20",
+        "agency_slug": "department-of-veterans-affairs",
+        "awarding_agency_id": 561,
+        "generated_internal_id": "CONT_AWD_36C79127N0006_3600_36C10G24D0048_3600",
+        "internal_id": 364169824
+      },
+      {
+        "Award Amount": 58033.5,
+        "Award ID": "36C10G27N0017",
+        "Awarding Agency": "Department of Veterans Affairs",
+        "Awarding Sub Agency": "Department of Veterans Affairs",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "FY27 DIGICERT SSL CERTIFICATES ANNUAL RENEWAL BATCH 1 OF 4",
+        "End Date": "2027-11-15",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "GOVCIO, LLC",
+        "Start Date": "2026-11-16",
+        "agency_slug": "department-of-veterans-affairs",
+        "awarding_agency_id": 561,
+        "generated_internal_id": "CONT_AWD_36C10G27N0017_3600_36C10G24D0048_3600",
+        "internal_id": 364018349
+      },
+      {
+        "Award Amount": 20668.9,
+        "Award ID": "36C25027N0101",
+        "Awarding Agency": "Department of Veterans Affairs",
+        "Awarding Sub Agency": "Department of Veterans Affairs",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "TEVES SOFTWARE SUBSCRIPTION - CLEVELAND VAMC",
+        "End Date": "2027-11-04",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "GOVCIO, LLC",
+        "Start Date": "2026-11-05",
+        "agency_slug": "department-of-veterans-affairs",
+        "awarding_agency_id": 561,
+        "generated_internal_id": "CONT_AWD_36C25027N0101_3600_36C10G24D0048_3600",
+        "internal_id": 363884368
+      },
+      {
+        "Award Amount": 490849.76,
+        "Award ID": "36C79127N0005",
+        "Awarding Agency": "Department of Veterans Affairs",
+        "Awarding Sub Agency": "Department of Veterans Affairs",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "PERIPHERAL SUPPLIES FOR RPM-HT.",
+        "End Date": "2026-12-04",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "GOVCIO, LLC",
+        "Start Date": "2026-11-03",
+        "agency_slug": "department-of-veterans-affairs",
+        "awarding_agency_id": 561,
+        "generated_internal_id": "CONT_AWD_36C79127N0005_3600_36C10G24D0048_3600",
+        "internal_id": 363829679
+      },
+      {
+        "Award Amount": 76372.0,
+        "Award ID": "36C77627C0020",
+        "Awarding Agency": "Department of Veterans Affairs",
+        "Awarding Sub Agency": "Department of Veterans Affairs",
+        "Contract Award Type": "DEFINITIVE CONTRACT",
+        "Description": "EO 14398 CONTRACTOR SHALL FURNISH ALL LABOR, EQUIPMENT, MATERIAL, SUPERVISION, MAINTENANCE, AND OTHER NECESSARY ITEMS TO PERFORM ALL WORK IN ACCORDANCE WITH THE PROVIDED STATEMENT OF WORK, DRAWINGS TO COMPLETE EHRM JSA-FDSS SUPPORT UPGRADES.",
+        "End Date": "2027-04-15",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "COACTINT LLC",
+        "Start Date": "2026-11-02",
+        "agency_slug": "department-of-veterans-affairs",
+        "awarding_agency_id": 561,
+        "generated_internal_id": "CONT_AWD_36C77627C0020_3600_-NONE-_-NONE-",
+        "internal_id": 363793929
+      },
+      {
+        "Award Amount": 52841.0,
+        "Award ID": "36C26327P0057",
+        "Awarding Agency": "Department of Veterans Affairs",
+        "Awarding Sub Agency": "Department of Veterans Affairs",
+        "Contract Award Type": "PURCHASE ORDER",
+        "Description": "NURSE CALL SOFTWARE MAINTENANCE AGREEMENT - NWI",
+        "End Date": "2027-10-31",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "ELECTRONIC SOUND INC",
+        "Start Date": "2026-11-01",
+        "agency_slug": "department-of-veterans-affairs",
+        "awarding_agency_id": 561,
+        "generated_internal_id": "CONT_AWD_36C26327P0057_3600_-NONE-_-NONE-",
+        "internal_id": 363776540
+      },
+      {
+        "Award Amount": 25048.26,
+        "Award ID": "36C25927P0021",
+        "Awarding Agency": "Department of Veterans Affairs",
+        "Awarding Sub Agency": "Department of Veterans Affairs",
+        "Contract Award Type": "PURCHASE ORDER",
+        "Description": "EMERGENCY - INSTALL NEW INTERFACE BETWEEN INNOVIAN AND PHILLIPS",
+        "End Date": "2026-12-01",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "DRAEGER INC",
+        "Start Date": "2026-11-01",
+        "agency_slug": "department-of-veterans-affairs",
+        "awarding_agency_id": 561,
+        "generated_internal_id": "CONT_AWD_36C25927P0021_3600_-NONE-_-NONE-",
+        "internal_id": 363446255
+      },
+      {
+        "Award Amount": 54054.04,
+        "Award ID": "36C24W27N0001",
+        "Awarding Agency": "Department of Veterans Affairs",
+        "Awarding Sub Agency": "Department of Veterans Affairs",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "TELEHEALTH EQUIPMENT",
+        "End Date": "2027-01-08",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "GOVCIO, LLC",
+        "Start Date": "2026-10-29",
+        "agency_slug": "department-of-veterans-affairs",
+        "awarding_agency_id": 561,
+        "generated_internal_id": "CONT_AWD_36C24W27N0001_3600_36C10G24D0048_3600",
+        "internal_id": 363770866
+      },
+      {
+        "Award Amount": 17094.01,
+        "Award ID": "36C24W27P0001",
+        "Awarding Agency": "Department of Veterans Affairs",
+        "Awarding Sub Agency": "Department of Veterans Affairs",
+        "Contract Award Type": "PURCHASE ORDER",
+        "Description": "STREAMCONNECT CONNECTIVITY & LICENSES",
+        "End Date": "2026-11-27",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "L1 ENTERPRISES INCORPORATED",
+        "Start Date": "2026-10-28",
+        "agency_slug": "department-of-veterans-affairs",
+        "awarding_agency_id": 561,
+        "generated_internal_id": "CONT_AWD_36C24W27P0001_3600_-NONE-_-NONE-",
+        "internal_id": 363758690
+      }
+    ],
+    "spending_level": "awards"
+  },
+  "tool": "get_award_history"
+}
