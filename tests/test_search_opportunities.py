@@ -125,9 +125,21 @@ def test_bad_args_explain_the_fix(args, msg):
         call(args)
 
 
+@pytest.mark.parametrize("naics", ["541512", "541511", "541519"])
+def test_offline_fixtures_return_trimmed_opportunities_with_ids(naics):
+    out = call({"naics": naics})
+    assert out["source"] == "SAM.gov"
+    assert len(out["opportunities"]) == 25 and out["has_more"] is True
+    for o in out["opportunities"]:
+        assert o["id"] and o["id"] in o["url"]
+        assert o["naics"] == naics
+    assert "hint" not in out
+
+
 def test_offline_miss_tells_model_what_to_do():
-    with pytest.raises(ToolError, match="OFFLINE mode"):
+    with pytest.raises(ToolError, match="recorded args") as e:
         call({"naics": "999999"})
+    assert "541512" in str(e.value)
 
 
 def test_live_result_is_trimmed_and_cached(online, monkeypatch):
