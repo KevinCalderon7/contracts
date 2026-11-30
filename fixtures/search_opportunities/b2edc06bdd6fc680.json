@@ -1,0 +1,1652 @@
+{
+  "args": {
+    "keyword": null,
+    "limit": 25,
+    "naics": "541519",
+    "posted_within_days": 30
+  },
+  "recorded_at": 1796015086.1077535,
+  "response": {
+    "limit": 25,
+    "links": [
+      {
+        "href": "https://api.sam.gov/prod/opportunities/v2/search?postedFrom=10%2F31%2F2026&postedTo=11%2F30%2F2026&ncode=541519&limit=25&offset=0",
+        "rel": "self"
+      }
+    ],
+    "offset": 0,
+    "opportunitiesData": [
+      {
+        "active": "Yes",
+        "additionalInfoLink": null,
+        "archiveDate": "2026-12-12",
+        "archiveType": "auto15",
+        "award": {
+          "amount": "18065503.32",
+          "awardee": {
+            "location": {
+              "city": {
+                "code": "81072",
+                "name": "Vienna"
+              },
+              "country": {
+                "code": "USA",
+                "name": "UNITED STATES"
+              },
+              "state": {
+                "code": "VA",
+                "name": "Virginia"
+              },
+              "streetAddress": "1919 GALLOWS RD STE 610",
+              "streetAddress2": "",
+              "zip": "22182-4055"
+            },
+            "name": "NUAXIS LLC"
+          },
+          "date": "2026-11-27",
+          "number": "47QTCA24D008T"
+        },
+        "baseType": "Award Notice",
+        "classificationCode": "DE01",
+        "description": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=c55b3ecee6ce46f9b5440fc0cc4477eb",
+        "fullParentPathCode": "014.1436.140E01",
+        "fullParentPathName": "INTERIOR, DEPARTMENT OF THE.BUREAU OF SAFETY AND ENVIRONMENTAL ENFORCEMENT.ACQUISITION MANAGEMENT DIVISION",
+        "links": [
+          {
+            "href": "https://api.sam.gov/prod/opportunities/v2/search?noticeid=c55b3ecee6ce46f9b5440fc0cc4477eb&limit=1",
+            "rel": "self"
+          }
+        ],
+        "naicsCode": "541519",
+        "naicsCodes": [
+          "541519"
+        ],
+        "noticeId": "c55b3ecee6ce46f9b5440fc0cc4477eb",
+        "officeAddress": {
+          "city": "STERLING",
+          "countryCode": "USA",
+          "state": "VA",
+          "zipcode": "20166"
+        },
+        "organizationType": "OFFICE",
+        "placeOfPerformance": null,
+        "pointOfContact": [
+          {
+            "email": "caroline_laikin-credno@ios.doi.gov",
+            "fax": "504-736-2464",
+            "fullName": "Laikin, Caroline",
+            "phone": "7037871828",
+            "type": "primary"
+          }
+        ],
+        "postedDate": "2026-11-27",
+        "resourceLinks": null,
+        "responseDeadLine": null,
+        "solicitationNumber": "140E0126Q0044",
+        "title": "D--Mission and Enterprise Information Technology Core Services",
+        "type": "Award Notice",
+        "typeOfSetAside": null,
+        "typeOfSetAsideDescription": null,
+        "uiLink": "https://sam.gov/workspace/contract/opp/c55b3ecee6ce46f9b5440fc0cc4477eb/view"
+      },
+      {
+        "active": "Yes",
+        "additionalInfoLink": null,
+        "archiveDate": "2026-12-03",
+        "archiveType": "autocustom",
+        "award": {
+          "awardee": {}
+        },
+        "baseType": "Sources Sought",
+        "classificationCode": "DA10",
+        "description": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=8bf8f1cc17024c52b4b890b8a9a9d680",
+        "fullParentPathCode": "036.3600.36C10B",
+        "fullParentPathName": "VETERANS AFFAIRS, DEPARTMENT OF.VETERANS AFFAIRS, DEPARTMENT OF.TECHNOLOGY ACQUISITION CENTER NJ (36C10B)",
+        "links": [
+          {
+            "href": "https://api.sam.gov/prod/opportunities/v2/search?noticeid=8bf8f1cc17024c52b4b890b8a9a9d680&limit=1",
+            "rel": "self"
+          }
+        ],
+        "naicsCode": "541519",
+        "naicsCodes": [
+          "541519"
+        ],
+        "noticeId": "8bf8f1cc17024c52b4b890b8a9a9d680",
+        "officeAddress": {
+          "city": "EATONTOWN",
+          "countryCode": "USA",
+          "state": "NJ",
+          "zipcode": "07724"
+        },
+        "organizationType": "OFFICE",
+        "placeOfPerformance": {
+          "city": {},
+          "country": {},
+          "state": {},
+          "streetAddress": "",
+          "streetAddress2": "",
+          "zip": ""
+        },
+        "pointOfContact": [
+          {
+            "email": "Sherry.Cato@va.gov",
+            "fax": "",
+            "fullName": "Sherry Cato",
+            "phone": "848-377-5340",
+            "title": "Contract Specialist",
+            "type": "primary"
+          }
+        ],
+        "postedDate": "2026-11-27",
+        "resourceLinks": [
+          "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/0dcf7abf643546c6bcbcb4e7033ae52e/download",
+          "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/197559e9e648411194071b3c06b2ac04/download",
+          "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/5bd05bf7a347445fa6f5da6277fe70e6/download",
+          "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/5d08f35d61c3462f8250ba575fa8668e/download",
+          "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/6f52e14f0b9e47eea376e47e1cd72114/download",
+          "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/8baca6179e324dfb9e6248d81a3e2e7a/download",
+          "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/8bd72c1490f74f52b5c8c202131d6128/download",
+          "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/adc2b85b98e647d0b8dc13f1115cde38/download",
+          "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/ae9cb38f957a4611a5b9dbde5bc1ee03/download",
+          "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/be08dc1927a343d28f7c19c871d5b0d3/download",
+          "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/c038a1642f344b64b140d5b20e77beea/download",
+          "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/e80d85d94ea142c1800c9c3d4c9d374d/download"
+        ],
+        "responseDeadLine": "2026-12-02T11:00:00-05:00",
+        "solicitationNumber": "36C10B27Q0010",
+        "title": "DA10--Enterprise Database Vulnerability Scanning Solution  Request For Information Amendment",
+        "type": "Sources Sought",
+        "typeOfSetAside": "",
+        "typeOfSetAsideDescription": null,
+        "uiLink": "https://sam.gov/workspace/contract/opp/8bf8f1cc17024c52b4b890b8a9a9d680/view"
+      },
+      {
+        "active": "Yes",
+        "additionalInfoLink": null,
+        "archiveDate": "2026-12-15",
+        "archiveType": "auto15",
+        "award": null,
+        "baseType": "Special Notice",
+        "classificationCode": null,
+        "description": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=44812431355e41a4ac8c4f8d3ef28524",
+        "fullParentPathCode": "017.1700.NAVSUP.NAVSUP OTHER HCA.BUMED.NAVY MEDICINE WEST.N32398",
+        "fullParentPathName": "DEPT OF DEFENSE.DEPT OF THE NAVY.NAVSUP.NAVSUP OTHER HCA.BUMED.NAVY MEDICINE WEST.NAVAL MEDICAL RESEARCH CENTER",
+        "links": [
+          {
+            "href": "https://api.sam.gov/prod/opportunities/v2/search?noticeid=44812431355e41a4ac8c4f8d3ef28524&limit=1",
+            "rel": "self"
+          }
+        ],
+        "naicsCode": "541519",
+        "naicsCodes": [
+          "541519"
+        ],
+        "noticeId": "44812431355e41a4ac8c4f8d3ef28524",
+        "officeAddress": {
+          "city": "SILVER SPRING",
+          "countryCode": "USA",
+          "state": "MD",
+          "zipcode": "20910-7500"
+        },
+        "organizationType": "OFFICE",
+        "placeOfPerformance": {
+          "city": {
+            "code": "72450",
+            "name": "Silver Spring"
+          },
+          "country": {
+            "code": "USA",
+            "name": "UNITED STATES"
+          },
+          "state": {
+            "code": "MD",
+            "name": "Maryland"
+          },
+          "zip": "20910"
+        },
+        "pointOfContact": [
+          {
+            "email": "nataki.s.johnson.civ@health.mil",
+            "fax": "",
+            "fullName": "Nataki JOHNSON",
+            "phone": "3013197303",
+            "type": "primary"
+          },
+          {
+            "email": "shamai.m.carter.civ@heatlh.mil",
+            "fax": "",
+            "fullName": "SHAMAI CARTER",
+            "phone": "",
+            "type": "secondary"
+          }
+        ],
+        "postedDate": "2026-11-27",
+        "resourceLinks": null,
+        "responseDeadLine": "2026-11-30T10:00:00-05:00",
+        "solicitationNumber": "N3239826Q7235",
+        "title": "Rubrik Warranty Services",
+        "type": "Special Notice",
+        "typeOfSetAside": "NONE",
+        "typeOfSetAsideDescription": "No Set aside used",
+        "uiLink": "https://sam.gov/workspace/contract/opp/44812431355e41a4ac8c4f8d3ef28524/view"
+      },
+      {
+        "active": "Yes",
+        "additionalInfoLink": null,
+        "archiveDate": "2026-12-01",
+        "archiveType": "autocustom",
+        "award": null,
+        "baseType": "Special Notice",
+        "classificationCode": "7A21",
+        "description": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=ec92ea7b67ed4cc7af49b3ea8eb177a9",
+        "fullParentPathCode": "075.7571.7571TE",
+        "fullParentPathName": "HEALTH AND HUMAN SERVICES, DEPARTMENT OF.OFFICE OF THE ASSISTANT SECRETARY FOR FINANCIAL RESOURCES (ASFR).OMAS STRATEGIC BUYING CENTER - INFORMATION TECHNOLOGY",
+        "links": [
+          {
+            "href": "https://api.sam.gov/prod/opportunities/v2/search?noticeid=ec92ea7b67ed4cc7af49b3ea8eb177a9&limit=1",
+            "rel": "self"
+          }
+        ],
+        "naicsCode": "541519",
+        "naicsCodes": [
+          "541519"
+        ],
+        "noticeId": "ec92ea7b67ed4cc7af49b3ea8eb177a9",
+        "officeAddress": {
+          "city": "Rockville",
+          "countryCode": "USA",
+          "state": "MD",
+          "zipcode": "20857"
+        },
+        "organizationType": "OFFICE",
+        "placeOfPerformance": {
+          "city": {
+            "code": "67675",
+            "name": "Rockville"
+          },
+          "country": {
+            "code": "USA",
+            "name": "UNITED STATES"
+          },
+          "state": {
+            "code": "MD",
+            "name": "Maryland"
+          },
+          "zip": "20852"
+        },
+        "pointOfContact": [
+          {
+            "email": "emria.briscoe@hhs.gov",
+            "fax": "",
+            "fullName": "Em'Ria Briscoe",
+            "phone": "3013483512",
+            "type": "primary"
+          }
+        ],
+        "postedDate": "2026-11-25",
+        "resourceLinks": null,
+        "responseDeadLine": "2026-11-30T10:00:00-05:00",
+        "solicitationNumber": null,
+        "title": "GovDelivery Services",
+        "type": "Special Notice",
+        "typeOfSetAside": "NONE",
+        "typeOfSetAsideDescription": "No Set aside used",
+        "uiLink": "https://sam.gov/workspace/contract/opp/ec92ea7b67ed4cc7af49b3ea8eb177a9/view"
+      },
+      {
+        "active": "Yes",
+        "additionalInfoLink": null,
+        "archiveDate": "2031-11-24",
+        "archiveType": "autocustom",
+        "award": {
+          "amount": "475000",
+          "awardee": {
+            "location": {
+              "city": {
+                "code": "79875",
+                "name": "Upper Marlboro"
+              },
+              "country": {
+                "code": "USA",
+                "name": "UNITED STATES"
+              },
+              "state": {
+                "code": "MD",
+                "name": "Maryland"
+              },
+              "zip": "20774"
+            },
+            "name": "ANIVAS TECH LLC"
+          },
+          "date": "2026-11-25",
+          "number": "47QTCA27D02TC"
+        },
+        "baseType": "Combined Synopsis/Solicitation",
+        "classificationCode": "99",
+        "description": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=df1c41936e8346f78efbedcf36665d41",
+        "fullParentPathCode": "047.4732.47QSMA",
+        "fullParentPathName": "GENERAL SERVICES ADMINISTRATION.FEDERAL ACQUISITION SERVICE.GSA/FAS FURNITURE SYSTEMS MGT DIV",
+        "links": [
+          {
+            "href": "https://api.sam.gov/prod/opportunities/v2/search?noticeid=df1c41936e8346f78efbedcf36665d41&limit=1",
+            "rel": "self"
+          }
+        ],
+        "naicsCode": "541519",
+        "naicsCodes": [
+          "541519"
+        ],
+        "noticeId": "df1c41936e8346f78efbedcf36665d41",
+        "officeAddress": {
+          "city": "PHILADELPHIA",
+          "countryCode": "USA",
+          "state": "PA",
+          "zipcode": "19107"
+        },
+        "organizationType": "OFFICE",
+        "placeOfPerformance": null,
+        "pointOfContact": [
+          {
+            "fullName": "Isabella Osborne 404-216-8946  ; Danelle Howell-vaughn 202-748-7970 ",
+            "type": "primary"
+          }
+        ],
+        "postedDate": "2026-11-25",
+        "resourceLinks": null,
+        "responseDeadLine": "2026-11-25T11:12:13-05:00",
+        "solicitationNumber": "47QSMD20R0001",
+        "title": "Multiple Award Schedule",
+        "type": "Award Notice",
+        "typeOfSetAside": null,
+        "typeOfSetAsideDescription": null,
+        "uiLink": "https://sam.gov/workspace/contract/opp/df1c41936e8346f78efbedcf36665d41/view"
+      },
+      {
+        "active": "Yes",
+        "additionalInfoLink": null,
+        "archiveDate": "2026-12-22",
+        "archiveType": "auto15",
+        "award": null,
+        "baseType": "Solicitation",
+        "classificationCode": "DA01",
+        "description": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=b1dc0f7d1e2f4525a271f894957de949",
+        "fullParentPathCode": "097.97AK.HC1084",
+        "fullParentPathName": "DEPT OF DEFENSE.DEFENSE INFORMATION SYSTEMS AGENCY (DISA).IT CONTRACTING DIVISION - PL84",
+        "links": [
+          {
+            "href": "https://api.sam.gov/prod/opportunities/v2/search?noticeid=b1dc0f7d1e2f4525a271f894957de949&limit=1",
+            "rel": "self"
+          }
+        ],
+        "naicsCode": "541519",
+        "naicsCodes": [
+          "541519"
+        ],
+        "noticeId": "b1dc0f7d1e2f4525a271f894957de949",
+        "officeAddress": {
+          "city": "SCOTT AFB",
+          "countryCode": "USA",
+          "state": "IL",
+          "zipcode": "62225-5406"
+        },
+        "organizationType": "OFFICE",
+        "placeOfPerformance": {
+          "city": {
+            "code": "0",
+            "name": "0"
+          },
+          "country": {
+            "code": "USA",
+            "name": "UNITED STATES"
+          },
+          "state": {
+            "code": "MD",
+            "name": "Maryland"
+          }
+        },
+        "pointOfContact": [
+          {
+            "email": "disa.scott.ditco.mbx.ps84-other-transaction-authority@mail.mil",
+            "fullName": "DITCO OTA Mailbox",
+            "type": "primary"
+          }
+        ],
+        "postedDate": "2026-11-25",
+        "resourceLinks": [
+          "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/60f7ed1052224b239db444a657e07b06/download",
+          "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/a16b253bdf4048a18464ef36a2583c0b/download",
+          "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/cc9d0a4e1b194040b6c0225a7087951c/download",
+          "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/e682e620fd8f4b248ed690ce3399a9e6/download",
+          "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/ff67efcc89e64f4e812b2a0ebefba021/download"
+        ],
+        "responseDeadLine": "2026-12-07T12:00:00-06:00",
+        "solicitationNumber": "DISA-OTA-27-R-ICAM",
+        "title": "Area of Interest (AOI) for Next Generation Enterprise Identity, Credential, and Access Management (E-ICAM) Prototype Other Transaction (OT)",
+        "type": "Solicitation",
+        "typeOfSetAside": null,
+        "typeOfSetAsideDescription": null,
+        "uiLink": "https://sam.gov/workspace/contract/opp/b1dc0f7d1e2f4525a271f894957de949/view"
+      },
+      {
+        "active": "Yes",
+        "additionalInfoLink": null,
+        "archiveDate": "2027-11-25",
+        "archiveType": "autocustom",
+        "award": null,
+        "baseType": "Solicitation",
+        "classificationCode": "H999",
+        "description": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=ad470dadb4fc4cd397aa7ea9f83ab393",
+        "fullParentPathCode": "021.2100.USACE.NAD.NAN.W912DS",
+        "fullParentPathName": "DEPT OF DEFENSE.DEPT OF THE ARMY.US ARMY CORPS OF ENGINEERS.ENGINEER DIVISION NORTH ATLANTIC.ENDIST NEW YORK.W2SD ENDIST NEW YORK",
+        "links": [
+          {
+            "href": "https://api.sam.gov/prod/opportunities/v2/search?noticeid=ad470dadb4fc4cd397aa7ea9f83ab393&limit=1",
+            "rel": "self"
+          }
+        ],
+        "naicsCode": "541519",
+        "naicsCodes": [
+          "541519"
+        ],
+        "noticeId": "ad470dadb4fc4cd397aa7ea9f83ab393",
+        "officeAddress": {
+          "city": "NEW YORK",
+          "countryCode": "USA",
+          "state": "NY",
+          "zipcode": "10278-0004"
+        },
+        "organizationType": "OFFICE",
+        "placeOfPerformance": {
+          "streetAddress": "",
+          "zip": ""
+        },
+        "pointOfContact": [
+          {
+            "email": "Denisse.M.Soto@usace.army.mil",
+            "fax": "",
+            "fullName": "Denisse Soto",
+            "phone": "917-790-8177",
+            "type": "primary"
+          }
+        ],
+        "postedDate": "2026-11-25",
+        "resourceLinks": null,
+        "responseDeadLine": "2026-12-08T14:00:00-05:00",
+        "solicitationNumber": "W912DS27BA003",
+        "title": "Solicitation for IDIQ Contract for Biology Testing of DM",
+        "type": "Solicitation",
+        "typeOfSetAside": null,
+        "typeOfSetAsideDescription": null,
+        "uiLink": "https://sam.gov/workspace/contract/opp/ad470dadb4fc4cd397aa7ea9f83ab393/view"
+      },
+      {
+        "active": "Yes",
+        "additionalInfoLink": null,
+        "archiveDate": "2026-12-19",
+        "archiveType": "auto15",
+        "award": null,
+        "baseType": "Sources Sought",
+        "classificationCode": "DD01",
+        "description": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=a6ddec3385a54a7b8373f35f08d23f37",
+        "fullParentPathCode": "014.1450.140A16",
+        "fullParentPathName": "INTERIOR, DEPARTMENT OF THE.BUREAU OF INDIAN AFFAIRS.BUREAU OF INDIAN AFFAIRS",
+        "links": [
+          {
+            "href": "https://api.sam.gov/prod/opportunities/v2/search?noticeid=a6ddec3385a54a7b8373f35f08d23f37&limit=1",
+            "rel": "self"
+          }
+        ],
+        "naicsCode": "541519",
+        "naicsCodes": [
+          "541519"
+        ],
+        "noticeId": "a6ddec3385a54a7b8373f35f08d23f37",
+        "officeAddress": {
+          "city": "RESTON",
+          "countryCode": "USA",
+          "state": "VA",
+          "zipcode": "20192"
+        },
+        "organizationType": "OFFICE",
+        "placeOfPerformance": {
+          "city": {},
+          "country": {},
+          "state": {},
+          "streetAddress": "",
+          "streetAddress2": "",
+          "zip": ""
+        },
+        "pointOfContact": [
+          {
+            "email": "jeffrey.shaffer@bia.gov",
+            "fax": "",
+            "fullName": "Shaffer, Jeffrey",
+            "phone": "0000000000",
+            "type": "primary"
+          }
+        ],
+        "postedDate": "2026-11-25",
+        "resourceLinks": [
+          "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/638f391155be4102b3a5791a43368f0f/download"
+        ],
+        "responseDeadLine": "2026-12-04T17:00:00-05:00",
+        "solicitationNumber": "DOIASAM270018",
+        "title": "D--Rapid Deployment, Operations & Sustainment Support",
+        "type": "Sources Sought",
+        "typeOfSetAside": "",
+        "typeOfSetAsideDescription": null,
+        "uiLink": "https://sam.gov/workspace/contract/opp/a6ddec3385a54a7b8373f35f08d23f37/view"
+      },
+      {
+        "active": "Yes",
+        "additionalInfoLink": null,
+        "archiveDate": "2026-12-02",
+        "archiveType": "autocustom",
+        "award": null,
+        "baseType": "Combined Synopsis/Solicitation",
+        "classificationCode": "7B20",
+        "description": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=a1188367f9664459a43ab162af2d1fd0",
+        "fullParentPathCode": "017.1700.ONR.ONR NRL.N00173",
+        "fullParentPathName": "DEPT OF DEFENSE.DEPT OF THE NAVY.ONR.ONR NRL.NAVAL RESEARCH LABORATORY",
+        "links": [
+          {
+            "href": "https://api.sam.gov/prod/opportunities/v2/search?noticeid=a1188367f9664459a43ab162af2d1fd0&limit=1",
+            "rel": "self"
+          }
+        ],
+        "naicsCode": "541519",
+        "naicsCodes": [
+          "541519"
+        ],
+        "noticeId": "a1188367f9664459a43ab162af2d1fd0",
+        "officeAddress": {
+          "city": "WASHINGTON",
+          "countryCode": "USA",
+          "state": "DC",
+          "zipcode": "20375-5328"
+        },
+        "organizationType": "OFFICE",
+        "placeOfPerformance": {
+          "city": {
+            "code": "50000",
+            "name": "Washington"
+          },
+          "country": {
+            "code": "USA",
+            "name": "UNITED STATES"
+          },
+          "state": {
+            "code": "DC",
+            "name": "District of Columbia"
+          },
+          "zip": "20375"
+        },
+        "pointOfContact": [
+          {
+            "email": "yina.brooks.civ@us.navy.mil",
+            "fax": "",
+            "fullName": "Yina Brooks",
+            "phone": "",
+            "type": "primary"
+          }
+        ],
+        "postedDate": "2026-11-25",
+        "resourceLinks": [
+          "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/d6971cb637e54889beaedbd9d2b164a9/download"
+        ],
+        "responseDeadLine": "2026-12-02T11:00:00-05:00",
+        "solicitationNumber": "N0017327Q5806",
+        "title": "Dell Computer, Laptops, Server",
+        "type": "Combined Synopsis/Solicitation",
+        "typeOfSetAside": "NONE",
+        "typeOfSetAsideDescription": "No Set aside used",
+        "uiLink": "https://sam.gov/workspace/contract/opp/a1188367f9664459a43ab162af2d1fd0/view"
+      },
+      {
+        "active": "Yes",
+        "additionalInfoLink": null,
+        "archiveDate": "2027-01-04",
+        "archiveType": "auto15",
+        "award": null,
+        "baseType": "Special Notice",
+        "classificationCode": "DA10",
+        "description": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=643c2b54f36249989b91e821eb704344",
+        "fullParentPathCode": "047.4732.47QFA0",
+        "fullParentPathName": "GENERAL SERVICES ADMINISTRATION.FEDERAL ACQUISITION SERVICE.GSA FAS AAS OSO (QFA)",
+        "links": [
+          {
+            "href": "https://api.sam.gov/prod/opportunities/v2/search?noticeid=643c2b54f36249989b91e821eb704344&limit=1",
+            "rel": "self"
+          }
+        ],
+        "naicsCode": "541519",
+        "naicsCodes": [
+          "541519"
+        ],
+        "noticeId": "643c2b54f36249989b91e821eb704344",
+        "officeAddress": {
+          "city": "Washington",
+          "countryCode": "USA",
+          "state": "DC",
+          "zipcode": "20405"
+        },
+        "organizationType": "OFFICE",
+        "placeOfPerformance": {
+          "city": {
+            "code": "50000",
+            "name": "Washington"
+          },
+          "country": {
+            "code": "USA",
+            "name": "UNITED STATES"
+          },
+          "state": {
+            "code": "DC",
+            "name": "District of Columbia"
+          },
+          "zip": "20415"
+        },
+        "pointOfContact": [
+          {
+            "email": "steven.nerenberg@gsa.gov",
+            "fax": "",
+            "fullName": "Steven Nerenberg",
+            "phone": "",
+            "type": "primary"
+          },
+          {
+            "email": "michael.levy@gsa.gov",
+            "fax": "",
+            "fullName": "Mike Levy",
+            "phone": "",
+            "type": "secondary"
+          }
+        ],
+        "postedDate": "2026-11-25",
+        "resourceLinks": null,
+        "responseDeadLine": "2026-12-20T23:00:00-05:00",
+        "solicitationNumber": "47QFMA27Q0001",
+        "title": "OPM USA HIRE II Support Services - NOTICE OF ACQUISITION STRATEGY",
+        "type": "Presolicitation",
+        "typeOfSetAside": "NONE",
+        "typeOfSetAsideDescription": "No Set aside used",
+        "uiLink": "https://sam.gov/workspace/contract/opp/643c2b54f36249989b91e821eb704344/view"
+      },
+      {
+        "active": "Yes",
+        "additionalInfoLink": null,
+        "archiveDate": "2031-11-24",
+        "archiveType": "autocustom",
+        "award": {
+          "amount": "500000",
+          "awardee": {
+            "location": {
+              "city": {
+                "name": "CITY"
+              },
+              "country": {
+                "code": "USA",
+                "name": "UNITED STATES"
+              },
+              "state": {
+                "code": "OK",
+                "name": "Oklahoma"
+              },
+              "zip": "73139"
+            },
+            "name": "SJ INNOVATIONS LLC"
+          },
+          "date": "2026-11-25",
+          "number": "47QTCA27D02TB"
+        },
+        "baseType": "Combined Synopsis/Solicitation",
+        "classificationCode": "99",
+        "description": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=48152c0042f0444c90e6138708bee9b7",
+        "fullParentPathCode": "047.4732.47QSMA",
+        "fullParentPathName": "GENERAL SERVICES ADMINISTRATION.FEDERAL ACQUISITION SERVICE.GSA/FAS FURNITURE SYSTEMS MGT DIV",
+        "links": [
+          {
+            "href": "https://api.sam.gov/prod/opportunities/v2/search?noticeid=48152c0042f0444c90e6138708bee9b7&limit=1",
+            "rel": "self"
+          }
+        ],
+        "naicsCode": "541519",
+        "naicsCodes": [
+          "541519"
+        ],
+        "noticeId": "48152c0042f0444c90e6138708bee9b7",
+        "officeAddress": {
+          "city": "PHILADELPHIA",
+          "countryCode": "USA",
+          "state": "PA",
+          "zipcode": "19107"
+        },
+        "organizationType": "OFFICE",
+        "placeOfPerformance": null,
+        "pointOfContact": [
+          {
+            "fullName": "Shelley A. Martinez 817-850-8336  ; Heather Lucas 817-850-8377 ",
+            "type": "primary"
+          }
+        ],
+        "postedDate": "2026-11-25",
+        "resourceLinks": null,
+        "responseDeadLine": "2026-11-25T11:12:13-05:00",
+        "solicitationNumber": "47QSMD20R0001",
+        "title": "Multiple Award Schedule",
+        "type": "Award Notice",
+        "typeOfSetAside": null,
+        "typeOfSetAsideDescription": null,
+        "uiLink": "https://sam.gov/workspace/contract/opp/48152c0042f0444c90e6138708bee9b7/view"
+      },
+      {
+        "active": "Yes",
+        "additionalInfoLink": null,
+        "archiveDate": "2026-12-10",
+        "archiveType": "auto15",
+        "award": {
+          "amount": "41739.9",
+          "awardee": {
+            "location": {
+              "city": {
+                "code": "3455",
+                "name": "Arvada"
+              },
+              "country": {
+                "code": "USA",
+                "name": "UNITED STATES"
+              },
+              "state": {
+                "code": "CO",
+                "name": "Colorado"
+              },
+              "streetAddress": "7585 W 66TH AVE",
+              "streetAddress2": "",
+              "zip": "80003-3969"
+            },
+            "name": "COUNTERTRADE PRODUCTS, INC."
+          },
+          "date": "2026-11-25",
+          "number": "NNG15SC05B"
+        },
+        "baseType": "Award Notice",
+        "classificationCode": "7E20",
+        "description": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=0cd5ee1f90e5498eab242e1e13024b63",
+        "fullParentPathCode": "014.1406.140FF0",
+        "fullParentPathName": "INTERIOR, DEPARTMENT OF THE.DEPARTMENTAL OFFICES.FWS CONTRACTING ACTIVITY",
+        "links": [
+          {
+            "href": "https://api.sam.gov/prod/opportunities/v2/search?noticeid=0cd5ee1f90e5498eab242e1e13024b63&limit=1",
+            "rel": "self"
+          }
+        ],
+        "naicsCode": "541519",
+        "naicsCodes": [
+          "541519"
+        ],
+        "noticeId": "0cd5ee1f90e5498eab242e1e13024b63",
+        "officeAddress": {
+          "city": "Falls Church",
+          "countryCode": "USA",
+          "state": "VA",
+          "zipcode": "22041"
+        },
+        "organizationType": "OFFICE",
+        "placeOfPerformance": null,
+        "pointOfContact": [
+          {
+            "email": "lawrence_aragon@ios.doi.gov",
+            "fax": "",
+            "fullName": "Aragon, Lorenzo",
+            "phone": "5052486627",
+            "type": "primary"
+          }
+        ],
+        "postedDate": "2026-11-25",
+        "resourceLinks": null,
+        "responseDeadLine": null,
+        "solicitationNumber": "QRT395201",
+        "title": "7E--VA-DIV OF BUDGET-REPLACEMENT LAPTOPS",
+        "type": "Award Notice",
+        "typeOfSetAside": null,
+        "typeOfSetAsideDescription": null,
+        "uiLink": "https://sam.gov/workspace/contract/opp/0cd5ee1f90e5498eab242e1e13024b63/view"
+      },
+      {
+        "active": "Yes",
+        "additionalInfoLink": null,
+        "archiveDate": "2026-12-15",
+        "archiveType": "auto15",
+        "award": null,
+        "baseType": "Special Notice",
+        "classificationCode": "7A20",
+        "description": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=0cb096f3f796417b950856af2b63b2f1",
+        "fullParentPathCode": "080.8000.80NSSC",
+        "fullParentPathName": "NATIONAL AERONAUTICS AND SPACE ADMINISTRATION.NATIONAL AERONAUTICS AND SPACE ADMINISTRATION.NASA SHARED SERVICES CENTER",
+        "links": [
+          {
+            "href": "https://api.sam.gov/prod/opportunities/v2/search?noticeid=0cb096f3f796417b950856af2b63b2f1&limit=1",
+            "rel": "self"
+          }
+        ],
+        "naicsCode": "541519",
+        "naicsCodes": [
+          "541519"
+        ],
+        "noticeId": "0cb096f3f796417b950856af2b63b2f1",
+        "officeAddress": {
+          "city": "STENNIS SPACE CENTER",
+          "countryCode": "USA",
+          "state": "MS",
+          "zipcode": "39529"
+        },
+        "organizationType": "OFFICE",
+        "placeOfPerformance": null,
+        "pointOfContact": [
+          {
+            "email": "sara.a.jusino-terry@nasa.gov",
+            "fax": "",
+            "fullName": "Sara Jusino-Terry",
+            "phone": "",
+            "type": "primary"
+          },
+          {
+            "email": "Kimberlynn.m.lancaster@nasa.gov",
+            "fax": "",
+            "fullName": "Kimberlynn Lancaster",
+            "phone": "",
+            "type": "secondary"
+          }
+        ],
+        "postedDate": "2026-11-25",
+        "resourceLinks": [
+          "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/e3b3c97fdc5346788d51617ce2c1aa5b/download"
+        ],
+        "responseDeadLine": "2026-11-30T12:00:00-06:00",
+        "solicitationNumber": "80NSSC27949813Q",
+        "title": "Pixel Clarity Perpetual Licenses",
+        "type": "Special Notice",
+        "typeOfSetAside": null,
+        "typeOfSetAsideDescription": null,
+        "uiLink": "https://sam.gov/workspace/contract/opp/0cb096f3f796417b950856af2b63b2f1/view"
+      },
+      {
+        "active": "Yes",
+        "additionalInfoLink": null,
+        "archiveDate": "2031-11-23",
+        "archiveType": "autocustom",
+        "award": {
+          "amount": "500000",
+          "awardee": {
+            "location": {
+              "city": {
+                "code": "3320",
+                "name": "Ashburn"
+              },
+              "country": {
+                "code": "USA",
+                "name": "UNITED STATES"
+              },
+              "state": {
+                "code": "VA",
+                "name": "Virginia"
+              },
+              "zip": "20148"
+            },
+            "name": "METRIKS TECHNOLOGIES, LLC"
+          },
+          "date": "2026-11-24",
+          "number": "47QTCA27D02T8"
+        },
+        "baseType": "Combined Synopsis/Solicitation",
+        "classificationCode": "99",
+        "description": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=fb5c03915b274d7f96230eecad32d28e",
+        "fullParentPathCode": "047.4732.47QSMA",
+        "fullParentPathName": "GENERAL SERVICES ADMINISTRATION.FEDERAL ACQUISITION SERVICE.GSA/FAS FURNITURE SYSTEMS MGT DIV",
+        "links": [
+          {
+            "href": "https://api.sam.gov/prod/opportunities/v2/search?noticeid=fb5c03915b274d7f96230eecad32d28e&limit=1",
+            "rel": "self"
+          }
+        ],
+        "naicsCode": "541519",
+        "naicsCodes": [
+          "541519"
+        ],
+        "noticeId": "fb5c03915b274d7f96230eecad32d28e",
+        "officeAddress": {
+          "city": "PHILADELPHIA",
+          "countryCode": "USA",
+          "state": "PA",
+          "zipcode": "19107"
+        },
+        "organizationType": "OFFICE",
+        "placeOfPerformance": null,
+        "pointOfContact": [
+          {
+            "fullName": "Kenneth Redmond 404-951-8382  ; Brielle Elmoore 227-268-4422 ",
+            "type": "primary"
+          }
+        ],
+        "postedDate": "2026-11-24",
+        "resourceLinks": null,
+        "responseDeadLine": "2026-11-24T11:12:13-05:00",
+        "solicitationNumber": "47QSMD20R0001",
+        "title": "Multiple Award Schedule",
+        "type": "Award Notice",
+        "typeOfSetAside": null,
+        "typeOfSetAsideDescription": null,
+        "uiLink": "https://sam.gov/workspace/contract/opp/fb5c03915b274d7f96230eecad32d28e/view"
+      },
+      {
+        "active": "Yes",
+        "additionalInfoLink": null,
+        "archiveDate": "2026-12-16",
+        "archiveType": "auto15",
+        "award": null,
+        "baseType": "Presolicitation",
+        "classificationCode": "7A21",
+        "description": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=e568076c88654440afea7574f2299477",
+        "fullParentPathCode": "057.5700.AFMC.AFLCMC.FA8601",
+        "fullParentPathName": "DEPT OF DEFENSE.DEPT OF THE AIR FORCE.AIR FORCE MATERIEL COMMAND.AIR FORCE LIFE CYCLE MANAGEMENT CENTER.FA8601  AFLCMC PZIO",
+        "links": [
+          {
+            "href": "https://api.sam.gov/prod/opportunities/v2/search?noticeid=e568076c88654440afea7574f2299477&limit=1",
+            "rel": "self"
+          }
+        ],
+        "naicsCode": "541519",
+        "naicsCodes": [
+          "541519"
+        ],
+        "noticeId": "e568076c88654440afea7574f2299477",
+        "officeAddress": {
+          "city": "WRIGHT PATTERSON AFB",
+          "countryCode": "USA",
+          "state": "OH",
+          "zipcode": "45433-5344"
+        },
+        "organizationType": "OFFICE",
+        "placeOfPerformance": {
+          "city": {
+            "code": "OH-05",
+            "name": "Wright Patterson AFB"
+          },
+          "country": {
+            "code": "USA",
+            "name": "UNITED STATES"
+          },
+          "state": {
+            "code": "OH",
+            "name": "Ohio"
+          },
+          "zip": "45433"
+        },
+        "pointOfContact": [
+          {
+            "email": "matthew.corey.2@us.af.mil",
+            "fullName": "Matthew L. Corey",
+            "type": "primary"
+          },
+          {
+            "email": "nasir_al-din.rashid.1@us.af.mil",
+            "fax": "",
+            "fullName": "Nasir Rashid",
+            "phone": "",
+            "type": "secondary"
+          }
+        ],
+        "postedDate": "2026-11-24",
+        "resourceLinks": [
+          "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/2698645a09e14e7b8a2a7692f1a3b566/download"
+        ],
+        "responseDeadLine": "2026-12-01T14:00:00-05:00",
+        "solicitationNumber": "F4FTAX6320AW01",
+        "title": "STK Renewal",
+        "type": "Presolicitation",
+        "typeOfSetAside": "NONE",
+        "typeOfSetAsideDescription": "No Set aside used",
+        "uiLink": "https://sam.gov/workspace/contract/opp/e568076c88654440afea7574f2299477/view"
+      },
+      {
+        "active": "Yes",
+        "additionalInfoLink": null,
+        "archiveDate": "2031-11-23",
+        "archiveType": "autocustom",
+        "award": {
+          "amount": "500000",
+          "awardee": {
+            "location": {
+              "city": {
+                "name": "PASADENA"
+              },
+              "country": {
+                "code": "USA",
+                "name": "UNITED STATES"
+              },
+              "state": {
+                "name": "CA"
+              },
+              "zip": "91030"
+            },
+            "name": "INTELLECTYX INC"
+          },
+          "date": "2026-11-24",
+          "number": "47QTCA27D02T6"
+        },
+        "baseType": "Combined Synopsis/Solicitation",
+        "classificationCode": "99",
+        "description": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=d5edac8aac0d45998831973b8a214f59",
+        "fullParentPathCode": "047.4732.47QSMA",
+        "fullParentPathName": "GENERAL SERVICES ADMINISTRATION.FEDERAL ACQUISITION SERVICE.GSA/FAS FURNITURE SYSTEMS MGT DIV",
+        "links": [
+          {
+            "href": "https://api.sam.gov/prod/opportunities/v2/search?noticeid=d5edac8aac0d45998831973b8a214f59&limit=1",
+            "rel": "self"
+          }
+        ],
+        "naicsCode": "541519",
+        "naicsCodes": [
+          "541519"
+        ],
+        "noticeId": "d5edac8aac0d45998831973b8a214f59",
+        "officeAddress": {
+          "city": "PHILADELPHIA",
+          "countryCode": "USA",
+          "state": "PA",
+          "zipcode": "19107"
+        },
+        "organizationType": "OFFICE",
+        "placeOfPerformance": null,
+        "pointOfContact": [
+          {
+            "fullName": "Dante R Parham 202-394-5971 ",
+            "type": "primary"
+          }
+        ],
+        "postedDate": "2026-11-24",
+        "resourceLinks": null,
+        "responseDeadLine": "2026-11-24T11:12:13-05:00",
+        "solicitationNumber": "47QSMD20R0001",
+        "title": "Multiple Award Schedule",
+        "type": "Award Notice",
+        "typeOfSetAside": null,
+        "typeOfSetAsideDescription": null,
+        "uiLink": "https://sam.gov/workspace/contract/opp/d5edac8aac0d45998831973b8a214f59/view"
+      },
+      {
+        "active": "Yes",
+        "additionalInfoLink": null,
+        "archiveDate": "2026-12-31",
+        "archiveType": "autocustom",
+        "award": {
+          "awardee": {}
+        },
+        "baseType": "Sources Sought",
+        "classificationCode": "5831",
+        "description": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=d22e979681a640708e7066f8c8894ab3",
+        "fullParentPathCode": "036.3600.36C10B",
+        "fullParentPathName": "VETERANS AFFAIRS, DEPARTMENT OF.VETERANS AFFAIRS, DEPARTMENT OF.TECHNOLOGY ACQUISITION CENTER NJ (36C10B)",
+        "links": [
+          {
+            "href": "https://api.sam.gov/prod/opportunities/v2/search?noticeid=d22e979681a640708e7066f8c8894ab3&limit=1",
+            "rel": "self"
+          }
+        ],
+        "naicsCode": "541519",
+        "naicsCodes": [
+          "541519"
+        ],
+        "noticeId": "d22e979681a640708e7066f8c8894ab3",
+        "officeAddress": {
+          "city": "EATONTOWN",
+          "countryCode": "USA",
+          "state": "NJ",
+          "zipcode": "07724"
+        },
+        "organizationType": "OFFICE",
+        "placeOfPerformance": {
+          "city": {},
+          "country": {},
+          "state": {},
+          "streetAddress": "",
+          "streetAddress2": "",
+          "zip": ""
+        },
+        "pointOfContact": [
+          {
+            "email": "Harold.Nice@va.gov",
+            "fax": "",
+            "fullName": "Harold  Nice",
+            "phone": "",
+            "title": "CO",
+            "type": "primary"
+          }
+        ],
+        "postedDate": "2026-11-24",
+        "resourceLinks": [
+          "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/2486941b6c7d4e37a4f45db53b9aab9c/download",
+          "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/7f2b5a0ffb604621bbbdce11dfe4772f/download"
+        ],
+        "responseDeadLine": "2026-12-01T12:00:00-05:00",
+        "solicitationNumber": "36C10B27Q0146",
+        "title": "5831--Vocera Service Agreement  (VA-27-00015995)",
+        "type": "Sources Sought",
+        "typeOfSetAside": "",
+        "typeOfSetAsideDescription": null,
+        "uiLink": "https://sam.gov/workspace/contract/opp/d22e979681a640708e7066f8c8894ab3/view"
+      },
+      {
+        "active": "Yes",
+        "additionalInfoLink": null,
+        "archiveDate": "2027-03-11",
+        "archiveType": "autocustom",
+        "award": {
+          "awardee": {}
+        },
+        "baseType": "Sources Sought",
+        "classificationCode": "7A21",
+        "description": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=cb52298a58dc4971af56bdd5fe2b3a76",
+        "fullParentPathCode": "036.3600.36C10B",
+        "fullParentPathName": "VETERANS AFFAIRS, DEPARTMENT OF.VETERANS AFFAIRS, DEPARTMENT OF.TECHNOLOGY ACQUISITION CENTER NJ (36C10B)",
+        "links": [
+          {
+            "href": "https://api.sam.gov/prod/opportunities/v2/search?noticeid=cb52298a58dc4971af56bdd5fe2b3a76&limit=1",
+            "rel": "self"
+          }
+        ],
+        "naicsCode": "541519",
+        "naicsCodes": [
+          "541519"
+        ],
+        "noticeId": "cb52298a58dc4971af56bdd5fe2b3a76",
+        "officeAddress": {
+          "city": "EATONTOWN",
+          "countryCode": "USA",
+          "state": "NJ",
+          "zipcode": "07724"
+        },
+        "organizationType": "OFFICE",
+        "placeOfPerformance": {
+          "city": {},
+          "country": {},
+          "state": {},
+          "streetAddress": "",
+          "streetAddress2": "",
+          "zip": ""
+        },
+        "pointOfContact": [
+          {
+            "email": "Joshua.McGarry@va.gov",
+            "fax": "",
+            "fullName": "Joshua McGarry",
+            "phone": "848-377-5136",
+            "title": "Contract Specialist",
+            "type": "primary"
+          }
+        ],
+        "postedDate": "2026-11-24",
+        "resourceLinks": [
+          "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/6812c92ebde54e84ab2770a3c8eec7ad/download",
+          "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/d9264864ffee472dab5df3465839d483/download"
+        ],
+        "responseDeadLine": "2026-12-02T11:00:00-05:00",
+        "solicitationNumber": "36C10B27Q0147",
+        "title": "7A21--Clinical Monitoring and Intervention Software Solution  (VA-27-00005400)(VA-27-00004276)",
+        "type": "Sources Sought",
+        "typeOfSetAside": "",
+        "typeOfSetAsideDescription": null,
+        "uiLink": "https://sam.gov/workspace/contract/opp/cb52298a58dc4971af56bdd5fe2b3a76/view"
+      },
+      {
+        "active": "Yes",
+        "additionalInfoLink": null,
+        "archiveDate": "2027-01-02",
+        "archiveType": "autocustom",
+        "award": {
+          "awardee": {}
+        },
+        "baseType": "Sources Sought",
+        "classificationCode": "7A21",
+        "description": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=b538b31d2baf47089c4e5516cef76f2f",
+        "fullParentPathCode": "036.3600.36C10B",
+        "fullParentPathName": "VETERANS AFFAIRS, DEPARTMENT OF.VETERANS AFFAIRS, DEPARTMENT OF.TECHNOLOGY ACQUISITION CENTER NJ (36C10B)",
+        "links": [
+          {
+            "href": "https://api.sam.gov/prod/opportunities/v2/search?noticeid=b538b31d2baf47089c4e5516cef76f2f&limit=1",
+            "rel": "self"
+          }
+        ],
+        "naicsCode": "541519",
+        "naicsCodes": [
+          "541519"
+        ],
+        "noticeId": "b538b31d2baf47089c4e5516cef76f2f",
+        "officeAddress": {
+          "city": "EATONTOWN",
+          "countryCode": "USA",
+          "state": "NJ",
+          "zipcode": "07724"
+        },
+        "organizationType": "OFFICE",
+        "placeOfPerformance": {
+          "city": {},
+          "country": {},
+          "state": {},
+          "streetAddress": "",
+          "streetAddress2": "",
+          "zip": ""
+        },
+        "pointOfContact": [
+          {
+            "email": "Erin.Butler3@va.gov",
+            "fax": "",
+            "fullName": "Erin Butler",
+            "phone": "",
+            "title": "Contract Specialist",
+            "type": "primary"
+          }
+        ],
+        "postedDate": "2026-11-24",
+        "resourceLinks": [
+          "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/42fec4efba6541259ef72813345a25eb/download",
+          "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/56c68e7d641747689908d723fce47cd1/download"
+        ],
+        "responseDeadLine": "2026-12-03T13:00:00-05:00",
+        "solicitationNumber": "36C10B27Q0129",
+        "title": "7A21--Ensocare Automated Discharge Planning Software Licenses and  Support (VA-27-00012936)",
+        "type": "Sources Sought",
+        "typeOfSetAside": "",
+        "typeOfSetAsideDescription": null,
+        "uiLink": "https://sam.gov/workspace/contract/opp/b538b31d2baf47089c4e5516cef76f2f/view"
+      },
+      {
+        "active": "Yes",
+        "additionalInfoLink": null,
+        "archiveDate": "2026-12-17",
+        "archiveType": "auto15",
+        "award": null,
+        "baseType": "Solicitation",
+        "classificationCode": "7C21",
+        "description": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=b3f6e9dc1a0446138eba98d5ce3c1506",
+        "fullParentPathCode": "051.5100.F05603",
+        "fullParentPathName": "FEDERAL DEPOSIT INSURANCE CORPORATION.FEDERAL DEPOSIT INSURANCE CORPORATION._",
+        "links": [
+          {
+            "href": "https://api.sam.gov/prod/opportunities/v2/search?noticeid=b3f6e9dc1a0446138eba98d5ce3c1506&limit=1",
+            "rel": "self"
+          }
+        ],
+        "naicsCode": "541519",
+        "naicsCodes": [
+          "541519"
+        ],
+        "noticeId": "b3f6e9dc1a0446138eba98d5ce3c1506",
+        "officeAddress": null,
+        "organizationType": "OFFICE",
+        "placeOfPerformance": {
+          "city": {
+            "code": "3000",
+            "name": "Arlington"
+          },
+          "country": {
+            "code": "USA",
+            "name": "UNITED STATES"
+          },
+          "state": {
+            "code": "VA",
+            "name": "Virginia"
+          },
+          "zip": "22226"
+        },
+        "pointOfContact": [
+          {
+            "email": "kmangum@fdic.gov",
+            "fullName": "Kathrynn Mangum",
+            "phone": "703-562-2701",
+            "type": "primary"
+          }
+        ],
+        "postedDate": "2026-11-24",
+        "resourceLinks": [
+          "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/0be4d503149a4d64bd28d5064bf80db9/download",
+          "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/13cbf852ee28433d8a24da09c351130c/download",
+          "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/1b5fe393648c4994a160105d209d4a48/download",
+          "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/213e238224804869a899ca984405689d/download",
+          "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/6b7ade0122734a97acdd7dfa2779fca1/download",
+          "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/a8064120f94a4eb3a269cb7c70f78e54/download",
+          "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/ae0e8cbe253244fcac65f20f63e87d8d/download",
+          "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/d28dc78d27c14a31bae43e2a3a186f73/download"
+        ],
+        "responseDeadLine": "2026-12-02T14:00:00-05:00",
+        "solicitationNumber": "CORHQ-26-Q-0400",
+        "title": "FDIC - Salesforce Enterprise Agreement \u2013 Subscription Licenses/Maintenance",
+        "type": "Solicitation",
+        "typeOfSetAside": "NONE",
+        "typeOfSetAsideDescription": "No Set aside used",
+        "uiLink": "https://sam.gov/workspace/contract/opp/b3f6e9dc1a0446138eba98d5ce3c1506/view"
+      },
+      {
+        "active": "Yes",
+        "additionalInfoLink": null,
+        "archiveDate": "2026-12-19",
+        "archiveType": "auto15",
+        "award": null,
+        "baseType": "Special Notice",
+        "classificationCode": "DG11",
+        "description": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=75962fe8d9ab48faa72ecf88c0f0c6a0",
+        "fullParentPathCode": "015.1544.155515",
+        "fullParentPathName": "JUSTICE, DEPARTMENT OF.US MARSHALS SERVICE.DEPT OF JUSTICE  US MARSHAL SERVICE",
+        "links": [
+          {
+            "href": "https://api.sam.gov/prod/opportunities/v2/search?noticeid=75962fe8d9ab48faa72ecf88c0f0c6a0&limit=1",
+            "rel": "self"
+          }
+        ],
+        "naicsCode": "541519",
+        "naicsCodes": [
+          "541519"
+        ],
+        "noticeId": "75962fe8d9ab48faa72ecf88c0f0c6a0",
+        "officeAddress": {
+          "city": "DAYTON",
+          "countryCode": "USA",
+          "state": "OH",
+          "zipcode": "45402"
+        },
+        "organizationType": "OFFICE",
+        "placeOfPerformance": {
+          "city": {
+            "code": "72000",
+            "name": "Springfield"
+          },
+          "country": {
+            "code": "USA",
+            "name": "UNITED STATES"
+          },
+          "state": {
+            "code": "IL",
+            "name": "Illinois"
+          },
+          "zip": "62701"
+        },
+        "pointOfContact": [
+          {
+            "email": "renee.leaman@usdoj.gov",
+            "fax": "",
+            "fullName": "Renee Leaman",
+            "phone": "",
+            "type": "primary"
+          },
+          {
+            "email": "Kathryn.Oravitz-Weeks@usdoj.gov",
+            "fax": "",
+            "fullName": "Kate Oravitz-Weeks",
+            "phone": "",
+            "type": "secondary"
+          }
+        ],
+        "postedDate": "2026-11-24",
+        "resourceLinks": null,
+        "responseDeadLine": "2026-12-04T11:00:00-05:00",
+        "solicitationNumber": "15M10227QA4700016",
+        "title": "FY27-31 D26 COMCAST URBANA & PEORIA",
+        "type": "Special Notice",
+        "typeOfSetAside": "NONE",
+        "typeOfSetAsideDescription": "No Set aside used",
+        "uiLink": "https://sam.gov/workspace/contract/opp/75962fe8d9ab48faa72ecf88c0f0c6a0/view"
+      },
+      {
+        "active": "Yes",
+        "additionalInfoLink": null,
+        "archiveDate": "2027-02-19",
+        "archiveType": "autocustom",
+        "award": {
+          "awardee": {}
+        },
+        "baseType": "Sources Sought",
+        "classificationCode": "DA01",
+        "description": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=733942773e284c9b9efae3fe73b163f1",
+        "fullParentPathCode": "036.3600.36C10B",
+        "fullParentPathName": "VETERANS AFFAIRS, DEPARTMENT OF.VETERANS AFFAIRS, DEPARTMENT OF.TECHNOLOGY ACQUISITION CENTER NJ (36C10B)",
+        "links": [
+          {
+            "href": "https://api.sam.gov/prod/opportunities/v2/search?noticeid=733942773e284c9b9efae3fe73b163f1&limit=1",
+            "rel": "self"
+          }
+        ],
+        "naicsCode": "541519",
+        "naicsCodes": [
+          "541519"
+        ],
+        "noticeId": "733942773e284c9b9efae3fe73b163f1",
+        "officeAddress": {
+          "city": "EATONTOWN",
+          "countryCode": "USA",
+          "state": "NJ",
+          "zipcode": "07724"
+        },
+        "organizationType": "OFFICE",
+        "placeOfPerformance": {
+          "city": {},
+          "country": {},
+          "state": {},
+          "streetAddress": "",
+          "streetAddress2": "",
+          "zip": ""
+        },
+        "pointOfContact": [
+          {
+            "email": "vanessa.woodward@va.gov",
+            "fax": "",
+            "fullName": "Vanessa Woodward",
+            "phone": "848-377-5183",
+            "title": "Contract Specialist",
+            "type": "primary"
+          }
+        ],
+        "postedDate": "2026-11-24",
+        "resourceLinks": [
+          "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/3dae3d411c4844ada3031eec7f41b8a9/download",
+          "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/4c919d2c98144d1680ce1da7e7c4d0cf/download",
+          "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/9e81581c4098446d99abdb81991973dd/download"
+        ],
+        "responseDeadLine": "2026-12-21T12:00:00-05:00",
+        "solicitationNumber": "36C10B27Q0141",
+        "title": "DA01--Appeals Innovation and Integration Services (AI2S) RFI  (VA-27-00017929)",
+        "type": "Sources Sought",
+        "typeOfSetAside": "",
+        "typeOfSetAsideDescription": null,
+        "uiLink": "https://sam.gov/workspace/contract/opp/733942773e284c9b9efae3fe73b163f1/view"
+      },
+      {
+        "active": "Yes",
+        "additionalInfoLink": null,
+        "archiveDate": "2026-12-12",
+        "archiveType": "auto15",
+        "award": null,
+        "baseType": "Special Notice",
+        "classificationCode": "7A20",
+        "description": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=64c7da8483014875ac0ce854eb7bd1d2",
+        "fullParentPathCode": "080.8000.80NSSC",
+        "fullParentPathName": "NATIONAL AERONAUTICS AND SPACE ADMINISTRATION.NATIONAL AERONAUTICS AND SPACE ADMINISTRATION.NASA SHARED SERVICES CENTER",
+        "links": [
+          {
+            "href": "https://api.sam.gov/prod/opportunities/v2/search?noticeid=64c7da8483014875ac0ce854eb7bd1d2&limit=1",
+            "rel": "self"
+          }
+        ],
+        "naicsCode": "541519",
+        "naicsCodes": [
+          "541519"
+        ],
+        "noticeId": "64c7da8483014875ac0ce854eb7bd1d2",
+        "officeAddress": {
+          "city": "STENNIS SPACE CENTER",
+          "countryCode": "USA",
+          "state": "MS",
+          "zipcode": "39529"
+        },
+        "organizationType": "OFFICE",
+        "placeOfPerformance": null,
+        "pointOfContact": [
+          {
+            "email": "sara.a.jusino-terry@nasa.gov",
+            "fax": "",
+            "fullName": "Sara Jusino-Terry",
+            "phone": "",
+            "type": "primary"
+          },
+          {
+            "email": "Karen.L.Artis@nasa.gov",
+            "fax": "",
+            "fullName": "Karen Artis",
+            "phone": "",
+            "type": "secondary"
+          }
+        ],
+        "postedDate": "2026-11-24",
+        "resourceLinks": [
+          "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/43d4ead0ed26430c84211e3b7246aa8d/download"
+        ],
+        "responseDeadLine": "2026-11-27T12:00:00-06:00",
+        "solicitationNumber": "80NSSC27949217Q",
+        "title": "Fluke Electronic Equipment",
+        "type": "Special Notice",
+        "typeOfSetAside": null,
+        "typeOfSetAsideDescription": null,
+        "uiLink": "https://sam.gov/workspace/contract/opp/64c7da8483014875ac0ce854eb7bd1d2/view"
+      },
+      {
+        "active": "Yes",
+        "additionalInfoLink": null,
+        "archiveDate": "2026-12-17",
+        "archiveType": "auto15",
+        "award": null,
+        "baseType": "Sources Sought",
+        "classificationCode": null,
+        "description": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=64100a07b58d4f09a650f59b2f94c98a",
+        "fullParentPathCode": "070.7009.70US09",
+        "fullParentPathName": "HOMELAND SECURITY, DEPARTMENT OF.US SECRET SERVICE.U S SECRET SERVICE",
+        "links": [
+          {
+            "href": "https://api.sam.gov/prod/opportunities/v2/search?noticeid=64100a07b58d4f09a650f59b2f94c98a&limit=1",
+            "rel": "self"
+          }
+        ],
+        "naicsCode": "541519",
+        "naicsCodes": [
+          "541519"
+        ],
+        "noticeId": "64100a07b58d4f09a650f59b2f94c98a",
+        "officeAddress": {
+          "city": "WASHINGTON",
+          "countryCode": "USA",
+          "state": "DC",
+          "zipcode": "20223"
+        },
+        "organizationType": "OFFICE",
+        "placeOfPerformance": {
+          "country": {
+            "code": "USA",
+            "name": "UNITED STATES"
+          },
+          "state": {
+            "code": "DC",
+            "name": "District of Columbia"
+          }
+        },
+        "pointOfContact": [
+          {
+            "email": "yu-jin.kim@usss.dhs.gov",
+            "fax": "",
+            "fullName": "Yu-Jin Kim",
+            "phone": "",
+            "type": "primary"
+          },
+          {
+            "email": "sarah.diamond@usss.dhs.gov",
+            "fax": "",
+            "fullName": "Sarah Diamond",
+            "phone": "",
+            "type": "secondary"
+          }
+        ],
+        "postedDate": "2026-11-24",
+        "resourceLinks": [
+          "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/317a0b4959654e4dad8dae1b1ffc8a87/download",
+          "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/799497ac55db4f2fbe54e53832be5c12/download",
+          "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/eedc2948c39e40c5abaf90fb172f91c2/download"
+        ],
+        "responseDeadLine": "2026-12-02T07:00:00-05:00",
+        "solicitationNumber": "70US0927RFI0002",
+        "title": "Operational Video Capability (OVC) Support Services for the United States Secret Service",
+        "type": "Sources Sought",
+        "typeOfSetAside": null,
+        "typeOfSetAsideDescription": null,
+        "uiLink": "https://sam.gov/workspace/contract/opp/64100a07b58d4f09a650f59b2f94c98a/view"
+      },
+      {
+        "active": "Yes",
+        "additionalInfoLink": null,
+        "archiveDate": "2026-12-09",
+        "archiveType": "autocustom",
+        "award": {
+          "awardee": {}
+        },
+        "baseType": "Sources Sought",
+        "classificationCode": "DA10",
+        "description": "https://api.sam.gov/prod/opportunities/v1/noticedesc?noticeid=54a7176919de4789ba2594b45b4e6684",
+        "fullParentPathCode": "036.3600.36C10B",
+        "fullParentPathName": "VETERANS AFFAIRS, DEPARTMENT OF.VETERANS AFFAIRS, DEPARTMENT OF.TECHNOLOGY ACQUISITION CENTER NJ (36C10B)",
+        "links": [
+          {
+            "href": "https://api.sam.gov/prod/opportunities/v2/search?noticeid=54a7176919de4789ba2594b45b4e6684&limit=1",
+            "rel": "self"
+          }
+        ],
+        "naicsCode": "541519",
+        "naicsCodes": [
+          "541519"
+        ],
+        "noticeId": "54a7176919de4789ba2594b45b4e6684",
+        "officeAddress": {
+          "city": "EATONTOWN",
+          "countryCode": "USA",
+          "state": "NJ",
+          "zipcode": "07724"
+        },
+        "organizationType": "OFFICE",
+        "placeOfPerformance": {
+          "city": {},
+          "country": {},
+          "state": {}
+        },
+        "pointOfContact": [
+          {
+            "email": "Ana.Subashi@va.gov",
+            "fax": "",
+            "fullName": "Ana Subashi",
+            "phone": "848-377-5100",
+            "title": "Contract Specialist",
+            "type": "primary"
+          }
+        ],
+        "postedDate": "2026-11-24",
+        "resourceLinks": [
+          "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/f6b432bbb134485d93ac3ec5c3731c4e/download"
+        ],
+        "responseDeadLine": "2026-11-24T12:00:00-05:00",
+        "solicitationNumber": "36C10B27Q0119",
+        "title": "DA10--RS Means Data Online FedRamp Complete Plus  Subscription(VA-27-00020013)",
+        "type": "Special Notice",
+        "typeOfSetAside": null,
+        "typeOfSetAsideDescription": null,
+        "uiLink": "https://sam.gov/workspace/contract/opp/54a7176919de4789ba2594b45b4e6684/view"
+      }
+    ],
+    "totalRecords": 153
+  },
+  "tool": "search_opportunities"
+}

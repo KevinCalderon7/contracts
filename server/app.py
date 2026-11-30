@@ -1,7 +1,7 @@
 """The MCP server instance and its read-only tools.
 
 Planned tools (all read-only, all external calls go through cache.py):
-  - search_opportunities  (SAM.gov Opportunities API)       - not yet
+  - search_opportunities  (SAM.gov Opportunities API)       - done
   - get_award_history     (USAspending)                     - done
   - get_top_competitors   (USAspending)                     - not yet
   - load_skill            (returns a skills/<name>/SKILL.md) - not yet
@@ -18,8 +18,9 @@ import httpx
 from mcp.server.mcpserver import MCPServer
 from mcp.server.mcpserver.exceptions import ToolError
 
-from cache import USASPENDING_TTL_S, OfflineMiss, cache
-from server import usaspending
+from cache import SAM_TTL_S, USASPENDING_TTL_S, OfflineMiss, cache
+from config import settings
+from server import sam, usaspending
 
 # httpx logs every full request URL at INFO. SAM.gov puts api_key in the URL, so
 # silence those lines; we write our own redacted JSONL logs instead.
@@ -35,6 +36,94 @@ mcp = MCPServer(
 )
 
 NAICS_RE = re.compile(r"^\d{2,6}$")
+NAICS6_RE = re.compile(r"^\d{6}$")
+
+
+@mcp.tool()
+async def search_opportunities(
+    naics: str,
+    keyword: str | None = None,
+    posted_within_days: int = 30,
+    limit: int = 25,
+) -> dict[str, Any]:
+    """Open federal contract opportunities (solicitations, sources sought, etc.) from SAM.gov.
+
+    Use this to find notices a company could bid on. Results are NOT filtered for
+    deadline or set-aside eligibility; check `response_deadline` and `set_aside`.
+
+    Args:
+        naics: Exact 6-digit NAICS code, e.g. "541512". SAM.gov does not match prefixes;
+            call once per code.
+        keyword: Optional word or phrase that must appear in the notice title, e.g. "cloud".
+            Omit for all notices under the NAICS code.
+        posted_within_days: Only notices posted in the last N days (1-365).
+        limit: Max notices to return (1-100).
+
+    Example:
+        search_opportunities(naics="541512", limit=5)
+        -> {"opportunities": [{"id": "a1b2c3...", "title": "IT Help Desk Support",
+            "agency": "VETERANS AFFAIRS, DEPARTMENT OF", "response_deadline": "2026-12-15T17:00:00-05:00",
+            "set_aside": "Total Small Business Set-Aside (FAR 19.5)", ...}], "total_records": 42, ...}
+
+    Cite opportunities by their `id`. This source has a small daily quota: do not repeat
+    a call with the same arguments.
+    """
+    naics = naics.strip()
+    keyword = keyword.strip() if keyword and keyword.strip() else None
+    if not NAICS6_RE.match(naics):
+        raise ToolError(
+            f"naics must be exactly 6 digits for SAM.gov, e.g. '541512'; got {naics!r}. "
+            "For a prefix like '5415', call once per child code (541511, 541512, 541519)."
+        )
+    if not 1 <= posted_within_days <= 365:
+        raise ToolError(f"posted_within_days must be between 1 and 365; got {posted_within_days}.")
+    if not 1 <= limit <= 100:
+        raise ToolError(f"limit must be between 1 and 100; got {limit}.")
+
+    args = {"naics": naics, "keyword": keyword, "posted_within_days": posted_within_days, "limit": limit}
+
+    async def fetch() -> dict[str, Any]:
+        if not settings.sam_api_key:
+            raise ToolError("SAM_API_KEY is not set. Run with OFFLINE=1 to use recorded fixtures.")
+        return await sam.search(settings.sam_api_key, naics, keyword, posted_within_days, limit)
+
+    # httpx errors from sam.search carry the full URL incl. api_key: never chain them (`from None`)
+    # and never include str(e).
+    try:
+        result = await cache.get_or_fetch(tool="search_opportunities", args=args, ttl_s=SAM_TTL_S, fetch=fetch)
+    except OfflineMiss as e:
+        raise ToolError(str(e)) from e
+    except httpx.HTTPStatusError as e:
+        status = e.response.status_code
+        if status in (401, 403):
+            msg = "SAM.gov rejected the API key. Run with OFFLINE=1 to use recorded fixtures."
+        elif status == 429:
+            msg = "SAM.gov daily quota is used up. Do not retry today; run with OFFLINE=1."
+        else:
+            msg = (
+                f"SAM.gov returned HTTP {status}: {sam.redact(e.response.text[:200])}. "
+                "Check the arguments; do not retry the same call."
+            )
+        raise ToolError(msg) from None
+    except httpx.RequestError as e:
+        raise ToolError(f"SAM.gov is unreachable ({type(e).__name__}); try again later.") from None
+
+    raw = result.data
+    opportunities = [sam.trim_opportunity(r) for r in raw.get("opportunitiesData") or []]
+    total = raw.get("totalRecords", len(opportunities))
+    out: dict[str, Any] = {
+        "source": "SAM.gov",
+        "query": args,
+        "opportunities": opportunities,
+        "total_records": total,
+        "has_more": total > len(opportunities),
+    }
+    if not opportunities:
+        out["hint"] = (
+            "No opportunities found. Try without a keyword, a larger posted_within_days, "
+            "or a related NAICS code."
+        )
+    return out
 
 
 @mcp.tool()
