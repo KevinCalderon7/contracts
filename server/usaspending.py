@@ -114,8 +114,12 @@ def trim_award(raw: dict[str, Any]) -> dict[str, Any]:
     }
 
 
-def trim_recipient(raw: dict[str, Any], rank: int) -> dict[str, Any]:
+def trim_recipient(raw: dict[str, Any], rank: int, naics: str, agency: str | None) -> dict[str, Any]:
     """Keep only what agents need.
+
+    `naics` and `agency` are the QUERY's filters (the API returns per-recipient totals,
+    not per-record codes). They let the reviewer reject a competitor cited for a notice
+    with a different NAICS or agency. `agency` is None when the ranking spans all agencies.
 
     `id` is USAspending's recipient hash (stable across calls). A few rows (e.g. redacted
     or multiple recipients) have no recipient_id; fall back to UEI, then the name, so every
@@ -130,5 +134,7 @@ def trim_recipient(raw: dict[str, Any], rank: int) -> dict[str, Any]:
         "name": name,
         "uei": raw.get("uei"),
         "amount": raw.get("amount"),
+        "naics": naics,
+        "agency": agency,
         "url": RECIPIENT_PAGE_URL.format(id=recipient_id) if recipient_id else None,
     }
