@@ -1,0 +1,108 @@
+{
+  "args": {
+    "agency": "National Aeronautics and Space Administration",
+    "limit": 10,
+    "naics": "541511",
+    "years": 3
+  },
+  "recorded_at": 1796316032.2676363,
+  "response": {
+    "category": "recipient",
+    "limit": 10,
+    "messages": [
+      "For searches, time period start and end dates are currently limited to an earliest date of 2007-10-01.  For data going back to 2000-10-01, use either the Custom Award Download feature on the website or one of our download or bulk_download API endpoints as listed on https://api.usaspending.gov/docs/endpoints. ",
+      "'subawards' will be deprecated in the future. Set \u2018spending_level\u2019 to \u2018subawards\u2019 instead. See documentation for more information. "
+    ],
+    "page_metadata": {
+      "hasNext": true,
+      "hasPrevious": false,
+      "next": 2,
+      "page": 1,
+      "previous": null
+    },
+    "results": [
+      {
+        "amount": 37101450.22,
+        "code": "136250292",
+        "name": "MACLEAN ENGINEERING & APPLIED TECHNOLOGIES, L.L.C.",
+        "recipient_id": "25cf5892-4aa6-0f1c-dc9e-85d179842e26-C",
+        "total_outlays": null,
+        "uei": "MVMGDU5781V2"
+      },
+      {
+        "amount": 27516722.65,
+        "code": "825284321",
+        "name": "PALANTIR USG INC",
+        "recipient_id": "11a97fdb-cb3b-16d2-aa67-a0f7b265b4ae-C",
+        "total_outlays": null,
+        "uei": "HNN4F9JZWDY8"
+      },
+      {
+        "amount": 7982632.71,
+        "code": "608999520",
+        "name": "REI SYSTEMS, INC.",
+        "recipient_id": "2e7503c5-6983-7a2c-e936-7f5f9567445a-C",
+        "total_outlays": null,
+        "uei": "YRNMVN96JC17"
+      },
+      {
+        "amount": 5535632.0,
+        "code": "010766207",
+        "name": "N.V.I. INC.",
+        "recipient_id": "1a857fe1-c907-7308-1c52-becdf28033e6-C",
+        "total_outlays": null,
+        "uei": "KW67JMQKYL74"
+      },
+      {
+        "amount": 4559719.76,
+        "code": "167135891",
+        "name": "CHICKASAW STRATEGIC POINTE, LLC",
+        "recipient_id": "fc99aa23-55ce-5d09-0e4e-f649218385c4-C",
+        "total_outlays": null,
+        "uei": "NQQJBJ3BBS28"
+      },
+      {
+        "amount": 4255000.41,
+        "code": "096335570",
+        "name": "MSM GROUP INC",
+        "recipient_id": "4115393f-7477-7df0-2bab-3c537fe87f36-C",
+        "total_outlays": null,
+        "uei": "HFGTTGQP2MN7"
+      },
+      {
+        "amount": 3930300.13,
+        "code": "092174635",
+        "name": "STELLAR SCIENCE LTD. CO.",
+        "recipient_id": "db902919-74b1-be6c-4641-ca0167d0b1d7-C",
+        "total_outlays": null,
+        "uei": "VK4HPW1NK7X8"
+      },
+      {
+        "amount": 3216177.0,
+        "code": "943268359",
+        "name": "MEDICAL INFORMATICS ENGINEERING, LLC",
+        "recipient_id": "61ff7a02-5580-b8df-2df6-cc7fa230d89d-C",
+        "total_outlays": null,
+        "uei": "QADKKVWXLJM4"
+      },
+      {
+        "amount": 1715225.68,
+        "code": "078339587",
+        "name": "UNIVERSITY CORPORATION FOR ATMOSPHERIC RESEARCH",
+        "recipient_id": "17129f15-ee78-f634-b9dd-d59533e0ca8e-C",
+        "total_outlays": null,
+        "uei": "YEZEE8W5JKA3"
+      },
+      {
+        "amount": 913536.0,
+        "code": "797735883",
+        "name": "REAL-TIME INNOVATIONS, INC.",
+        "recipient_id": "0242f7b8-7d16-2bf3-268e-20a228fe9a5c-C",
+        "total_outlays": null,
+        "uei": "H293LTV8R2U3"
+      }
+    ],
+    "spending_level": "transactions"
+  },
+  "tool": "get_top_competitors"
+}

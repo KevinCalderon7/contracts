@@ -66,6 +66,7 @@ def test_end_to_end_over_real_mcp_server(fake_profile, tmp_path):
     tool_lines = [json.loads(line) for line in (tmp_path / "run1.jsonl").read_text().splitlines()]
     assert [line["args"]["naics"] for line in tool_lines] == ACME.naics
     assert all(line["kind"] == "tool" and line["agent"] == "orchestrator" for line in tool_lines)
+    assert all(line["cache_hit"] is True for line in tool_lines)  # offline = served from fixtures
 
 
 def test_failed_search_is_recorded_and_run_continues(fake_profile):

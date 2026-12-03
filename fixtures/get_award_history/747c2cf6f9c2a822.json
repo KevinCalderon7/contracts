@@ -1,0 +1,216 @@
+{
+  "args": {
+    "agency": "Department of Health and Human Services",
+    "limit": 10,
+    "naics": "541512",
+    "sort": "recent",
+    "years": 3
+  },
+  "recorded_at": 1796316036.2777884,
+  "response": {
+    "limit": 10,
+    "messages": [
+      "For searches, time period start and end dates are currently limited to an earliest date of 2007-10-01.  For data going back to 2000-10-01, use either the Custom Award Download feature on the website or one of our download or bulk_download API endpoints as listed on https://api.usaspending.gov/docs/endpoints. "
+    ],
+    "page_metadata": {
+      "hasNext": true,
+      "last_record_sort_value": "1794355200000",
+      "last_record_unique_id": 363910150,
+      "page": 1
+    },
+    "results": [
+      {
+        "Award Amount": 0.0,
+        "Award ID": "75FCMC26F0085",
+        "Awarding Agency": "Department of Health and Human Services",
+        "Awarding Sub Agency": "Centers for Medicare and Medicaid Services",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "COMMERCIAL SERVICES FEDERALLY FACILITATED EXCHANGE (FFE)",
+        "End Date": "2028-01-10",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "ACCENTURE FEDERAL SERVICES LLC",
+        "Start Date": "2027-01-11",
+        "agency_slug": "department-of-health-and-human-services",
+        "awarding_agency_id": 806,
+        "generated_internal_id": "CONT_AWD_75FCMC26F0085_7530_HHSN316201200002W_7529",
+        "internal_id": 357645923
+      },
+      {
+        "Award Amount": 4399909.41,
+        "Award ID": "75F40127F19039",
+        "Awarding Agency": "Department of Health and Human Services",
+        "Awarding Sub Agency": "Food and Drug Administration",
+        "Contract Award Type": "BPA CALL",
+        "Description": "ADVANCED SCIENTIFIC COMPUTING O&M SUPPORT",
+        "End Date": "2027-12-01",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "SCIENCE APPLICATIONS INTERNATIONAL CORPORATION",
+        "Start Date": "2026-12-02",
+        "agency_slug": "department-of-health-and-human-services",
+        "awarding_agency_id": 806,
+        "generated_internal_id": "CONT_AWD_75F40127F19039_7524_75F40122A00016_7524",
+        "internal_id": 367984589
+      },
+      {
+        "Award Amount": 18185.01,
+        "Award ID": "7571TE27F80049",
+        "Awarding Agency": "Department of Health and Human Services",
+        "Awarding Sub Agency": "Office of the Assistant Secretary for Financial Resources",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "THE OFFICE OF CHIEF PROCUREMENT OFFICER (OCIO), OFFICE OF IT OPERATIONS (OPS), REQUIRES THE PROCUREMENT AND RENEWAL OF CISCO SESSION INITIATION PROTOCOL (SIP) SOFTWARE LICENSES AND ASSOCIATED SUPPORT SERVICES NECESSARY TO MAINTAIN ENTERPRISE VOICE CO",
+        "End Date": "2027-11-30",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "AXELLIANT, LLC",
+        "Start Date": "2026-12-01",
+        "agency_slug": "department-of-health-and-human-services",
+        "awarding_agency_id": 806,
+        "generated_internal_id": "CONT_AWD_7571TE27F80049_7571_80TECH26D0242_8000",
+        "internal_id": 368399768
+      },
+      {
+        "Award Amount": 5954435.38,
+        "Award ID": "75D30127F21779",
+        "Awarding Agency": "Department of Health and Human Services",
+        "Awarding Sub Agency": "Centers for Disease Control and Prevention",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "INFORMATION TECHNOLOGY INFRASTRUCTURE SUPPORT SERVICES - BRIDGE CONTRACT - EO 14398",
+        "End Date": "2027-02-28",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "NTT DATA SERVICES FEDERAL GOVERNMENT, LLC",
+        "Start Date": "2026-12-01",
+        "agency_slug": "department-of-health-and-human-services",
+        "awarding_agency_id": 806,
+        "generated_internal_id": "CONT_AWD_75D30127F21779_7523_47QTCK18D0028_4732",
+        "internal_id": 367354105
+      },
+      {
+        "Award Amount": 468974.0,
+        "Award ID": "75R60227F80003",
+        "Awarding Agency": "Department of Health and Human Services",
+        "Awarding Sub Agency": "Health Resources and Services Administration",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "HRSA REQUIRES CONTINUED CUSTOMER SERVICE AND PROGRAM OPERATIONS SUPPORT FOR THE NATIONAL PRACTITIONER DATA BANK (NPDB). THE SERVICES INCLUDE WEB CONTENT DEVELOPMENT CALL CENTER AND EMAIL SUPPORT FOR NPDB USERS CONCERNING NPDB-RELATED ISSUES, QUESTIO",
+        "End Date": "2027-02-28",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "SPARKSOFT CORPORATION",
+        "Start Date": "2026-12-01",
+        "agency_slug": "department-of-health-and-human-services",
+        "awarding_agency_id": 806,
+        "generated_internal_id": "CONT_AWD_75R60227F80003_7526_47QTCC26DW042_4732",
+        "internal_id": 363449961
+      },
+      {
+        "Award Amount": 20198.22,
+        "Award ID": "7571TE27F80032",
+        "Awarding Agency": "Department of Health and Human Services",
+        "Awarding Sub Agency": "Office of the Assistant Secretary for Financial Resources",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "IDENTRUST PUBLIC KEY INFRASTRUCTURE AS A SERVICE",
+        "End Date": "2028-11-27",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "NEW TECH SOLUTIONS, INC.",
+        "Start Date": "2026-11-28",
+        "agency_slug": "department-of-health-and-human-services",
+        "awarding_agency_id": 806,
+        "generated_internal_id": "CONT_AWD_7571TE27F80032_7571_80TECH26D1521_8000",
+        "internal_id": 367984550
+      },
+      {
+        "Award Amount": 349992.08,
+        "Award ID": "75FCMC27C0003",
+        "Awarding Agency": "Department of Health and Human Services",
+        "Awarding Sub Agency": "Centers for Medicare and Medicaid Services",
+        "Contract Award Type": "DEFINITIVE CONTRACT",
+        "Description": "THE PURPOSE OF THIS CONTRACT IS TO ASSIST THE CENTERS FOR MEDICARE & MEDICAID SERVICES ACHIEVE OBJECTIVES WITH REGARDS TO PROVIDING INDEPENDENT ARCHITECTURAL AND ENGINEERING EXPERTISE TO SUPPORT THE OFFICE OF ENTERPRISE DATA & ANALYTICS (OEDA) AND SP",
+        "End Date": "2027-11-20",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "NIMBUS CONSULTING LLC",
+        "Start Date": "2026-11-21",
+        "agency_slug": "department-of-health-and-human-services",
+        "awarding_agency_id": 806,
+        "generated_internal_id": "CONT_AWD_75FCMC27C0003_7530_-NONE-_-NONE-",
+        "internal_id": 364174996
+      },
+      {
+        "Award Amount": 245047.56,
+        "Award ID": "7571TE27F00302",
+        "Awarding Agency": "Department of Health and Human Services",
+        "Awarding Sub Agency": "Office of the Assistant Secretary for Financial Resources",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "VBRICK LICENSES",
+        "End Date": "2027-11-16",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "NEW TECH SOLUTIONS, INC.",
+        "Start Date": "2026-11-17",
+        "agency_slug": "department-of-health-and-human-services",
+        "awarding_agency_id": 806,
+        "generated_internal_id": "CONT_AWD_7571TE27F00302_7571_80TECH26D1521_8000",
+        "internal_id": 364104013
+      },
+      {
+        "Award Amount": 38648020.9,
+        "Award ID": "75FCMC27F0004",
+        "Awarding Agency": "Department of Health and Human Services",
+        "Awarding Sub Agency": "Centers for Medicare and Medicaid Services",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "SEE THE STATEMENT OF OBJECTIVES (SOO), INCLUDING ALL EXHIBITS/APPENDICES",
+        "End Date": "2027-11-14",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "C&T TECHNOLOGIES LLC",
+        "Start Date": "2026-11-15",
+        "agency_slug": "department-of-health-and-human-services",
+        "awarding_agency_id": 806,
+        "generated_internal_id": "CONT_AWD_75FCMC27F0004_7530_HHSM500201700012I_7530",
+        "internal_id": 363937771
+      },
+      {
+        "Award Amount": 3696255.71,
+        "Award ID": "75D30127F21764",
+        "Awarding Agency": "Department of Health and Human Services",
+        "Awarding Sub Agency": "Centers for Disease Control and Prevention",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "APPLICATION HOSTING SERVICES EO 14398",
+        "End Date": "2027-04-28",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "DIGITAL MANAGEMENT LLC",
+        "Start Date": "2026-11-11",
+        "agency_slug": "department-of-health-and-human-services",
+        "awarding_agency_id": 806,
+        "generated_internal_id": "CONT_AWD_75D30127F21764_7523_47QTCK18D0019_4732",
+        "internal_id": 363910150
+      }
+    ],
+    "spending_level": "awards"
+  },
+  "tool": "get_award_history"
+}

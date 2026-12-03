@@ -1,0 +1,216 @@
+{
+  "args": {
+    "agency": "Department of Defense",
+    "limit": 10,
+    "naics": "541512",
+    "sort": "recent",
+    "years": 3
+  },
+  "recorded_at": 1796316033.0614812,
+  "response": {
+    "limit": 10,
+    "messages": [
+      "For searches, time period start and end dates are currently limited to an earliest date of 2007-10-01.  For data going back to 2000-10-01, use either the Custom Award Download feature on the website or one of our download or bulk_download API endpoints as listed on https://api.usaspending.gov/docs/endpoints. "
+    ],
+    "page_metadata": {
+      "hasNext": true,
+      "last_record_sort_value": "1792800000000",
+      "last_record_unique_id": 363652962,
+      "page": 1
+    },
+    "results": [
+      {
+        "Award Amount": 53639.25,
+        "Award ID": "FA480326F0052",
+        "Awarding Agency": "Department of Defense",
+        "Awarding Sub Agency": "Department of the Air Force",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "US INDO-PACIFIC COMMAND FY26 AZURE",
+        "End Date": "2027-07-27",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "CLOUDFIT SOFTWARE, LLC",
+        "Start Date": "2027-07-27",
+        "agency_slug": "department-of-defense",
+        "awarding_agency_id": 1173,
+        "generated_internal_id": "CONT_AWD_FA480326F0052_9700_FA480326D0006_9700",
+        "internal_id": 367987922
+      },
+      {
+        "Award Amount": 3508279.23,
+        "Award ID": "SPRPA126FDL01",
+        "Awarding Agency": "Department of Defense",
+        "Awarding Sub Agency": "Defense Logistics Agency",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "V-22 ENGINEERING AND LOGISTICS SUSTAINMENT SUPPORT - POP 4",
+        "End Date": "2026-12-31",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "BELL BOEING JOINT PROJECT OFFICE",
+        "Start Date": "2026-12-01",
+        "agency_slug": "department-of-defense",
+        "awarding_agency_id": 1173,
+        "generated_internal_id": "CONT_AWD_SPRPA126FDL01_9700_SPRPA124D9001_9700",
+        "internal_id": 368368240
+      },
+      {
+        "Award Amount": 96234.0,
+        "Award ID": "FA441926F0100",
+        "Awarding Agency": "Department of Defense",
+        "Awarding Sub Agency": "Department of the Air Force",
+        "Contract Award Type": "BPA CALL",
+        "Description": "FY26 6434 UFR MSG CS AMW RADIO FLEET REPLACEMENT PHASE 11",
+        "End Date": "2026-11-24",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "AEG GROUP INC",
+        "Start Date": "2026-11-24",
+        "agency_slug": "department-of-defense",
+        "awarding_agency_id": 1173,
+        "generated_internal_id": "CONT_AWD_FA441926F0100_9700_FA805523A3011_9700",
+        "internal_id": 363652961
+      },
+      {
+        "Award Amount": 15760.0,
+        "Award ID": "FA252126P0032",
+        "Awarding Agency": "Department of Defense",
+        "Awarding Sub Agency": "Department of the Air Force",
+        "Contract Award Type": "PURCHASE ORDER",
+        "Description": "QMS SUPPORT SERVICE",
+        "End Date": "2027-10-31",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "CUMMINS CONSULTING LLC",
+        "Start Date": "2026-11-01",
+        "agency_slug": "department-of-defense",
+        "awarding_agency_id": 1173,
+        "generated_internal_id": "CONT_AWD_FA252126P0032_9700_-NONE-_-NONE-",
+        "internal_id": 367985637
+      },
+      {
+        "Award Amount": 96234.0,
+        "Award ID": "FA441926F0126",
+        "Awarding Agency": "Department of Defense",
+        "Awarding Sub Agency": "Department of the Air Force",
+        "Contract Award Type": "BPA CALL",
+        "Description": "FY26 6434 UFR MSG CS AMW RADIO FLEET REPLACEMENT PHASE 18",
+        "End Date": "2026-10-24",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "AEG GROUP INC",
+        "Start Date": "2026-10-24",
+        "agency_slug": "department-of-defense",
+        "awarding_agency_id": 1173,
+        "generated_internal_id": "CONT_AWD_FA441926F0126_9700_FA805523A3011_9700",
+        "internal_id": 363652967
+      },
+      {
+        "Award Amount": 96234.0,
+        "Award ID": "FA441926F0124",
+        "Awarding Agency": "Department of Defense",
+        "Awarding Sub Agency": "Department of the Air Force",
+        "Contract Award Type": "BPA CALL",
+        "Description": "FY26 6434 UFR MSG CS AMW RADIO FLEET REPLACEMENT PHASE 17",
+        "End Date": "2026-10-24",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "AEG GROUP INC",
+        "Start Date": "2026-10-24",
+        "agency_slug": "department-of-defense",
+        "awarding_agency_id": 1173,
+        "generated_internal_id": "CONT_AWD_FA441926F0124_9700_FA805523A3011_9700",
+        "internal_id": 363652966
+      },
+      {
+        "Award Amount": 96234.0,
+        "Award ID": "FA441926F0121",
+        "Awarding Agency": "Department of Defense",
+        "Awarding Sub Agency": "Department of the Air Force",
+        "Contract Award Type": "BPA CALL",
+        "Description": "FY26 6434 UFR MSG CS AMW RADIO FLEET REPLACEMENT PHASE 16",
+        "End Date": "2026-10-24",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "AEG GROUP INC",
+        "Start Date": "2026-10-24",
+        "agency_slug": "department-of-defense",
+        "awarding_agency_id": 1173,
+        "generated_internal_id": "CONT_AWD_FA441926F0121_9700_FA805523A3011_9700",
+        "internal_id": 363652965
+      },
+      {
+        "Award Amount": 96234.0,
+        "Award ID": "FA441926F0116",
+        "Awarding Agency": "Department of Defense",
+        "Awarding Sub Agency": "Department of the Air Force",
+        "Contract Award Type": "BPA CALL",
+        "Description": "FY26 6434 UFR MSG CS AMW RADIO FLEET REPLACEMENT PHASE 14",
+        "End Date": "2026-10-24",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "AEG GROUP INC",
+        "Start Date": "2026-10-24",
+        "agency_slug": "department-of-defense",
+        "awarding_agency_id": 1173,
+        "generated_internal_id": "CONT_AWD_FA441926F0116_9700_FA805523A3011_9700",
+        "internal_id": 363652964
+      },
+      {
+        "Award Amount": 96234.0,
+        "Award ID": "FA441926F0114",
+        "Awarding Agency": "Department of Defense",
+        "Awarding Sub Agency": "Department of the Air Force",
+        "Contract Award Type": "BPA CALL",
+        "Description": "FY26 6434 UFR MSG CS AMW RADIO FLEET REPLACEMENT PHASE 13",
+        "End Date": "2026-10-24",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "AEG GROUP INC",
+        "Start Date": "2026-10-24",
+        "agency_slug": "department-of-defense",
+        "awarding_agency_id": 1173,
+        "generated_internal_id": "CONT_AWD_FA441926F0114_9700_FA805523A3011_9700",
+        "internal_id": 363652963
+      },
+      {
+        "Award Amount": 96234.0,
+        "Award ID": "FA441926F0112",
+        "Awarding Agency": "Department of Defense",
+        "Awarding Sub Agency": "Department of the Air Force",
+        "Contract Award Type": "BPA CALL",
+        "Description": "FY26 6434 UFR MSG CS AMW RADIO FLEET REPLACEMENT PHASE 12",
+        "End Date": "2026-10-24",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "AEG GROUP INC",
+        "Start Date": "2026-10-24",
+        "agency_slug": "department-of-defense",
+        "awarding_agency_id": 1173,
+        "generated_internal_id": "CONT_AWD_FA441926F0112_9700_FA805523A3011_9700",
+        "internal_id": 363652962
+      }
+    ],
+    "spending_level": "awards"
+  },
+  "tool": "get_award_history"
+}

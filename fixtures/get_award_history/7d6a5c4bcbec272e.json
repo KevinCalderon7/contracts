@@ -1,0 +1,216 @@
+{
+  "args": {
+    "agency": "Department of Labor",
+    "limit": 10,
+    "naics": "541512",
+    "sort": "recent",
+    "years": 3
+  },
+  "recorded_at": 1796316042.483614,
+  "response": {
+    "limit": 10,
+    "messages": [
+      "For searches, time period start and end dates are currently limited to an earliest date of 2007-10-01.  For data going back to 2000-10-01, use either the Custom Award Download feature on the website or one of our download or bulk_download API endpoints as listed on https://api.usaspending.gov/docs/endpoints. "
+    ],
+    "page_metadata": {
+      "hasNext": true,
+      "last_record_sort_value": "1756598400000",
+      "last_record_unique_id": 278397149,
+      "page": 1
+    },
+    "results": [
+      {
+        "Award Amount": 2631659.22,
+        "Award ID": "1605TA27F00002",
+        "Awarding Agency": "Department of Labor",
+        "Awarding Sub Agency": "Office of the Assistant Secretary for Administration and Management",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "OFFICE OF WORKERS COMPENSATION (OWCP) BUSINESS APPLICATION SUPPORT (OBAS) BRIDGE SERVICES",
+        "End Date": "2027-01-31",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "ASRC FEDERAL DATA NETWORK TECHNOLOGIES, LLC",
+        "Start Date": "2026-11-01",
+        "agency_slug": "department-of-labor",
+        "awarding_agency_id": 267,
+        "generated_internal_id": "CONT_AWD_1605TA27F00002_1605_47QTCA19D00FN_4732",
+        "internal_id": 363828555
+      },
+      {
+        "Award Amount": 337194.0,
+        "Award ID": "1605C226F00015",
+        "Awarding Agency": "Department of Labor",
+        "Awarding Sub Agency": "Office of the Assistant Secretary for Administration and Management",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "DEVELOPMENT OF SEMANTIC DATA MODEL FOR THE DEPARTMENT OF LABOR (DOL), OFFICE OF THE ASSISTANT SECRETARY FOR POLICY ( OASP), OFFICE OF THE CHIEF DATA AND ANALYTICS OFFICER (OCDAO) DIVISIONS.",
+        "End Date": "2027-09-29",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "ENTERPRISE KNOWLEDGE, LLC",
+        "Start Date": "2026-09-30",
+        "agency_slug": "department-of-labor",
+        "awarding_agency_id": 267,
+        "generated_internal_id": "CONT_AWD_1605C226F00015_1605_GS35F486DA_4732",
+        "internal_id": 361184741
+      },
+      {
+        "Award Amount": 63203.8,
+        "Award ID": "1605TB26F00135",
+        "Awarding Agency": "Department of Labor",
+        "Awarding Sub Agency": "Office of the Assistant Secretary for Administration and Management",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "3-D OFFICE IMAGE CAPTURING TOOL FOR OFO SPACE PROJECT MANAGERS TO DEVELOP RENDERINGS OF OFFICE SPACE LAYOUTS AND ACCURATE MEASUREMENTS FOR PLANNING, DESIGN, AND SPACE UTILIZATION.",
+        "End Date": "2027-09-29",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "AEG GROUP INC",
+        "Start Date": "2026-09-25",
+        "agency_slug": "department-of-labor",
+        "awarding_agency_id": 267,
+        "generated_internal_id": "CONT_AWD_1605TB26F00135_1605_GS35F0090X_4732",
+        "internal_id": 362777542
+      },
+      {
+        "Award Amount": 2810358.56,
+        "Award ID": "1605TA26F00036",
+        "Awarding Agency": "Department of Labor",
+        "Awarding Sub Agency": "Office of the Assistant Secretary for Administration and Management",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "DOL ENTERPRISE AI SOLUTION DELIVERY AND SUPPORT SERVICES (OCIO)",
+        "End Date": "2027-09-20",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "SWINGTECH CONSULTING INC.",
+        "Start Date": "2026-09-21",
+        "agency_slug": "department-of-labor",
+        "awarding_agency_id": 267,
+        "generated_internal_id": "CONT_AWD_1605TA26F00036_1605_GS35F0149Y_4732",
+        "internal_id": 362381534
+      },
+      {
+        "Award Amount": 322303.43,
+        "Award ID": "1605TA26F00008",
+        "Awarding Agency": "Department of Labor",
+        "Awarding Sub Agency": "Office of the Assistant Secretary for Administration and Management",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "DOL OFFICE OF THE ASSISTANCE SECRETARY FOR POLICY (OASP) EMPLOYMENT LAWS ASSISTANCE FOR WORKERS AND SMALL BUSINESSES (ELAWS) TECHNICAL AND SUPPORT SERVICES - GSA MAS",
+        "End Date": "2027-03-31",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "A1FED INCORPORATED",
+        "Start Date": "2026-05-16",
+        "agency_slug": "department-of-labor",
+        "awarding_agency_id": 267,
+        "generated_internal_id": "CONT_AWD_1605TA26F00008_1605_47QTCA20D005M_4732",
+        "internal_id": 357639588
+      },
+      {
+        "Award Amount": 133797.41,
+        "Award ID": "1605TB26F00011",
+        "Awarding Agency": "Department of Labor",
+        "Awarding Sub Agency": "Office of the Assistant Secretary for Administration and Management",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "MSHA NEXGENIS, PROTOTYPE SOLUTION FOR AI-ASSISTED INSPECTIONS. ORDER TO OBTAIN NEXGENIS, HEADSET PROTOTYPE SOLUTION FOR AI-ASSISTED INSPECTIONS WITH A PERIOD OF PERFORMANCE FROM FEBRUARY 1, 2026, THROUGH SEPTEMBER 30,2026.",
+        "End Date": "2026-09-30",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "CUSTOMER VALUE PARTNERS, LLC",
+        "Start Date": "2026-02-01",
+        "agency_slug": "department-of-labor",
+        "awarding_agency_id": 267,
+        "generated_internal_id": "CONT_AWD_1605TB26F00011_1605_47QTCA19D00EH_4732",
+        "internal_id": 354765349
+      },
+      {
+        "Award Amount": 1763194.25,
+        "Award ID": "1605TA25F00032",
+        "Awarding Agency": "Department of Labor",
+        "Awarding Sub Agency": "Office of the Assistant Secretary for Administration and Management",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "CONTRACTOR WILL PROVIDE INPUT, EXPERTISE, RECOMMENDATIONS, AND GUIDANCE TO DOL/ETA SCSEP STAFF AND ON THE GPMS FOR THE END-USER SUPPORT. WILL WORK IN COORDINATION WITH OTHER ETA CONTRACTOR(S) ON MAJOR TRAINING ACTIVITIES SUCH AS TA AND TRAINING CONFE",
+        "End Date": "2027-09-29",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "NTOUCH-BCT STRATEGIES LLC",
+        "Start Date": "2025-09-30",
+        "agency_slug": "department-of-labor",
+        "awarding_agency_id": 267,
+        "generated_internal_id": "CONT_AWD_1605TA25F00032_1605_47QTCB22D0660_4732",
+        "internal_id": 278397162
+      },
+      {
+        "Award Amount": 2081998.55,
+        "Award ID": "1605TA25F00031",
+        "Awarding Agency": "Department of Labor",
+        "Awarding Sub Agency": "Office of the Assistant Secretary for Administration and Management",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "GSA 8(A) STARS III DIRECT AWARD TO ILABS INC. FOR VGRS DME AND O&M SUPPORT SERVICES",
+        "End Date": "2027-11-11",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "ILABS INC",
+        "Start Date": "2025-09-29",
+        "agency_slug": "department-of-labor",
+        "awarding_agency_id": 267,
+        "generated_internal_id": "CONT_AWD_1605TA25F00031_1605_47QTCB21D0367_4732",
+        "internal_id": 278397161
+      },
+      {
+        "Award Amount": 2370484.2,
+        "Award ID": "1605C525F00025",
+        "Awarding Agency": "Department of Labor",
+        "Awarding Sub Agency": "Office of the Assistant Secretary for Administration and Management",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "PARTNERSHIP ON EMPLOYMENT AND ACCESSIBLE TECHNOLOGY (PEAT) INITIATIVE.",
+        "End Date": "2027-09-28",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "CTW SOLUTIONS LLC",
+        "Start Date": "2025-09-29",
+        "agency_slug": "department-of-labor",
+        "awarding_agency_id": 267,
+        "generated_internal_id": "CONT_AWD_1605C525F00025_1605_47QTCA21D00BJ_4732",
+        "internal_id": 278394368
+      },
+      {
+        "Award Amount": 135942.03,
+        "Award ID": "1605TA25F00014",
+        "Awarding Agency": "Department of Labor",
+        "Awarding Sub Agency": "Office of the Assistant Secretary for Administration and Management",
+        "Contract Award Type": "BPA CALL",
+        "Description": "NEXTGEN NEWS RELEASE SYSTEM (NEXTGEN) SECURITY ASSESSMENT PROJECT SUPPORT SERVICES",
+        "End Date": "2026-02-28",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "DELOITTE CONSULTING LLP",
+        "Start Date": "2025-08-31",
+        "agency_slug": "department-of-labor",
+        "awarding_agency_id": 267,
+        "generated_internal_id": "CONT_AWD_1605TA25F00014_1605_1605DC19A0016_1605",
+        "internal_id": 278397149
+      }
+    ],
+    "spending_level": "awards"
+  },
+  "tool": "get_award_history"
+}

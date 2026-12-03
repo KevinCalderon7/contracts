@@ -1,0 +1,216 @@
+{
+  "args": {
+    "agency": "Department of Homeland Security",
+    "limit": 10,
+    "naics": "541512",
+    "sort": "recent",
+    "years": 3
+  },
+  "recorded_at": 1796316037.9757164,
+  "response": {
+    "limit": 10,
+    "messages": [
+      "For searches, time period start and end dates are currently limited to an earliest date of 2007-10-01.  For data going back to 2000-10-01, use either the Custom Award Download feature on the website or one of our download or bulk_download API endpoints as listed on https://api.usaspending.gov/docs/endpoints. "
+    ],
+    "page_metadata": {
+      "hasNext": true,
+      "last_record_sort_value": "1790726400000",
+      "last_record_unique_id": 363156216,
+      "page": 1
+    },
+    "results": [
+      {
+        "Award Amount": 202398.69,
+        "Award ID": "70ZH0327FBSX00001",
+        "Awarding Agency": "Department of Homeland Security",
+        "Awarding Sub Agency": "U.S. Coast Guard",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "DATABASE SERVICES",
+        "End Date": "2027-04-06",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "D9TECH RESOURCES LLC",
+        "Start Date": "2026-12-07",
+        "agency_slug": "department-of-homeland-security",
+        "awarding_agency_id": 766,
+        "generated_internal_id": "CONT_AWD_70ZH0327FBSX00001_7008_47QTCB21D0231_4732",
+        "internal_id": 363936292
+      },
+      {
+        "Award Amount": 2422743.09,
+        "Award ID": "70FA3027C00000001",
+        "Awarding Agency": "Department of Homeland Security",
+        "Awarding Sub Agency": "Federal Emergency Management Agency",
+        "Contract Award Type": "DEFINITIVE CONTRACT",
+        "Description": "THE PURPOSE OF THIS REQUIREMENT IS TO PROCURE ASSET TRACKING MANAGEMENT MAINTENANCE AND SERVICES FOR THE LOGISTICS SUPPLY CHAIN MANAGEMENT SYSTEM-CLOUD IN SUPPORT OF THE LOGISTICS MANAGEMENT DIRECTORATE.",
+        "End Date": "2027-03-17",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "SIERRA WIRELESS AMERICA, INC.",
+        "Start Date": "2026-11-07",
+        "agency_slug": "department-of-homeland-security",
+        "awarding_agency_id": 766,
+        "generated_internal_id": "CONT_AWD_70FA3027C00000001_7022_-NONE-_-NONE-",
+        "internal_id": 363909964
+      },
+      {
+        "Award Amount": 108191.41,
+        "Award ID": "70Z04427FOTI60001",
+        "Awarding Agency": "Department of Homeland Security",
+        "Awarding Sub Agency": "U.S. Coast Guard",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "C5I-PEO REQUIREMENTS AND ENTERPRISE ARCHITECTURE SERVICES (CREAS)",
+        "End Date": "2027-10-28",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "QUASARS-JPI JV LLC",
+        "Start Date": "2026-10-29",
+        "agency_slug": "department-of-homeland-security",
+        "awarding_agency_id": 766,
+        "generated_internal_id": "CONT_AWD_70Z04427FOTI60001_7008_47QTCC26DH023_4732",
+        "internal_id": 363774368
+      },
+      {
+        "Award Amount": 205926.37,
+        "Award ID": "70FB7027F00000003",
+        "Awarding Agency": "Department of Homeland Security",
+        "Awarding Sub Agency": "Federal Emergency Management Agency",
+        "Contract Award Type": "BPA CALL",
+        "Description": "THE PURPOSE OF THIS FIRM FIXED PRICE CALL ORDER IS TO OBTAIN AERIAL IMAGERY AND GEOSPATIAL LABOR FOR REGION 9 - COMMONWEALTH OF THE NORTHERN MARIANA ISLAND, TROPICAL CYCLONE CHAMPI DISASTER EVENT.",
+        "End Date": "2026-10-30",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "TM3 SOLUTIONS, INC.",
+        "Start Date": "2026-10-16",
+        "agency_slug": "department-of-homeland-security",
+        "awarding_agency_id": 766,
+        "generated_internal_id": "CONT_AWD_70FB7027F00000003_7022_70FB7025A00000001_7022",
+        "internal_id": 363794417
+      },
+      {
+        "Award Amount": 166130.12,
+        "Award ID": "70FB7027F00000002",
+        "Awarding Agency": "Department of Homeland Security",
+        "Awarding Sub Agency": "Federal Emergency Management Agency",
+        "Contract Award Type": "BPA CALL",
+        "Description": "THE PURPOSE OF THIS FIRM FIXED PRICE CALL ORDER IS TO OBTAIN AERIAL IMAGERY AND GEOSPATIAL LABOR FOR REGION 9 - GUAM, TROPICAL CYCLONE CHAMPI DISASTER EVENT.",
+        "End Date": "2026-10-23",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "TM3 SOLUTIONS, INC.",
+        "Start Date": "2026-10-16",
+        "agency_slug": "department-of-homeland-security",
+        "awarding_agency_id": 766,
+        "generated_internal_id": "CONT_AWD_70FB7027F00000002_7022_70FB7025A00000001_7022",
+        "internal_id": 363657192
+      },
+      {
+        "Award Amount": 39007.22,
+        "Award ID": "70FB7027F00000001",
+        "Awarding Agency": "Department of Homeland Security",
+        "Awarding Sub Agency": "Federal Emergency Management Agency",
+        "Contract Award Type": "BPA CALL",
+        "Description": "THE PURPOSE OF THIS FIRM FIXED PRICE CALL ORDER IS TO OBTAIN GEOSPATIAL LABOR FOR TROPICAL CYCLONE ISAIAS FLOODING EVENT.",
+        "End Date": "2026-10-15",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "TM3 SOLUTIONS, INC.",
+        "Start Date": "2026-10-08",
+        "agency_slug": "department-of-homeland-security",
+        "awarding_agency_id": 766,
+        "generated_internal_id": "CONT_AWD_70FB7027F00000001_7022_70FB7025A00000001_7022",
+        "internal_id": 363579054
+      },
+      {
+        "Award Amount": 38331.48,
+        "Award ID": "70Z0G326FISD50007",
+        "Awarding Agency": "Department of Homeland Security",
+        "Awarding Sub Agency": "U.S. Coast Guard",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "SERVICES: MATERIAL AND SERVICES FOR CABLING PROJECT AT THE MARITIME INTELLIGENCE FUSION CENTER ATLANTIC (MIFC-LANT) LOCATED IN VIRGINIA BEACH, VA.",
+        "End Date": "2027-09-29",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "SPHERE DEFENSE SYSTEMS LLC",
+        "Start Date": "2026-09-30",
+        "agency_slug": "department-of-homeland-security",
+        "awarding_agency_id": 766,
+        "generated_internal_id": "CONT_AWD_70Z0G326FISD50007_7008_47QTCB21D0013_4732",
+        "internal_id": 363156474
+      },
+      {
+        "Award Amount": 193056.0,
+        "Award ID": "70T05026F5500N006",
+        "Awarding Agency": "Department of Homeland Security",
+        "Awarding Sub Agency": "Transportation Security Administration",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "IT SYSTEMS SUPPORT FOR THE TV STUDIO AND MULTIMEDIA DIVISION",
+        "End Date": "2027-09-29",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "ELEGANT ENTERPRISE-WIDE SOLUTIONS, INC.",
+        "Start Date": "2026-09-30",
+        "agency_slug": "department-of-homeland-security",
+        "awarding_agency_id": 766,
+        "generated_internal_id": "CONT_AWD_70T05026F5500N006_7013_75N98120D00217_7529",
+        "internal_id": 363156327
+      },
+      {
+        "Award Amount": 642472.18,
+        "Award ID": "70RDA226FR0000072",
+        "Awarding Agency": "Department of Homeland Security",
+        "Awarding Sub Agency": "Office of Procurement Operations",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "OFFICE OF HOMELAND SECURITY STATISTICS REPORT AUTOMATION SUPPORT",
+        "End Date": "2027-09-29",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "SKYWARD IT SOLUTIONS, LLC",
+        "Start Date": "2026-09-30",
+        "agency_slug": "department-of-homeland-security",
+        "awarding_agency_id": 766,
+        "generated_internal_id": "CONT_AWD_70RDA226FR0000072_7001_47QTCA19D00AB_4732",
+        "internal_id": 363156235
+      },
+      {
+        "Award Amount": 2000000.0,
+        "Award ID": "70RDA126FR0000047",
+        "Awarding Agency": "Department of Homeland Security",
+        "Awarding Sub Agency": "Office of Procurement Operations",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "DHS ID CORE PRODUCT ENHANCEMENTS TO SUPPORT THE DEPARTMENTS ENTERPRISE PROGRAM.",
+        "End Date": "2027-09-29",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "GUIDEHOUSE LLP",
+        "Start Date": "2026-09-30",
+        "agency_slug": "department-of-homeland-security",
+        "awarding_agency_id": 766,
+        "generated_internal_id": "CONT_AWD_70RDA126FR0000047_7001_70RDAD23D00000002_7001",
+        "internal_id": 363156216
+      }
+    ],
+    "spending_level": "awards"
+  },
+  "tool": "get_award_history"
+}

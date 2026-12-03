@@ -1,0 +1,25 @@
+{
+  "args": {
+    "agency": "Federal Deposit Insurance Corporation",
+    "limit": 10,
+    "naics": "541519",
+    "sort": "recent",
+    "years": 3
+  },
+  "recorded_at": 1796316063.4395237,
+  "response": {
+    "limit": 10,
+    "messages": [
+      "For searches, time period start and end dates are currently limited to an earliest date of 2007-10-01.  For data going back to 2000-10-01, use either the Custom Award Download feature on the website or one of our download or bulk_download API endpoints as listed on https://api.usaspending.gov/docs/endpoints. "
+    ],
+    "page_metadata": {
+      "hasNext": false,
+      "last_record_sort_value": "None",
+      "last_record_unique_id": null,
+      "page": 1
+    },
+    "results": [],
+    "spending_level": "awards"
+  },
+  "tool": "get_award_history"
+}

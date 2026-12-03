@@ -1,0 +1,108 @@
+{
+  "args": {
+    "agency": "Department of Veterans Affairs",
+    "limit": 10,
+    "naics": "541519",
+    "years": 3
+  },
+  "recorded_at": 1796316060.8334196,
+  "response": {
+    "category": "recipient",
+    "limit": 10,
+    "messages": [
+      "For searches, time period start and end dates are currently limited to an earliest date of 2007-10-01.  For data going back to 2000-10-01, use either the Custom Award Download feature on the website or one of our download or bulk_download API endpoints as listed on https://api.usaspending.gov/docs/endpoints. ",
+      "'subawards' will be deprecated in the future. Set \u2018spending_level\u2019 to \u2018subawards\u2019 instead. See documentation for more information. "
+    ],
+    "page_metadata": {
+      "hasNext": true,
+      "hasPrevious": false,
+      "next": 2,
+      "page": 1,
+      "previous": null
+    },
+    "results": [
+      {
+        "amount": 1418785923.33,
+        "code": "808862598",
+        "name": "V3GATE, LLC",
+        "recipient_id": "d46ad2a7-ed19-9535-4f24-787705845610-C",
+        "total_outlays": null,
+        "uei": "J4KHM5JY79E3"
+      },
+      {
+        "amount": 784732996.43,
+        "code": "809887164",
+        "name": "THUNDERCAT TECHNOLOGY, LLC",
+        "recipient_id": "dbceb126-f729-60e7-d55a-ba235f519653-C",
+        "total_outlays": null,
+        "uei": "UER4AJLUB8D5"
+      },
+      {
+        "amount": 754832411.53,
+        "code": "089896737",
+        "name": "FOUR POINTS TECHNOLOGY, L.L.C.",
+        "recipient_id": "2a4d3db7-e268-7b36-3610-c75337f0b7e1-C",
+        "total_outlays": null,
+        "uei": "H1KHJPJH9R51"
+      },
+      {
+        "amount": 502053562.8,
+        "code": "965431815",
+        "name": "MINBURN TECHNOLOGY GROUP, LLC",
+        "recipient_id": "625ff1da-e9a2-cbdc-c8b3-fdd521fd1efc-C",
+        "total_outlays": null,
+        "uei": "WN8JFVZTBCA5"
+      },
+      {
+        "amount": 486136554.76,
+        "code": "079535234",
+        "name": "METGREEN SOLUTIONS INC",
+        "recipient_id": "2f9b400e-dc80-c49f-f49b-d0f639359e45-C",
+        "total_outlays": null,
+        "uei": "J4TDZHLCUGW3"
+      },
+      {
+        "amount": 295829594.58,
+        "code": "160759135",
+        "name": "ALVAREZ LLC",
+        "recipient_id": "d55dabdb-0c89-b6e8-e4f5-5817d2be7b63-C",
+        "total_outlays": null,
+        "uei": "Y928UVG75CT6"
+      },
+      {
+        "amount": 228660450.67,
+        "code": "080175220",
+        "name": "CACI NSS, LLC",
+        "recipient_id": "49aa319d-7bfb-ef1b-d43e-e82eed09d3bf-C",
+        "total_outlays": null,
+        "uei": "EELEC8QCC3N8"
+      },
+      {
+        "amount": 226060260.0,
+        "code": "968451591",
+        "name": "ALL POINTS LOGISTICS, LLC",
+        "recipient_id": "ba2921b4-1e9e-7e4d-00f1-c3a1f903a4c1-C",
+        "total_outlays": null,
+        "uei": "KNDAEKSMLLE4"
+      },
+      {
+        "amount": 155240433.37,
+        "code": "781797712",
+        "name": "EMERGENT, LLC",
+        "recipient_id": "d20dbc28-ffde-003c-e506-9e3a16d343b6-C",
+        "total_outlays": null,
+        "uei": "NUNVJJM2UYY1"
+      },
+      {
+        "amount": 134758165.57,
+        "code": "187107958",
+        "name": "DELOITTE & TOUCHE LLP",
+        "recipient_id": "921ab747-c89d-0aa2-e86e-5fa9b858e626-C",
+        "total_outlays": null,
+        "uei": "F9KSDU7L9VP6"
+      }
+    ],
+    "spending_level": "transactions"
+  },
+  "tool": "get_top_competitors"
+}

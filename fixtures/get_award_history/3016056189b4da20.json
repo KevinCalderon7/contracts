@@ -1,0 +1,216 @@
+{
+  "args": {
+    "agency": "Department of Health and Human Services",
+    "limit": 10,
+    "naics": "541519",
+    "sort": "recent",
+    "years": 3
+  },
+  "recorded_at": 1796316054.2376845,
+  "response": {
+    "limit": 10,
+    "messages": [
+      "For searches, time period start and end dates are currently limited to an earliest date of 2007-10-01.  For data going back to 2000-10-01, use either the Custom Award Download feature on the website or one of our download or bulk_download API endpoints as listed on https://api.usaspending.gov/docs/endpoints. "
+    ],
+    "page_metadata": {
+      "hasNext": true,
+      "last_record_sort_value": "1796083200000",
+      "last_record_unique_id": 367354095,
+      "page": 1
+    },
+    "results": [
+      {
+        "Award Amount": 4426530.4,
+        "Award ID": "75R60227F34001",
+        "Awarding Agency": "Department of Health and Human Services",
+        "Awarding Sub Agency": "Health Resources and Services Administration",
+        "Contract Award Type": "BPA CALL",
+        "Description": "OIT-SERVICES42 C 7643 - ORDER A - OPERATIONS AND CONTINUOUS MONITORING INFORMATION SYSTEMS CYBER SECURITY AND PRIVACY SERVICES BPA",
+        "End Date": "2028-01-31",
+        "NAICS": {
+          "code": "541519",
+          "description": "OTHER COMPUTER RELATED SERVICES"
+        },
+        "Recipient Name": "CYBERDATA TECHNOLOGIES, INC.",
+        "Start Date": "2027-02-01",
+        "agency_slug": "department-of-health-and-human-services",
+        "awarding_agency_id": 806,
+        "generated_internal_id": "CONT_AWD_75R60227F34001_7526_75R60227A00005_7526",
+        "internal_id": 364175063
+      },
+      {
+        "Award Amount": 32929.5,
+        "Award ID": "7571TE27F80037",
+        "Awarding Agency": "Department of Health and Human Services",
+        "Awarding Sub Agency": "Office of the Assistant Secretary for Financial Resources",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "ADOBE CREATIVE CLOUD LICENSE SUBSCRIPTION",
+        "End Date": "2027-12-22",
+        "NAICS": {
+          "code": "541519",
+          "description": "OTHER COMPUTER RELATED SERVICES"
+        },
+        "Recipient Name": "SOFTWARE INFORMATION RESOURCE CORP.",
+        "Start Date": "2026-12-23",
+        "agency_slug": "department-of-health-and-human-services",
+        "awarding_agency_id": 806,
+        "generated_internal_id": "CONT_AWD_7571TE27F80037_7571_NNG15SD74B_8000",
+        "internal_id": 365380104
+      },
+      {
+        "Award Amount": 52692.0,
+        "Award ID": "7571TE27F80045",
+        "Awarding Agency": "Department of Health and Human Services",
+        "Awarding Sub Agency": "Office of the Assistant Secretary for Financial Resources",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "PUPPET ENTERPRISE RENEWAL - NIH/NIAID",
+        "End Date": "2027-12-13",
+        "NAICS": {
+          "code": "541519",
+          "description": "OTHER COMPUTER RELATED SERVICES"
+        },
+        "Recipient Name": "NEW TECH SOLUTIONS, INC.",
+        "Start Date": "2026-12-14",
+        "agency_slug": "department-of-health-and-human-services",
+        "awarding_agency_id": 806,
+        "generated_internal_id": "CONT_AWD_7571TE27F80045_7571_NNG15SC82B_8000",
+        "internal_id": 367386631
+      },
+      {
+        "Award Amount": 12575.74,
+        "Award ID": "7571TE27F80027",
+        "Awarding Agency": "Department of Health and Human Services",
+        "Awarding Sub Agency": "Office of the Assistant Secretary for Financial Resources",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "OPSGENIE ANNUAL RENEWAL - NIH/NLM",
+        "End Date": "2027-04-04",
+        "NAICS": {
+          "code": "541519",
+          "description": "OTHER COMPUTER RELATED SERVICES"
+        },
+        "Recipient Name": "SOFTWARE INFORMATION RESOURCE CORP.",
+        "Start Date": "2026-12-05",
+        "agency_slug": "department-of-health-and-human-services",
+        "awarding_agency_id": 806,
+        "generated_internal_id": "CONT_AWD_7571TE27F80027_7571_NNG15SD74B_8000",
+        "internal_id": 363910129
+      },
+      {
+        "Award Amount": 18017.0,
+        "Award ID": "7571TE27F80048",
+        "Awarding Agency": "Department of Health and Human Services",
+        "Awarding Sub Agency": "Office of the Assistant Secretary for Financial Resources",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "RED HAT ANSIBLE SUBSCRIPTION RENEWAL - NIH/NIAID",
+        "End Date": "2027-12-01",
+        "NAICS": {
+          "code": "541519",
+          "description": "OTHER COMPUTER RELATED SERVICES"
+        },
+        "Recipient Name": "FCN, INC.",
+        "Start Date": "2026-12-02",
+        "agency_slug": "department-of-health-and-human-services",
+        "awarding_agency_id": 806,
+        "generated_internal_id": "CONT_AWD_7571TE27F80048_7571_NNG15SC71B_8000",
+        "internal_id": 367984552
+      },
+      {
+        "Award Amount": 952913.98,
+        "Award ID": "7571TE27F80051",
+        "Awarding Agency": "Department of Health and Human Services",
+        "Awarding Sub Agency": "Office of the Assistant Secretary for Financial Resources",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "NIH CIT MATHLAB SOFTWARE RENEWAL",
+        "End Date": "2027-11-30",
+        "NAICS": {
+          "code": "541519",
+          "description": "OTHER COMPUTER RELATED SERVICES"
+        },
+        "Recipient Name": "LYME COMPUTER SYSTEMS, INC.",
+        "Start Date": "2026-12-01",
+        "agency_slug": "department-of-health-and-human-services",
+        "awarding_agency_id": 806,
+        "generated_internal_id": "CONT_AWD_7571TE27F80051_7571_NNG15SC80B_8000",
+        "internal_id": 368399770
+      },
+      {
+        "Award Amount": 96352.0,
+        "Award ID": "7571TE27F80050",
+        "Awarding Agency": "Department of Health and Human Services",
+        "Awarding Sub Agency": "Office of the Assistant Secretary for Financial Resources",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "NIH CIT FAXCOM/SEFT SERVER, LICENSES, AND MAINTENANCE",
+        "End Date": "2027-11-30",
+        "NAICS": {
+          "code": "541519",
+          "description": "OTHER COMPUTER RELATED SERVICES"
+        },
+        "Recipient Name": "ENTERPRISE TECHNOLOGY SOLUTIONS, INC.",
+        "Start Date": "2026-12-01",
+        "agency_slug": "department-of-health-and-human-services",
+        "awarding_agency_id": 806,
+        "generated_internal_id": "CONT_AWD_7571TE27F80050_7571_NNG15SD76B_8000",
+        "internal_id": 368399769
+      },
+      {
+        "Award Amount": 129504.0,
+        "Award ID": "7571PS27F68014",
+        "Awarding Agency": "Department of Health and Human Services",
+        "Awarding Sub Agency": "Office of the Assistant Secretary for Financial Resources",
+        "Contract Award Type": "BPA CALL",
+        "Description": "IT SUBSCRIPTION SERVICE FOR NCATS",
+        "End Date": "2027-11-30",
+        "NAICS": {
+          "code": "541519",
+          "description": "OTHER COMPUTER RELATED SERVICES"
+        },
+        "Recipient Name": "GARTNER, INC.",
+        "Start Date": "2026-12-01",
+        "agency_slug": "department-of-health-and-human-services",
+        "awarding_agency_id": 806,
+        "generated_internal_id": "CONT_AWD_7571PS27F68014_7571_7571PS26A00003_7571",
+        "internal_id": 368399767
+      },
+      {
+        "Award Amount": 65059.1,
+        "Award ID": "7571TE27F80034",
+        "Awarding Agency": "Department of Health and Human Services",
+        "Awarding Sub Agency": "Office of the Assistant Secretary for Financial Resources",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "NIH NIAMS SUMO LOGIC RENEWAL",
+        "End Date": "2027-11-30",
+        "NAICS": {
+          "code": "541519",
+          "description": "OTHER COMPUTER RELATED SERVICES"
+        },
+        "Recipient Name": "GOVSMART, INC.",
+        "Start Date": "2026-12-01",
+        "agency_slug": "department-of-health-and-human-services",
+        "awarding_agency_id": 806,
+        "generated_internal_id": "CONT_AWD_7571TE27F80034_7571_NNG15SD11B_8000",
+        "internal_id": 367370129
+      },
+      {
+        "Award Amount": 654924.0,
+        "Award ID": "7571PS27F68013",
+        "Awarding Agency": "Department of Health and Human Services",
+        "Awarding Sub Agency": "Office of the Assistant Secretary for Financial Resources",
+        "Contract Award Type": "BPA CALL",
+        "Description": "SUBSCRIPTION SERVICES IT LEADERS",
+        "End Date": "2027-11-30",
+        "NAICS": {
+          "code": "541519",
+          "description": "OTHER COMPUTER RELATED SERVICES"
+        },
+        "Recipient Name": "GARTNER, INC.",
+        "Start Date": "2026-12-01",
+        "agency_slug": "department-of-health-and-human-services",
+        "awarding_agency_id": 806,
+        "generated_internal_id": "CONT_AWD_7571PS27F68013_7571_7571PS26A00003_7571",
+        "internal_id": 367354095
+      }
+    ],
+    "spending_level": "awards"
+  },
+  "tool": "get_award_history"
+}

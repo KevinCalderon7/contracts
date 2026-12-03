@@ -1,0 +1,216 @@
+{
+  "args": {
+    "agency": "Department of Homeland Security",
+    "limit": 10,
+    "naics": "541519",
+    "sort": "recent",
+    "years": 3
+  },
+  "recorded_at": 1796316056.1418366,
+  "response": {
+    "limit": 10,
+    "messages": [
+      "For searches, time period start and end dates are currently limited to an earliest date of 2007-10-01.  For data going back to 2000-10-01, use either the Custom Award Download feature on the website or one of our download or bulk_download API endpoints as listed on https://api.usaspending.gov/docs/endpoints. "
+    ],
+    "page_metadata": {
+      "hasNext": true,
+      "last_record_sort_value": "1795996800000",
+      "last_record_unique_id": 367378438,
+      "page": 1
+    },
+    "results": [
+      {
+        "Award Amount": 813495.17,
+        "Award ID": "70SBUR27F00000006",
+        "Awarding Agency": "Department of Homeland Security",
+        "Awarding Sub Agency": "U.S. Citizenship and Immigration Services",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "HIGH VOLUME SCANNER (HVS) HARDWARE MAINTENANCE SUPPORT SERVICES FOR THE SERVICE CENTER OPERATIONS DIRECTORATE - 131 SCANNERS",
+        "End Date": "2028-01-03",
+        "NAICS": {
+          "code": "541519",
+          "description": "OTHER COMPUTER RELATED SERVICES"
+        },
+        "Recipient Name": "WILDFLOWER INTERNATIONAL, LTD.",
+        "Start Date": "2027-01-04",
+        "agency_slug": "department-of-homeland-security",
+        "awarding_agency_id": 766,
+        "generated_internal_id": "CONT_AWD_70SBUR27F00000006_7003_NNG15SD05B_8000",
+        "internal_id": 364019310
+      },
+      {
+        "Award Amount": 25371.51,
+        "Award ID": "70Z0G327FAPP40003",
+        "Awarding Agency": "Department of Homeland Security",
+        "Awarding Sub Agency": "U.S. Coast Guard",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "SOFTWARE: TOAD SOFTWARE MAINTENANCE RENEWAL",
+        "End Date": "2027-12-31",
+        "NAICS": {
+          "code": "541519",
+          "description": "OTHER COMPUTER RELATED SERVICES"
+        },
+        "Recipient Name": "NEW TECH SOLUTIONS, INC.",
+        "Start Date": "2027-01-01",
+        "agency_slug": "department-of-homeland-security",
+        "awarding_agency_id": 766,
+        "generated_internal_id": "CONT_AWD_70Z0G327FAPP40003_7008_NNG15SC82B_8000",
+        "internal_id": 367370097
+      },
+      {
+        "Award Amount": 19457.01,
+        "Award ID": "70FB7027F00000006",
+        "Awarding Agency": "Department of Homeland Security",
+        "Awarding Sub Agency": "Federal Emergency Management Agency",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "THE PURPOSE OF THIS TASK ORDER IS TO PROVIDE FUNDING FOR OPTION YEAR 1 FOR IDENTITY VERIFICATION & IDENTITY AUTHENTICATION SERVICES IN SUPPORT OF THE RECOVERY TECHNOLOGY PROGRAMS DIVISION.",
+        "End Date": "2027-12-30",
+        "NAICS": {
+          "code": "541519",
+          "description": "OTHER COMPUTER RELATED SERVICES"
+        },
+        "Recipient Name": "GUIDEHOUSE INC.",
+        "Start Date": "2026-12-31",
+        "agency_slug": "department-of-homeland-security",
+        "awarding_agency_id": 766,
+        "generated_internal_id": "CONT_AWD_70FB7027F00000006_7022_70FB7025D00000001_7022",
+        "internal_id": 367369998
+      },
+      {
+        "Award Amount": 414122.39,
+        "Award ID": "70SBUR26F00000177",
+        "Awarding Agency": "Department of Homeland Security",
+        "Awarding Sub Agency": "U.S. Citizenship and Immigration Services",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "USCIS HAS A REQUIREMENT FOR OPEN PATH HIGH VOLUME SCANNERS TO SUPPORT DIGITIZATION AND ELECTRONIC PROCESSING OF REQUESTS FOR EVIDENCE (RFE). THESE SCANNERS WILL SUPPORT OIDP IN KANSAS CITY AND INCREASE SCANNING CAPACITY. THE SCANNERS WILL HAVE SET UP",
+        "End Date": "2031-12-30",
+        "NAICS": {
+          "code": "541519",
+          "description": "OTHER COMPUTER RELATED SERVICES"
+        },
+        "Recipient Name": "AFFIGENT, LLC",
+        "Start Date": "2026-12-31",
+        "agency_slug": "department-of-homeland-security",
+        "awarding_agency_id": 766,
+        "generated_internal_id": "CONT_AWD_70SBUR26F00000177_7003_NNG15SC59B_8000",
+        "internal_id": 360966651
+      },
+      {
+        "Award Amount": 40816.33,
+        "Award ID": "70SBUR27F00000022",
+        "Awarding Agency": "Department of Homeland Security",
+        "Awarding Sub Agency": "U.S. Citizenship and Immigration Services",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "ITEXT SOFTWARE SUBSCRIPTION IS A LIBRARY FOR CREATING AND EDITING PDF FILES. THE SOFTWARE SUPPORTS PDF FUNCTIONALITIES WITHIN APPLICATIONS, PROCESSES, AND PRODUCTS. POP 12/23/26-12/22/27",
+        "End Date": "2027-12-22",
+        "NAICS": {
+          "code": "541519",
+          "description": "OTHER COMPUTER RELATED SERVICES"
+        },
+        "Recipient Name": "BAHFED CORP",
+        "Start Date": "2026-12-23",
+        "agency_slug": "department-of-homeland-security",
+        "awarding_agency_id": 766,
+        "generated_internal_id": "CONT_AWD_70SBUR27F00000022_7003_NNG15SD09B_8000",
+        "internal_id": 368399661
+      },
+      {
+        "Award Amount": 35469.15,
+        "Award ID": "70T03027F8503N001",
+        "Awarding Agency": "Department of Homeland Security",
+        "Awarding Sub Agency": "Transportation Security Administration",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "DELIVERY ORDER FOR BRAND NAME PALO ALTO FLEX CREDITS BASE PERIOD AND ONE 12-MONTH OPTION YEAR.",
+        "End Date": "2027-09-29",
+        "NAICS": {
+          "code": "541519",
+          "description": "OTHER COMPUTER RELATED SERVICES"
+        },
+        "Recipient Name": "CMA TECHNOLOGY INC",
+        "Start Date": "2026-12-18",
+        "agency_slug": "department-of-homeland-security",
+        "awarding_agency_id": 766,
+        "generated_internal_id": "CONT_AWD_70T03027F8503N001_7013_NNG15SD71B_8000",
+        "internal_id": 367386620
+      },
+      {
+        "Award Amount": 90480.0,
+        "Award ID": "70FA3027F00000008",
+        "Awarding Agency": "Department of Homeland Security",
+        "Awarding Sub Agency": "Federal Emergency Management Agency",
+        "Contract Award Type": "BPA CALL",
+        "Description": "CONTRACTOR TO PROVIDE 116 IRIDIUM SUBSCRIPTION AND 1 SATELLITE PHONE SERVICE IN ACCORDANCE WITH FEMA'S BLANKET PURCHASE AGREEMENT LISTED IN BLOCK 2 OF THIS ORDER, AND INMARSAT'S QUOTE-0009006 DATED 11/30/2026 (VERIFIED).",
+        "End Date": "2027-12-01",
+        "NAICS": {
+          "code": "541519",
+          "description": "OTHER COMPUTER RELATED SERVICES"
+        },
+        "Recipient Name": "INMARSAT GOVERNMENT, INC.",
+        "Start Date": "2026-12-02",
+        "agency_slug": "department-of-homeland-security",
+        "awarding_agency_id": 766,
+        "generated_internal_id": "CONT_AWD_70FA3027F00000008_7022_70FA3021A00000004_7022",
+        "internal_id": 367984470
+      },
+      {
+        "Award Amount": 3450096.0,
+        "Award ID": "70US0927F1DHS2686",
+        "Awarding Agency": "Department of Homeland Security",
+        "Awarding Sub Agency": "U.S. Secret Service",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "TASK ORDER FOR OSINT SUPPORT SERVICES.",
+        "End Date": "2027-11-30",
+        "NAICS": {
+          "code": "541519",
+          "description": "OTHER COMPUTER RELATED SERVICES"
+        },
+        "Recipient Name": "MONKTON, INC.",
+        "Start Date": "2026-12-01",
+        "agency_slug": "department-of-homeland-security",
+        "awarding_agency_id": 766,
+        "generated_internal_id": "CONT_AWD_70US0927F1DHS2686_7009_70US0926D70092102_7009",
+        "internal_id": 367984513
+      },
+      {
+        "Award Amount": 21710.0,
+        "Award ID": "70RTAC27FR0000001",
+        "Awarding Agency": "Department of Homeland Security",
+        "Awarding Sub Agency": "Office of Procurement Operations",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "TENABLE NESSUS PROFESSIONAL LICENSES",
+        "End Date": "2027-11-30",
+        "NAICS": {
+          "code": "541519",
+          "description": "OTHER COMPUTER RELATED SERVICES"
+        },
+        "Recipient Name": "ADVANCED COMPUTER CONCEPTS, INC.",
+        "Start Date": "2026-12-01",
+        "agency_slug": "department-of-homeland-security",
+        "awarding_agency_id": 766,
+        "generated_internal_id": "CONT_AWD_70RTAC27FR0000001_7001_NNG15SD60B_8000",
+        "internal_id": 367378431
+      },
+      {
+        "Award Amount": 11614859.76,
+        "Award ID": "70SBUR27F00000012",
+        "Awarding Agency": "Department of Homeland Security",
+        "Awarding Sub Agency": "U.S. Citizenship and Immigration Services",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "SALESFORCE CRM SOFTWARE SUPPORTS USCIS CALL CENTERS WITH REAL-TIME ACCESS TO CUSTOMER INFORMATION. IT IS A MODERN, INTEGRATED, AND CENTRALIZED CRM TOOL THAT PROVIDES A COMMON INTERFACE FOR ALL RELATED CUSTOMER INFORMATION, WHICH CAN BE ACCESSED, UPDA",
+        "End Date": "2027-11-29",
+        "NAICS": {
+          "code": "541519",
+          "description": "OTHER COMPUTER RELATED SERVICES"
+        },
+        "Recipient Name": "PANAMERICA COMPUTERS, INC.",
+        "Start Date": "2026-11-30",
+        "agency_slug": "department-of-homeland-security",
+        "awarding_agency_id": 766,
+        "generated_internal_id": "CONT_AWD_70SBUR27F00000012_7003_NNG15SD02B_8000",
+        "internal_id": 367378438
+      }
+    ],
+    "spending_level": "awards"
+  },
+  "tool": "get_award_history"
+}

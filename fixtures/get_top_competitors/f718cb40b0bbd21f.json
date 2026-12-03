@@ -1,0 +1,108 @@
+{
+  "args": {
+    "agency": "Department of Homeland Security",
+    "limit": 10,
+    "naics": "541519",
+    "years": 3
+  },
+  "recorded_at": 1796316057.3836186,
+  "response": {
+    "category": "recipient",
+    "limit": 10,
+    "messages": [
+      "For searches, time period start and end dates are currently limited to an earliest date of 2007-10-01.  For data going back to 2000-10-01, use either the Custom Award Download feature on the website or one of our download or bulk_download API endpoints as listed on https://api.usaspending.gov/docs/endpoints. ",
+      "'subawards' will be deprecated in the future. Set \u2018spending_level\u2019 to \u2018subawards\u2019 instead. See documentation for more information. "
+    ],
+    "page_metadata": {
+      "hasNext": true,
+      "hasPrevious": false,
+      "next": 2,
+      "page": 1,
+      "previous": null
+    },
+    "results": [
+      {
+        "amount": 563358483.05,
+        "code": "080175220",
+        "name": "CACI NSS, LLC",
+        "recipient_id": "49aa319d-7bfb-ef1b-d43e-e82eed09d3bf-C",
+        "total_outlays": null,
+        "uei": "EELEC8QCC3N8"
+      },
+      {
+        "amount": 534094670.35,
+        "code": "089896737",
+        "name": "FOUR POINTS TECHNOLOGY, L.L.C.",
+        "recipient_id": "2a4d3db7-e268-7b36-3610-c75337f0b7e1-C",
+        "total_outlays": null,
+        "uei": "H1KHJPJH9R51"
+      },
+      {
+        "amount": 478753058.85,
+        "code": "615378007",
+        "name": "FCN, INC.",
+        "recipient_id": "3792ca7f-d5d2-d89c-872b-8c64e4e6390e-C",
+        "total_outlays": null,
+        "uei": "JEANDJTZ8HJ3"
+      },
+      {
+        "amount": 384090083.53,
+        "code": "967488987",
+        "name": "LEIDOS, INC.",
+        "recipient_id": "0bf701d6-8935-ff83-f538-61a988d9e121-C",
+        "total_outlays": null,
+        "uei": "JSTDGZNFP4A3"
+      },
+      {
+        "amount": 285661581.08,
+        "code": "809887164",
+        "name": "THUNDERCAT TECHNOLOGY, LLC",
+        "recipient_id": "dbceb126-f729-60e7-d55a-ba235f519653-C",
+        "total_outlays": null,
+        "uei": "UER4AJLUB8D5"
+      },
+      {
+        "amount": 227986069.63,
+        "code": "957050883",
+        "name": "GOVPLACE, LLC",
+        "recipient_id": "8467a285-b38f-7ccf-fb4c-9c52c4762e7c-C",
+        "total_outlays": null,
+        "uei": "JMVMGGNJGA29"
+      },
+      {
+        "amount": 225240559.1,
+        "code": "166669742",
+        "name": "PANAMERICA COMPUTERS, INC.",
+        "recipient_id": "70e674ba-2d79-d6bb-37c8-a03189735d37-C",
+        "total_outlays": null,
+        "uei": "DPQEDJ6CXZM5"
+      },
+      {
+        "amount": 189612404.38,
+        "code": "623506107",
+        "name": "SWISH DATA CORPORATION",
+        "recipient_id": "84a05e3b-8abe-6d1d-7ed7-2027ad5179fc-C",
+        "total_outlays": null,
+        "uei": "DMERLBE3JR53"
+      },
+      {
+        "amount": 166597659.35,
+        "code": "020149303",
+        "name": "NEW TECH SOLUTIONS, INC.",
+        "recipient_id": "e0f8746a-9a3b-810a-257a-cae2d63868da-C",
+        "total_outlays": null,
+        "uei": "XK11LLUL61A7"
+      },
+      {
+        "amount": 159757910.36,
+        "code": "808862598",
+        "name": "V3GATE, LLC",
+        "recipient_id": "d46ad2a7-ed19-9535-4f24-787705845610-C",
+        "total_outlays": null,
+        "uei": "J4KHM5JY79E3"
+      }
+    ],
+    "spending_level": "transactions"
+  },
+  "tool": "get_top_competitors"
+}

@@ -1,0 +1,216 @@
+{
+  "args": {
+    "agency": "Department of Justice",
+    "limit": 10,
+    "naics": "541519",
+    "sort": "recent",
+    "years": 3
+  },
+  "recorded_at": 1796316058.24438,
+  "response": {
+    "limit": 10,
+    "messages": [
+      "For searches, time period start and end dates are currently limited to an earliest date of 2007-10-01.  For data going back to 2000-10-01, use either the Custom Award Download feature on the website or one of our download or bulk_download API endpoints as listed on https://api.usaspending.gov/docs/endpoints. "
+    ],
+    "page_metadata": {
+      "hasNext": true,
+      "last_record_sort_value": "1798675200000",
+      "last_record_unique_id": 361904753,
+      "page": 1
+    },
+    "results": [
+      {
+        "Award Amount": 348270.38,
+        "Award ID": "15BPCC26F00000096",
+        "Awarding Agency": "Department of Justice",
+        "Awarding Sub Agency": "Federal Prison System / Bureau of Prisons",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "OKTA CYBERSECURITY THAT ENCOMPASSES THE PROVISION OF COMPREHENSIVE MULTI-FACTOR AUTHENTICATION SERVICES TO OUR AGENCY'S INMATE PRIVATE CLOUD SYSTEM.",
+        "End Date": "2027-09-30",
+        "NAICS": {
+          "code": "541519",
+          "description": "OTHER COMPUTER RELATED SERVICES"
+        },
+        "Recipient Name": "V3GATE, LLC",
+        "Start Date": "2027-09-30",
+        "agency_slug": "department-of-justice",
+        "awarding_agency_id": 252,
+        "generated_internal_id": "CONT_AWD_15BPCC26F00000096_1540_NNG15SD27B_8000",
+        "internal_id": 359245729
+      },
+      {
+        "Award Amount": 33214.0,
+        "Award ID": "15JPPS26F00000168",
+        "Awarding Agency": "Department of Justice",
+        "Awarding Sub Agency": "Offices, Boards and Divisions",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "WXX27XXX HW NETAPP RENEWAL 15JPPS26F00000061 FY27 CO/COR: RAYCELA SIMMS / TAMARA HASTEY POP: 10/1/27 - 9/30/28",
+        "End Date": "2028-04-30",
+        "NAICS": {
+          "code": "541519",
+          "description": "OTHER COMPUTER RELATED SERVICES"
+        },
+        "Recipient Name": "COLOSSAL CONTRACTING LLC",
+        "Start Date": "2027-05-01",
+        "agency_slug": "department-of-justice",
+        "awarding_agency_id": 252,
+        "generated_internal_id": "CONT_AWD_15JPPS26F00000168_1501_NNG15SD72B_8000",
+        "internal_id": 363127689
+      },
+      {
+        "Award Amount": 0.0,
+        "Award ID": "15B51527F00000019",
+        "Awarding Agency": "Department of Justice",
+        "Awarding Sub Agency": "Federal Prison System / Bureau of Prisons",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "PHARMACY AUTOMATED DISPENSING MACHINES FCI TEXARKANA BIC#15BPCC25D00000025",
+        "End Date": "2027-03-31",
+        "NAICS": {
+          "code": "541519",
+          "description": "OTHER COMPUTER RELATED SERVICES"
+        },
+        "Recipient Name": "FOUR POINTS TECHNOLOGY, L.L.C.",
+        "Start Date": "2027-03-31",
+        "agency_slug": "department-of-justice",
+        "awarding_agency_id": 252,
+        "generated_internal_id": "CONT_AWD_15B51527F00000019_1540_15BNAS20DRCA00143_1540",
+        "internal_id": 363745171
+      },
+      {
+        "Award Amount": 5613.6,
+        "Award ID": "15JPSS25F00000432",
+        "Awarding Agency": "Department of Justice",
+        "Awarding Sub Agency": "Offices, Boards and Divisions",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "FY24 CISCO WEBEX",
+        "End Date": "2027-03-27",
+        "NAICS": {
+          "code": "541519",
+          "description": "OTHER COMPUTER RELATED SERVICES"
+        },
+        "Recipient Name": "DISYS SOLUTIONS, INC.",
+        "Start Date": "2027-03-27",
+        "agency_slug": "department-of-justice",
+        "awarding_agency_id": 252,
+        "generated_internal_id": "CONT_AWD_15JPSS25F00000432_1501_NNG15SD73B_8000",
+        "internal_id": 278315205
+      },
+      {
+        "Award Amount": 2320935.0,
+        "Award ID": "15F06726P0000877",
+        "Awarding Agency": "Department of Justice",
+        "Awarding Sub Agency": "Federal Bureau of Investigation",
+        "Contract Award Type": "PURCHASE ORDER",
+        "Description": "TACLANE",
+        "End Date": "2027-03-17",
+        "NAICS": {
+          "code": "541519",
+          "description": "OTHER COMPUTER RELATED SERVICES"
+        },
+        "Recipient Name": "GENERAL DYNAMICS MISSION SYSTEMS, INC.",
+        "Start Date": "2027-03-17",
+        "agency_slug": "department-of-justice",
+        "awarding_agency_id": 252,
+        "generated_internal_id": "CONT_AWD_15F06726P0000877_1549_-NONE-_-NONE-",
+        "internal_id": 362752866
+      },
+      {
+        "Award Amount": 5450910.26,
+        "Award ID": "15F06726F0001701",
+        "Awarding Agency": "Department of Justice",
+        "Awarding Sub Agency": "Federal Bureau of Investigation",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "FY26 Q4 ITBB HP PRINTERS",
+        "End Date": "2027-02-01",
+        "NAICS": {
+          "code": "541519",
+          "description": "OTHER COMPUTER RELATED SERVICES"
+        },
+        "Recipient Name": "NCS TECHNOLOGIES INC",
+        "Start Date": "2027-02-01",
+        "agency_slug": "department-of-justice",
+        "awarding_agency_id": 252,
+        "generated_internal_id": "CONT_AWD_15F06726F0001701_1549_NNG15SD85B_8000",
+        "internal_id": 362777219
+      },
+      {
+        "Award Amount": 18302036.1,
+        "Award ID": "15F06726F0001702",
+        "Awarding Agency": "Department of Justice",
+        "Awarding Sub Agency": "Federal Bureau of Investigation",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "FY26 Q4 ITBB DESKTOPS",
+        "End Date": "2027-02-01",
+        "NAICS": {
+          "code": "541519",
+          "description": "OTHER COMPUTER RELATED SERVICES"
+        },
+        "Recipient Name": "PARAGON MICRO INC",
+        "Start Date": "2027-02-01",
+        "agency_slug": "department-of-justice",
+        "awarding_agency_id": 252,
+        "generated_internal_id": "CONT_AWD_15F06726F0001702_1549_NNG15SD91B_8000",
+        "internal_id": 362599593
+      },
+      {
+        "Award Amount": 4082798.0,
+        "Award ID": "15F06727C0000076",
+        "Awarding Agency": "Department of Justice",
+        "Awarding Sub Agency": "Federal Bureau of Investigation",
+        "Contract Award Type": "DEFINITIVE CONTRACT",
+        "Description": "CJIS ELECTRIC",
+        "End Date": "2027-12-31",
+        "NAICS": {
+          "code": "541519",
+          "description": "OTHER COMPUTER RELATED SERVICES"
+        },
+        "Recipient Name": "MONONGAHELA POWER COMPANY",
+        "Start Date": "2027-01-01",
+        "agency_slug": "department-of-justice",
+        "awarding_agency_id": 252,
+        "generated_internal_id": "CONT_AWD_15F06727C0000076_1549_-NONE-_-NONE-",
+        "internal_id": 363883470
+      },
+      {
+        "Award Amount": 202700.0,
+        "Award ID": "15BNAS26F00000245",
+        "Awarding Agency": "Department of Justice",
+        "Awarding Sub Agency": "Federal Prison System / Bureau of Prisons",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "TELEVISIONS WITH MOUNTS",
+        "End Date": "2026-12-31",
+        "NAICS": {
+          "code": "541519",
+          "description": "OTHER COMPUTER RELATED SERVICES"
+        },
+        "Recipient Name": "ALPHASIX, LLC.",
+        "Start Date": "2026-12-31",
+        "agency_slug": "department-of-justice",
+        "awarding_agency_id": 252,
+        "generated_internal_id": "CONT_AWD_15BNAS26F00000245_1540_NNG15SD28B_8000",
+        "internal_id": 362192212
+      },
+      {
+        "Award Amount": 462700.0,
+        "Award ID": "15DDHQ26P00000625",
+        "Awarding Agency": "Department of Justice",
+        "Awarding Sub Agency": "Drug Enforcement Administration",
+        "Contract Award Type": "PURCHASE ORDER",
+        "Description": "TITLE: FY26, STTO, MOTOROLA, $462,700.00, TECH EQUIPMENT\\NREQUESTOR: DANIEL A HILL\\NAFT#: 2026-ST-0201\\NITJA#: ITJA0017096\\NDELIVERY DATE: 12/31/2026",
+        "End Date": "2026-12-31",
+        "NAICS": {
+          "code": "541519",
+          "description": "OTHER COMPUTER RELATED SERVICES"
+        },
+        "Recipient Name": "MOTOROLA SOLUTIONS, INC.",
+        "Start Date": "2026-12-31",
+        "agency_slug": "department-of-justice",
+        "awarding_agency_id": 252,
+        "generated_internal_id": "CONT_AWD_15DDHQ26P00000625_1524_-NONE-_-NONE-",
+        "internal_id": 361904753
+      }
+    ],
+    "spending_level": "awards"
+  },
+  "tool": "get_award_history"
+}

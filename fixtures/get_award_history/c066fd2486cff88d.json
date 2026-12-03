@@ -1,0 +1,216 @@
+{
+  "args": {
+    "agency": "Department of Justice",
+    "limit": 10,
+    "naics": "541512",
+    "sort": "recent",
+    "years": 3
+  },
+  "recorded_at": 1796316040.1729655,
+  "response": {
+    "limit": 10,
+    "messages": [
+      "For searches, time period start and end dates are currently limited to an earliest date of 2007-10-01.  For data going back to 2000-10-01, use either the Custom Award Download feature on the website or one of our download or bulk_download API endpoints as listed on https://api.usaspending.gov/docs/endpoints. "
+    ],
+    "page_metadata": {
+      "hasNext": true,
+      "last_record_sort_value": "1796083200000",
+      "last_record_unique_id": 367365925,
+      "page": 1
+    },
+    "results": [
+      {
+        "Award Amount": 10000.0,
+        "Award ID": "15B51427F00000046",
+        "Awarding Agency": "Department of Justice",
+        "Awarding Sub Agency": "Federal Prison System / Bureau of Prisons",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "FY27 B1 BCT PARTNERS IMAGE STORAGE SERVICES QTR 1 BCT PARTNERS - STATRAD RADIOLOGY SERVICES SERVICE DATES OCTOBER 1, 2026 THRU DECEMBER 11, 2026 BIC 15BNAS21D00000087 NITAAC CONTRACT NUMBER: HHSN316201200074W",
+        "End Date": "2027-09-30",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "BCT PARTNERS LLC",
+        "Start Date": "2027-09-30",
+        "agency_slug": "department-of-justice",
+        "awarding_agency_id": 252,
+        "generated_internal_id": "CONT_AWD_15B51427F00000046_1540_15BNAS21D00000087_1540",
+        "internal_id": 364100590
+      },
+      {
+        "Award Amount": 3328.44,
+        "Award ID": "15BH0N27F00000014",
+        "Awarding Agency": "Department of Justice",
+        "Awarding Sub Agency": "Federal Prison System / Bureau of Prisons",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "TELERADIOLOGY SERVICE FY27 PERIOD OF PERFORMANCE OCTOBER 1, 2026 - SEPTEMBER 30, 2027",
+        "End Date": "2027-09-30",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "BCT PARTNERS LLC",
+        "Start Date": "2027-09-30",
+        "agency_slug": "department-of-justice",
+        "awarding_agency_id": 252,
+        "generated_internal_id": "CONT_AWD_15BH0N27F00000014_1540_15BNAS21D00000087_1540",
+        "internal_id": 363933233
+      },
+      {
+        "Award Amount": 14400.0,
+        "Award ID": "15B41727F00000013",
+        "Awarding Agency": "Department of Justice",
+        "Awarding Sub Agency": "Federal Prison System / Bureau of Prisons",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "FY27 B1 STATRAD X-RAY READINGS FCI MILAN  HEALTH SERVICES DEPARTMENT.  FY27 10/1/2026 - 3/31/2027.",
+        "End Date": "2027-09-30",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "BCT PARTNERS LLC",
+        "Start Date": "2027-09-30",
+        "agency_slug": "department-of-justice",
+        "awarding_agency_id": 252,
+        "generated_internal_id": "CONT_AWD_15B41727F00000013_1540_15BNAS21D00000087_1540",
+        "internal_id": 363757875
+      },
+      {
+        "Award Amount": 7373.11,
+        "Award ID": "15B30627F00000019",
+        "Awarding Agency": "Department of Justice",
+        "Awarding Sub Agency": "Federal Prison System / Bureau of Prisons",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "INMATE TECHNOLOGY INTERPRETATION SERVICES",
+        "End Date": "2027-09-30",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "BCT PARTNERS LLC",
+        "Start Date": "2027-09-30",
+        "agency_slug": "department-of-justice",
+        "awarding_agency_id": 252,
+        "generated_internal_id": "CONT_AWD_15B30627F00000019_1540_15BNAS21D00000087_1540",
+        "internal_id": 363510308
+      },
+      {
+        "Award Amount": 3054.58,
+        "Award ID": "15B20927F00000017",
+        "Awarding Agency": "Department of Justice",
+        "Awarding Sub Agency": "Federal Prison System / Bureau of Prisons",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "INMATE TELERADIOGRAPHY INTERPRETATION",
+        "End Date": "2027-03-31",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "BCT PARTNERS LLC",
+        "Start Date": "2027-03-31",
+        "agency_slug": "department-of-justice",
+        "awarding_agency_id": 252,
+        "generated_internal_id": "CONT_AWD_15B20927F00000017_1540_HHSN316201200074W_7529",
+        "internal_id": 363883117
+      },
+      {
+        "Award Amount": 9009.28,
+        "Award ID": "15B20127F00000014",
+        "Awarding Agency": "Department of Justice",
+        "Awarding Sub Agency": "Federal Prison System / Bureau of Prisons",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "INMATE TELERADIOLOGY INTERPRETATION SERVICES FOR FCC ALLENWOOD EO 14398",
+        "End Date": "2027-03-31",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "BCT PARTNERS LLC",
+        "Start Date": "2027-03-31",
+        "agency_slug": "department-of-justice",
+        "awarding_agency_id": 252,
+        "generated_internal_id": "CONT_AWD_15B20127F00000014_1540_HHSN316201200074W_7529",
+        "internal_id": 363653927
+      },
+      {
+        "Award Amount": 10000.0,
+        "Award ID": "15B51427F00000037",
+        "Awarding Agency": "Department of Justice",
+        "Awarding Sub Agency": "Federal Prison System / Bureau of Prisons",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "FY27 B1 BCT PARTNERS IMAGE STORAGE SERVICES QTR 1",
+        "End Date": "2026-12-31",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "BCT PARTNERS LLC",
+        "Start Date": "2026-12-31",
+        "agency_slug": "department-of-justice",
+        "awarding_agency_id": 252,
+        "generated_internal_id": "CONT_AWD_15B51427F00000037_1540_15BNAS21D00000087_1540",
+        "internal_id": 364100588
+      },
+      {
+        "Award Amount": 7000.0,
+        "Award ID": "15B11027F00000004",
+        "Awarding Agency": "Department of Justice",
+        "Awarding Sub Agency": "Federal Prison System / Bureau of Prisons",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "BCT PARTNERS FY27 1ST QTR",
+        "End Date": "2026-12-31",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "BCT PARTNERS LLC",
+        "Start Date": "2026-12-31",
+        "agency_slug": "department-of-justice",
+        "awarding_agency_id": 252,
+        "generated_internal_id": "CONT_AWD_15B11027F00000004_1540_15BNAS21D00000087_1540",
+        "internal_id": 363615478
+      },
+      {
+        "Award Amount": 5550.0,
+        "Award ID": "15B60827F00000033",
+        "Awarding Agency": "Department of Justice",
+        "Awarding Sub Agency": "Federal Prison System / Bureau of Prisons",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "PHX / FY27 / B1/ BCT PARTNERS/INMATE TELERADIOLOGY SERVICES",
+        "End Date": "2027-03-31",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "BCT PARTNERS LLC",
+        "Start Date": "2026-12-01",
+        "agency_slug": "department-of-justice",
+        "awarding_agency_id": 252,
+        "generated_internal_id": "CONT_AWD_15B60827F00000033_1540_HHSN316201200074W_7529",
+        "internal_id": 368393969
+      },
+      {
+        "Award Amount": 15749999.57,
+        "Award ID": "15F06727F0000041",
+        "Awarding Agency": "Department of Justice",
+        "Awarding Sub Agency": "Federal Bureau of Investigation",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "IBM",
+        "End Date": "2027-11-29",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "BRYTECH INC",
+        "Start Date": "2026-12-01",
+        "agency_slug": "department-of-justice",
+        "awarding_agency_id": 252,
+        "generated_internal_id": "CONT_AWD_15F06727F0000041_1549_GS35F575AA_4732",
+        "internal_id": 367365925
+      }
+    ],
+    "spending_level": "awards"
+  },
+  "tool": "get_award_history"
+}

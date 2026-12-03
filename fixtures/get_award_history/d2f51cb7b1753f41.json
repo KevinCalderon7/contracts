@@ -1,0 +1,216 @@
+{
+  "args": {
+    "agency": "Department of Defense",
+    "limit": 10,
+    "naics": "541511",
+    "sort": "recent",
+    "years": 3
+  },
+  "recorded_at": 1796316021.2563035,
+  "response": {
+    "limit": 10,
+    "messages": [
+      "For searches, time period start and end dates are currently limited to an earliest date of 2007-10-01.  For data going back to 2000-10-01, use either the Custom Award Download feature on the website or one of our download or bulk_download API endpoints as listed on https://api.usaspending.gov/docs/endpoints. "
+    ],
+    "page_metadata": {
+      "hasNext": true,
+      "last_record_sort_value": "1790726400000",
+      "last_record_unique_id": 367985766,
+      "page": 1
+    },
+    "results": [
+      {
+        "Award Amount": 73198.42,
+        "Award ID": "FA255026F0049",
+        "Awarding Agency": "Department of Defense",
+        "Awarding Sub Agency": "Department of the Air Force",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "THIS IS A REQUIREMENT TO PROCURE JIRA AND CONFLUENCE LICENSE FOR A DURATION OF 12 MONTHS.",
+        "End Date": "2027-08-31",
+        "NAICS": {
+          "code": "541511",
+          "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+        },
+        "Recipient Name": "VINSYS INFORMATION TECHNOLOGY, INC.",
+        "Start Date": "2027-08-31",
+        "agency_slug": "department-of-defense",
+        "awarding_agency_id": 1173,
+        "generated_internal_id": "CONT_AWD_FA255026F0049_9700_GS35F211GA_4732",
+        "internal_id": 367985814
+      },
+      {
+        "Award Amount": 422519.16,
+        "Award ID": "FA877126F0077",
+        "Awarding Agency": "Department of Defense",
+        "Awarding Sub Agency": "Department of the Air Force",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "THE LICENSES SUPPORT THE CONTINUED OPERATION OF THE MDAAS DEVSECOPS/CI/CD PIPELINE AND ASSOCIATED SECURITY, COLLABORATION, AND APPLICATION DEVELOPMENT CAPABILITIES.",
+        "End Date": "2028-08-18",
+        "NAICS": {
+          "code": "541511",
+          "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+        },
+        "Recipient Name": "CLARITY INNOVATIONS LLC",
+        "Start Date": "2027-08-19",
+        "agency_slug": "department-of-defense",
+        "awarding_agency_id": 1173,
+        "generated_internal_id": "CONT_AWD_FA877126F0077_9700_FA877122D0002_9700",
+        "internal_id": 367994110
+      },
+      {
+        "Award Amount": 0.0,
+        "Award ID": "HT001126FE050",
+        "Awarding Agency": "Department of Defense",
+        "Awarding Sub Agency": "Defense Health Agency",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "HEALTH PLAN INNOVATION SUPPORT",
+        "End Date": "2027-11-13",
+        "NAICS": {
+          "code": "541511",
+          "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+        },
+        "Recipient Name": "J29, INC.",
+        "Start Date": "2026-11-14",
+        "agency_slug": "department-of-defense",
+        "awarding_agency_id": 1173,
+        "generated_internal_id": "CONT_AWD_HT001126FE050_9700_47QTCA21D00AL_4732",
+        "internal_id": 368001663
+      },
+      {
+        "Award Amount": 22386.0,
+        "Award ID": "FA283526F0054",
+        "Awarding Agency": "Department of Defense",
+        "Awarding Sub Agency": "Department of the Air Force",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "AFLCMC/WVS DIVISION NEEDS TO PURCHASE ADDITIONAL AND REPLACEMENT KEYBOARD, VIDEO, MOUSE (KVM) CABLES TO USE FOR OUTFITTING SECURE WORK ENVIRONMENTS ON THE BASE, SPECIFICALLY THE B1630 REPAIR SPACE.",
+        "End Date": "2026-10-21",
+        "NAICS": {
+          "code": "541511",
+          "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+        },
+        "Recipient Name": "CELLENTIA INFORMATION TECHNOLOGY COMPANY",
+        "Start Date": "2026-10-21",
+        "agency_slug": "department-of-defense",
+        "awarding_agency_id": 1173,
+        "generated_internal_id": "CONT_AWD_FA283526F0054_9700_47QTCA19D00JA_4732",
+        "internal_id": 367986078
+      },
+      {
+        "Award Amount": 398396.17,
+        "Award ID": "FA252126F0136",
+        "Awarding Agency": "Department of Defense",
+        "Awarding Sub Agency": "Department of the Air Force",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "SHARKATORIUM VTC TECH REFRESH",
+        "End Date": "2026-10-15",
+        "NAICS": {
+          "code": "541511",
+          "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+        },
+        "Recipient Name": "CHICKASAW STRATEGIC POINTE, LLC",
+        "Start Date": "2026-10-15",
+        "agency_slug": "department-of-defense",
+        "awarding_agency_id": 1173,
+        "generated_internal_id": "CONT_AWD_FA252126F0136_9700_FA251822D0001_9700",
+        "internal_id": 360081047
+      },
+      {
+        "Award Amount": 0.0,
+        "Award ID": "N0018926FL335",
+        "Awarding Agency": "Department of Defense",
+        "Awarding Sub Agency": "Department of the Navy",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "IBM QRADAR LOG MANAGER SYSTEM IN SUPPORT OF THE UNITED STATES NAVAL ACADEMY.",
+        "End Date": "2027-09-30",
+        "NAICS": {
+          "code": "541511",
+          "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+        },
+        "Recipient Name": "VINSYS INFORMATION TECHNOLOGY, INC.",
+        "Start Date": "2026-10-01",
+        "agency_slug": "department-of-defense",
+        "awarding_agency_id": 1173,
+        "generated_internal_id": "CONT_AWD_N0018926FL335_9700_GS35F211GA_4732",
+        "internal_id": 368010371
+      },
+      {
+        "Award Amount": 206684.87,
+        "Award ID": "HC102826F0769",
+        "Awarding Agency": "Department of Defense",
+        "Awarding Sub Agency": "Defense Information Systems Agency",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "UNICOM SOFTWARE MAINTENANCE RENEWAL",
+        "End Date": "2027-09-30",
+        "NAICS": {
+          "code": "541511",
+          "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+        },
+        "Recipient Name": "UNICOM SYSTEMS INC",
+        "Start Date": "2026-10-01",
+        "agency_slug": "department-of-defense",
+        "awarding_agency_id": 1173,
+        "generated_internal_id": "CONT_AWD_HC102826F0769_9700_GS35F0234S_4730",
+        "internal_id": 367997846
+      },
+      {
+        "Award Amount": 1816491.38,
+        "Award ID": "W912DY26FA327",
+        "Awarding Agency": "Department of Defense",
+        "Awarding Sub Agency": "Department of the Army",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "THE PURPOSE OF THIS TASK ORDER IS TO PROVIDE MAINTENANCE AND SUPPORT SERVICES FOR THE RACER APPLICATION. THIS SHALL INCLUDE RACER DISTRIBUTION AND SUSTAINMENT SUPPORT, RACER REQUIREMENTS DEVELOPMENT, AND RACER 11.13 VERSION DEVELOPMENT.",
+        "End Date": "2027-09-29",
+        "NAICS": {
+          "code": "541511",
+          "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+        },
+        "Recipient Name": "AECOM TECHNICAL SERVICES, INC.",
+        "Start Date": "2026-09-30",
+        "agency_slug": "department-of-defense",
+        "awarding_agency_id": 1173,
+        "generated_internal_id": "CONT_AWD_W912DY26FA327_9700_W912DY26DA038_9700",
+        "internal_id": 368377756
+      },
+      {
+        "Award Amount": 29042.14,
+        "Award ID": "W912BU26PA027",
+        "Awarding Agency": "Department of Defense",
+        "Awarding Sub Agency": "Department of the Army",
+        "Contract Award Type": "PURCHASE ORDER",
+        "Description": "PURCHASE OF NETWORK LICENSES FOR STRUCTURAL ANALYSIS AND DESIGN SOFTWARE-ETABS NONLINEAR",
+        "End Date": "2027-09-30",
+        "NAICS": {
+          "code": "541511",
+          "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+        },
+        "Recipient Name": "COMPUTERS AND STRUCTURES, INC.",
+        "Start Date": "2026-09-30",
+        "agency_slug": "department-of-defense",
+        "awarding_agency_id": 1173,
+        "generated_internal_id": "CONT_AWD_W912BU26PA027_9700_-NONE-_-NONE-",
+        "internal_id": 368376162
+      },
+      {
+        "Award Amount": 96505.71,
+        "Award ID": "FA254326F0033",
+        "Awarding Agency": "Department of Defense",
+        "Awarding Sub Agency": "Department of the Air Force",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "CE - B1005, RM 176 AUDIO VISUAL SUPPORT UPGRADES",
+        "End Date": "2026-12-30",
+        "NAICS": {
+          "code": "541511",
+          "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+        },
+        "Recipient Name": "CHICKASAW STRATEGIC POINTE, LLC",
+        "Start Date": "2026-09-30",
+        "agency_slug": "department-of-defense",
+        "awarding_agency_id": 1173,
+        "generated_internal_id": "CONT_AWD_FA254326F0033_9700_FA251822D0001_9700",
+        "internal_id": 367985766
+      }
+    ],
+    "spending_level": "awards"
+  },
+  "tool": "get_award_history"
+}

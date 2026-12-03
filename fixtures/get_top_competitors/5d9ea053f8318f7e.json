@@ -1,0 +1,108 @@
+{
+  "args": {
+    "agency": "Department of Health and Human Services",
+    "limit": 10,
+    "naics": "541511",
+    "years": 3
+  },
+  "recorded_at": 1796316023.730269,
+  "response": {
+    "category": "recipient",
+    "limit": 10,
+    "messages": [
+      "For searches, time period start and end dates are currently limited to an earliest date of 2007-10-01.  For data going back to 2000-10-01, use either the Custom Award Download feature on the website or one of our download or bulk_download API endpoints as listed on https://api.usaspending.gov/docs/endpoints. ",
+      "'subawards' will be deprecated in the future. Set \u2018spending_level\u2019 to \u2018subawards\u2019 instead. See documentation for more information. "
+    ],
+    "page_metadata": {
+      "hasNext": true,
+      "hasPrevious": false,
+      "next": 2,
+      "page": 1,
+      "previous": null
+    },
+    "results": [
+      {
+        "amount": 474853581.09,
+        "code": "067641597",
+        "name": "GENERAL DYNAMICS INFORMATION TECHNOLOGY, INC.",
+        "recipient_id": "455555be-773d-eab1-1e6b-7b94400b757e-C",
+        "total_outlays": null,
+        "uei": "SMNWM6HN79X5"
+      },
+      {
+        "amount": 436338018.19,
+        "code": "006410953",
+        "name": "SOFTRAMS LLC",
+        "recipient_id": "032a0d60-c2bc-9e9b-abe5-d6e488d48084-C",
+        "total_outlays": null,
+        "uei": "P4X8JNU7TMQ7"
+      },
+      {
+        "amount": 330728418.06,
+        "code": "078727384",
+        "name": "INDEX ANALYTICS LLC",
+        "recipient_id": "2e5190eb-609b-6b63-0bd7-aea8dee8afa8-C",
+        "total_outlays": null,
+        "uei": "QYFPCDC4JMC5"
+      },
+      {
+        "amount": 230542996.48,
+        "code": "602938771",
+        "name": "PERATON INC.",
+        "recipient_id": "129fccb1-783c-9fd1-7b6d-6ddea65ace79-C",
+        "total_outlays": null,
+        "uei": "ZBPQEJVECCT4"
+      },
+      {
+        "amount": 188587034.93,
+        "code": "611823738",
+        "name": "SAPIENT GOVERNMENT SERVICES, INC.",
+        "recipient_id": "48a14819-43ca-e7c7-e42b-c3aa96235a01-C",
+        "total_outlays": null,
+        "uei": "JFSULRKLVCB9"
+      },
+      {
+        "amount": 175780062.69,
+        "code": "169939688",
+        "name": "COGNOSANTE MVH LLC",
+        "recipient_id": "8040802b-969d-bb42-f639-49fa32dcf7ea-C",
+        "total_outlays": null,
+        "uei": "XDDKMXTVJSN8"
+      },
+      {
+        "amount": 164686674.42,
+        "code": "006928857",
+        "name": "BOOZ ALLEN HAMILTON INC",
+        "recipient_id": "ffca72e5-fba2-798a-6969-2a6c45e9f985-C",
+        "total_outlays": null,
+        "uei": "JCBMLGPE6Z71"
+      },
+      {
+        "amount": 162347239.33,
+        "code": "080016630",
+        "name": "NAVA PBC",
+        "recipient_id": "4a5ba8be-f336-2b9d-5169-fc227f96c3de-C",
+        "total_outlays": null,
+        "uei": "E9T7F9N2ERR4"
+      },
+      {
+        "amount": 137894733.23,
+        "code": "608999520",
+        "name": "REI SYSTEMS, INC.",
+        "recipient_id": "2e7503c5-6983-7a2c-e936-7f5f9567445a-C",
+        "total_outlays": null,
+        "uei": "YRNMVN96JC17"
+      },
+      {
+        "amount": 119635080.06,
+        "code": "078315631",
+        "name": "PRECISE SOFTWARE SOLUTIONS, INC.",
+        "recipient_id": "fd81142c-9e43-2d05-d15e-a159c46b8145-C",
+        "total_outlays": null,
+        "uei": "QEAYP7YMCXZ7"
+      }
+    ],
+    "spending_level": "transactions"
+  },
+  "tool": "get_top_competitors"
+}

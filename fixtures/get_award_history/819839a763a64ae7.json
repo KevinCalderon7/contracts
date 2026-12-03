@@ -1,0 +1,216 @@
+{
+  "args": {
+    "agency": "General Services Administration",
+    "limit": 10,
+    "naics": "541519",
+    "sort": "recent",
+    "years": 3
+  },
+  "recorded_at": 1796316064.9650455,
+  "response": {
+    "limit": 10,
+    "messages": [
+      "For searches, time period start and end dates are currently limited to an earliest date of 2007-10-01.  For data going back to 2000-10-01, use either the Custom Award Download feature on the website or one of our download or bulk_download API endpoints as listed on https://api.usaspending.gov/docs/endpoints. "
+    ],
+    "page_metadata": {
+      "hasNext": true,
+      "last_record_sort_value": "1793664000000",
+      "last_record_unique_id": 363833542,
+      "page": 1
+    },
+    "results": [
+      {
+        "Award Amount": 176216.46,
+        "Award ID": "47QACB27F0006",
+        "Awarding Agency": "General Services Administration",
+        "Awarding Sub Agency": "Federal Acquisition Service",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "NETIQ MAINTENANCE AND SUPPORT",
+        "End Date": "2027-12-31",
+        "NAICS": {
+          "code": "541519",
+          "description": "OTHER COMPUTER RELATED SERVICES"
+        },
+        "Recipient Name": "NEW TECH SOLUTIONS, INC.",
+        "Start Date": "2027-01-01",
+        "agency_slug": "general-services-administration",
+        "awarding_agency_id": 614,
+        "generated_internal_id": "CONT_AWD_47QACB27F0006_4732_NNG15SC82B_8000",
+        "internal_id": 364169878
+      },
+      {
+        "Award Amount": 2143144.81,
+        "Award ID": "47QFCA27F0003",
+        "Awarding Agency": "General Services Administration",
+        "Awarding Sub Agency": "Federal Acquisition Service",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "USCG STRATEGIC CONSULTING  EXEC ADMIN SUPPORT SRVC SCEASS",
+        "End Date": "2027-12-01",
+        "NAICS": {
+          "code": "541519",
+          "description": "OTHER COMPUTER RELATED SERVICES"
+        },
+        "Recipient Name": "DOBBS DEFENSE SOLUTIONS LLC",
+        "Start Date": "2026-12-02",
+        "agency_slug": "general-services-administration",
+        "awarding_agency_id": 614,
+        "generated_internal_id": "CONT_AWD_47QFCA27F0003_4732_47QTCA20D00EP_4732",
+        "internal_id": 367374178
+      },
+      {
+        "Award Amount": 95728.51,
+        "Award ID": "47QACA27F0036",
+        "Awarding Agency": "General Services Administration",
+        "Awarding Sub Agency": "Federal Acquisition Service",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "SOFTWARE RENEWALS STAT FOR PEOPLESOFT  VITALQIP",
+        "End Date": "2028-01-31",
+        "NAICS": {
+          "code": "541519",
+          "description": "OTHER COMPUTER RELATED SERVICES"
+        },
+        "Recipient Name": "IMPRES TECHNOLOGY SOLUTIONS, INC",
+        "Start Date": "2026-12-01",
+        "agency_slug": "general-services-administration",
+        "awarding_agency_id": 614,
+        "generated_internal_id": "CONT_AWD_47QACA27F0036_4732_NNG15SC86B_8000",
+        "internal_id": 368394780
+      },
+      {
+        "Award Amount": 16793.04,
+        "Award ID": "47QACA27F0035",
+        "Awarding Agency": "General Services Administration",
+        "Awarding Sub Agency": "Federal Acquisition Service",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "FY27 NAGIOS XI",
+        "End Date": "2027-11-30",
+        "NAICS": {
+          "code": "541519",
+          "description": "OTHER COMPUTER RELATED SERVICES"
+        },
+        "Recipient Name": "STERLING COMPUTERS CORPORATION",
+        "Start Date": "2026-12-01",
+        "agency_slug": "general-services-administration",
+        "awarding_agency_id": 614,
+        "generated_internal_id": "CONT_AWD_47QACA27F0035_4732_80TECH26D0054_8000",
+        "internal_id": 367984107
+      },
+      {
+        "Award Amount": 12399.14,
+        "Award ID": "47QSSC27F1V5N",
+        "Awarding Agency": "General Services Administration",
+        "Awarding Sub Agency": "Federal Acquisition Service",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "CREATIVE CLOUD ALL APPS - EDITION 4; CREATIVE CLOUD ALL APPS - EDITION 4 FOR ENTERPRISE, SUBSCRIPTION NEW, ANNUAL, 1 USER, LARGE GOVERNMENT AGENCIES - LEVEL 9 10,000+",
+        "End Date": "2026-12-23",
+        "NAICS": {
+          "code": "541519",
+          "description": "OTHER COMPUTER RELATED SERVICES"
+        },
+        "Recipient Name": "SHI INTERNATIONAL CORP",
+        "Start Date": "2026-11-23",
+        "agency_slug": "general-services-administration",
+        "awarding_agency_id": 614,
+        "generated_internal_id": "CONT_AWD_47QSSC27F1V5N_4732_47QTCA19D005D_4732",
+        "internal_id": 367368921
+      },
+      {
+        "Award Amount": 584477.61,
+        "Award ID": "47QACB27F0008",
+        "Awarding Agency": "General Services Administration",
+        "Awarding Sub Agency": "Federal Acquisition Service",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "CISCO HARDWARE",
+        "End Date": "2027-11-16",
+        "NAICS": {
+          "code": "541519",
+          "description": "OTHER COMPUTER RELATED SERVICES"
+        },
+        "Recipient Name": "FCN, INC.",
+        "Start Date": "2026-11-17",
+        "agency_slug": "general-services-administration",
+        "awarding_agency_id": 614,
+        "generated_internal_id": "CONT_AWD_47QACB27F0008_4732_47QTCA19D00CB_4732",
+        "internal_id": 364118674
+      },
+      {
+        "Award Amount": 24494.37,
+        "Award ID": "47PD5127F0010",
+        "Awarding Agency": "General Services Administration",
+        "Awarding Sub Agency": "Public Buildings Service",
+        "Contract Award Type": "BPA CALL",
+        "Description": "LOCATION: DENVER FEDERAL CENTER - BUILDING 25 THIS AWARD IS FOR CARPET CLEANING IN THE EPA SPACE.",
+        "End Date": "2027-05-27",
+        "NAICS": {
+          "code": "541519",
+          "description": "OTHER COMPUTER RELATED SERVICES"
+        },
+        "Recipient Name": "KONIAG PROFESSIONAL SERVICES, LLC",
+        "Start Date": "2026-11-13",
+        "agency_slug": "general-services-administration",
+        "awarding_agency_id": 614,
+        "generated_internal_id": "CONT_AWD_47PD5127F0010_4740_47PJ0025A0003_4740",
+        "internal_id": 367374154
+      },
+      {
+        "Award Amount": 45826.7,
+        "Award ID": "47QSSC27P0E0F",
+        "Awarding Agency": "General Services Administration",
+        "Awarding Sub Agency": "Federal Acquisition Service",
+        "Contract Award Type": "PURCHASE ORDER",
+        "Description": "IAW NAVY NETAPP DON ESL CATALOG, NNG15SD11B & QUOTE GS2026028454, THIS PO INCLUDES THE FOLLOWING FOR 12/01/2026-02/29/2028:  1.  ADVISOR PLUS FOR SINGLE CONTROLLER, P/N: CS-ADVISOR-PLUS2, QTY 2 EA 2. SUPPORTEDGE ADVISOR, P/N: CS-G1-SE-ADVISOR, QTY 2",
+        "End Date": "2026-11-13",
+        "NAICS": {
+          "code": "541519",
+          "description": "OTHER COMPUTER RELATED SERVICES"
+        },
+        "Recipient Name": "GOVSMART, INC.",
+        "Start Date": "2026-11-06",
+        "agency_slug": "general-services-administration",
+        "awarding_agency_id": 614,
+        "generated_internal_id": "CONT_AWD_47QSSC27P0E0F_4732_-NONE-_-NONE-",
+        "internal_id": 363892304
+      },
+      {
+        "Award Amount": 3322728.87,
+        "Award ID": "47QMCB27F0002",
+        "Awarding Agency": "General Services Administration",
+        "Awarding Sub Agency": "Federal Acquisition Service",
+        "Contract Award Type": "BPA CALL",
+        "Description": "BPA CALL #8. GO.GOV TRAVEL AND EXPENSE SYSTEMS IMPLEMENTATION AND INTEGRATION SUPPORT SERVICES.",
+        "End Date": "2027-11-10",
+        "NAICS": {
+          "code": "541519",
+          "description": "OTHER COMPUTER RELATED SERVICES"
+        },
+        "Recipient Name": "GENESIS CONSULTING PARTNERS, LLC",
+        "Start Date": "2026-11-06",
+        "agency_slug": "general-services-administration",
+        "awarding_agency_id": 614,
+        "generated_internal_id": "CONT_AWD_47QMCB27F0002_4732_47QMCB22A0004_4732",
+        "internal_id": 363884912
+      },
+      {
+        "Award Amount": 68127.24,
+        "Award ID": "47QSSC27F0T3W",
+        "Awarding Agency": "General Services Administration",
+        "Awarding Sub Agency": "Federal Acquisition Service",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "CISCO CATALYST C9300-48S-A NETWORK SWITCH  END USER APPROVED ADDITION OF CISCO PART NUMBERS PWR-C1-715WAC-P/2, AND STACK-T1-50CM",
+        "End Date": "2026-12-03",
+        "NAICS": {
+          "code": "541519",
+          "description": "OTHER COMPUTER RELATED SERVICES"
+        },
+        "Recipient Name": "FCN, INC.",
+        "Start Date": "2026-11-03",
+        "agency_slug": "general-services-administration",
+        "awarding_agency_id": 614,
+        "generated_internal_id": "CONT_AWD_47QSSC27F0T3W_4732_47QTCA19D00CB_4732",
+        "internal_id": 363833542
+      }
+    ],
+    "spending_level": "awards"
+  },
+  "tool": "get_award_history"
+}

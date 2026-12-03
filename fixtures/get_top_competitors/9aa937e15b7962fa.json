@@ -1,0 +1,108 @@
+{
+  "args": {
+    "agency": "Department of Homeland Security",
+    "limit": 10,
+    "naics": "541512",
+    "years": 3
+  },
+  "recorded_at": 1796316038.8011203,
+  "response": {
+    "category": "recipient",
+    "limit": 10,
+    "messages": [
+      "For searches, time period start and end dates are currently limited to an earliest date of 2007-10-01.  For data going back to 2000-10-01, use either the Custom Award Download feature on the website or one of our download or bulk_download API endpoints as listed on https://api.usaspending.gov/docs/endpoints. ",
+      "'subawards' will be deprecated in the future. Set \u2018spending_level\u2019 to \u2018subawards\u2019 instead. See documentation for more information. "
+    ],
+    "page_metadata": {
+      "hasNext": true,
+      "hasPrevious": false,
+      "next": 2,
+      "page": 1,
+      "previous": null
+    },
+    "results": [
+      {
+        "amount": 768585562.86,
+        "code": "114896066",
+        "name": "CACI, INC. - FEDERAL",
+        "recipient_id": "28eee911-76af-7147-f760-4ec5f90bec2d-C",
+        "total_outlays": null,
+        "uei": "N3PBJAVNKF61"
+      },
+      {
+        "amount": 655189325.63,
+        "code": "080788349",
+        "name": "ANDURIL INDUSTRIES, INC.",
+        "recipient_id": "1869c03a-77bb-b66c-469b-988719bbec4c-C",
+        "total_outlays": null,
+        "uei": "KC3CH2MSK7Q3"
+      },
+      {
+        "amount": 580422173.26,
+        "code": "078883327",
+        "name": "SCIENCE APPLICATIONS INTERNATIONAL CORPORATION",
+        "recipient_id": "20af0683-f17d-1f8f-38ee-2f11bd124559-C",
+        "total_outlays": null,
+        "uei": "MMLKPW9JLX64"
+      },
+      {
+        "amount": 570630580.35,
+        "code": "139727148",
+        "name": "ACCENTURE FEDERAL SERVICES LLC",
+        "recipient_id": "d41a6b8a-9d6a-0d28-7e24-989e31731aad-C",
+        "total_outlays": null,
+        "uei": "C47BNA8GM833"
+      },
+      {
+        "amount": 474829048.75,
+        "code": "067641597",
+        "name": "GENERAL DYNAMICS INFORMATION TECHNOLOGY, INC.",
+        "recipient_id": "455555be-773d-eab1-1e6b-7b94400b757e-C",
+        "total_outlays": null,
+        "uei": "SMNWM6HN79X5"
+      },
+      {
+        "amount": 342397563.25,
+        "code": "129148610",
+        "name": "STEAMPUNK, INC.",
+        "recipient_id": "063933ec-ff9e-6092-a518-37a029be4c71-C",
+        "total_outlays": null,
+        "uei": "LJZTDJWPG431"
+      },
+      {
+        "amount": 308504479.71,
+        "code": "019121586",
+        "name": "DELOITTE CONSULTING LLP",
+        "recipient_id": "92663aec-4451-0476-502b-d8c6919e98e0-C",
+        "total_outlays": null,
+        "uei": "CKV2L9GZKJK3"
+      },
+      {
+        "amount": 263854007.46,
+        "code": "139627525",
+        "name": "MANTECH ADVANCED SYSTEMS INTERNATIONAL, INC.",
+        "recipient_id": "ceac1920-9ceb-17a6-9bf7-026817a02917-C",
+        "total_outlays": null,
+        "uei": "JY2BDT2K58Z6"
+      },
+      {
+        "amount": 205158078.25,
+        "code": "077817617",
+        "name": "PERATON ENTERPRISE SOLUTIONS LLC",
+        "recipient_id": "333909ba-42cf-a1ce-3959-1ede2882d7f6-C",
+        "total_outlays": null,
+        "uei": "MBSRAWAQ9559"
+      },
+      {
+        "amount": 192781491.22,
+        "code": "835130485",
+        "name": "INTERNATIONAL BUSINESS MACHINES CORPORATION",
+        "recipient_id": "6ffc4386-853e-ef89-67e8-22c28ddcf15c-C",
+        "total_outlays": null,
+        "uei": "VV9KH3L99VE3"
+      }
+    ],
+    "spending_level": "transactions"
+  },
+  "tool": "get_top_competitors"
+}

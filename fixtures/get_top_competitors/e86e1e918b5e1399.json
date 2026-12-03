@@ -1,0 +1,108 @@
+{
+  "args": {
+    "agency": "Department of Justice",
+    "limit": 10,
+    "naics": "541519",
+    "years": 3
+  },
+  "recorded_at": 1796316059.1776876,
+  "response": {
+    "category": "recipient",
+    "limit": 10,
+    "messages": [
+      "For searches, time period start and end dates are currently limited to an earliest date of 2007-10-01.  For data going back to 2000-10-01, use either the Custom Award Download feature on the website or one of our download or bulk_download API endpoints as listed on https://api.usaspending.gov/docs/endpoints. ",
+      "'subawards' will be deprecated in the future. Set \u2018spending_level\u2019 to \u2018subawards\u2019 instead. See documentation for more information. "
+    ],
+    "page_metadata": {
+      "hasNext": true,
+      "hasPrevious": false,
+      "next": 2,
+      "page": 1,
+      "previous": null
+    },
+    "results": [
+      {
+        "amount": 321804143.89,
+        "code": "809887164",
+        "name": "THUNDERCAT TECHNOLOGY, LLC",
+        "recipient_id": "dbceb126-f729-60e7-d55a-ba235f519653-C",
+        "total_outlays": null,
+        "uei": "UER4AJLUB8D5"
+      },
+      {
+        "amount": 275614764.36,
+        "code": "965431815",
+        "name": "MINBURN TECHNOLOGY GROUP, LLC",
+        "recipient_id": "625ff1da-e9a2-cbdc-c8b3-fdd521fd1efc-C",
+        "total_outlays": null,
+        "uei": "WN8JFVZTBCA5"
+      },
+      {
+        "amount": 272289354.56,
+        "code": "145969783",
+        "name": "CGI FEDERAL INC.",
+        "recipient_id": "d86df7af-f6c1-a07a-ccc4-ec74331bafc5-C",
+        "total_outlays": null,
+        "uei": "TRKEP1HEBNS5"
+      },
+      {
+        "amount": 203290404.81,
+        "code": "829296669",
+        "name": "MINDPOINT GROUP LLC",
+        "recipient_id": "e67a48c1-6405-7dee-3f72-542f8454d2da-C",
+        "total_outlays": null,
+        "uei": "RFT6PGN45CG5"
+      },
+      {
+        "amount": 150498304.7,
+        "code": "614948396",
+        "name": "WORLD WIDE TECHNOLOGY LLC",
+        "recipient_id": "d96a4bfd-2da7-00c1-948d-44005efba1a1-C",
+        "total_outlays": null,
+        "uei": "C8VFSNKTMQB6"
+      },
+      {
+        "amount": 141537380.68,
+        "code": "808862598",
+        "name": "V3GATE, LLC",
+        "recipient_id": "d46ad2a7-ed19-9535-4f24-787705845610-C",
+        "total_outlays": null,
+        "uei": "J4KHM5JY79E3"
+      },
+      {
+        "amount": 123180207.23,
+        "code": "806026852",
+        "name": "ECS FEDERAL, LLC",
+        "recipient_id": "ed304eb7-3464-d0e8-d3b2-66199b0e0fcb-C",
+        "total_outlays": null,
+        "uei": "XYB4JU4PA6T4"
+      },
+      {
+        "amount": 115898520.01,
+        "code": "020149303",
+        "name": "NEW TECH SOLUTIONS, INC.",
+        "recipient_id": "e0f8746a-9a3b-810a-257a-cae2d63868da-C",
+        "total_outlays": null,
+        "uei": "XK11LLUL61A7"
+      },
+      {
+        "amount": 115132284.17,
+        "code": "139627525",
+        "name": "MANTECH ADVANCED SYSTEMS INTERNATIONAL, INC.",
+        "recipient_id": "ceac1920-9ceb-17a6-9bf7-026817a02917-C",
+        "total_outlays": null,
+        "uei": "JY2BDT2K58Z6"
+      },
+      {
+        "amount": 105661913.47,
+        "code": "615378007",
+        "name": "FCN, INC.",
+        "recipient_id": "3792ca7f-d5d2-d89c-872b-8c64e4e6390e-C",
+        "total_outlays": null,
+        "uei": "JEANDJTZ8HJ3"
+      }
+    ],
+    "spending_level": "transactions"
+  },
+  "tool": "get_top_competitors"
+}

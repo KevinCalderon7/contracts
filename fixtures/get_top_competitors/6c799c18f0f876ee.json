@@ -1,0 +1,108 @@
+{
+  "args": {
+    "agency": "Department of Health and Human Services",
+    "limit": 10,
+    "naics": "541512",
+    "years": 3
+  },
+  "recorded_at": 1796316037.1779652,
+  "response": {
+    "category": "recipient",
+    "limit": 10,
+    "messages": [
+      "For searches, time period start and end dates are currently limited to an earliest date of 2007-10-01.  For data going back to 2000-10-01, use either the Custom Award Download feature on the website or one of our download or bulk_download API endpoints as listed on https://api.usaspending.gov/docs/endpoints. ",
+      "'subawards' will be deprecated in the future. Set \u2018spending_level\u2019 to \u2018subawards\u2019 instead. See documentation for more information. "
+    ],
+    "page_metadata": {
+      "hasNext": true,
+      "hasPrevious": false,
+      "next": 2,
+      "page": 1,
+      "previous": null
+    },
+    "results": [
+      {
+        "amount": 1368620358.5,
+        "code": "067641597",
+        "name": "GENERAL DYNAMICS INFORMATION TECHNOLOGY, INC.",
+        "recipient_id": "455555be-773d-eab1-1e6b-7b94400b757e-C",
+        "total_outlays": null,
+        "uei": "SMNWM6HN79X5"
+      },
+      {
+        "amount": 738762896.95,
+        "code": "139727148",
+        "name": "ACCENTURE FEDERAL SERVICES LLC",
+        "recipient_id": "d41a6b8a-9d6a-0d28-7e24-989e31731aad-C",
+        "total_outlays": null,
+        "uei": "C47BNA8GM833"
+      },
+      {
+        "amount": 664517156.16,
+        "code": "019121586",
+        "name": "DELOITTE CONSULTING LLP",
+        "recipient_id": "92663aec-4451-0476-502b-d8c6919e98e0-C",
+        "total_outlays": null,
+        "uei": "CKV2L9GZKJK3"
+      },
+      {
+        "amount": 601285873.58,
+        "code": "928859149",
+        "name": "SERCO INC",
+        "recipient_id": "89bcff2a-2813-19f6-92a5-47dd33313207-C",
+        "total_outlays": null,
+        "uei": "DKJ1R5ABCN48"
+      },
+      {
+        "amount": 543964117.83,
+        "code": "362904331",
+        "name": "COMPANION DATA SERVICES LLC",
+        "recipient_id": "0b22b365-b4ae-4eef-1792-b31b435ca131-C",
+        "total_outlays": null,
+        "uei": "FMV5MKKUNH36"
+      },
+      {
+        "amount": 465769693.82,
+        "code": "006928857",
+        "name": "BOOZ ALLEN HAMILTON INC",
+        "recipient_id": "ffca72e5-fba2-798a-6969-2a6c45e9f985-C",
+        "total_outlays": null,
+        "uei": "JCBMLGPE6Z71"
+      },
+      {
+        "amount": 241369371.36,
+        "code": "077817617",
+        "name": "PERATON ENTERPRISE SOLUTIONS LLC",
+        "recipient_id": "333909ba-42cf-a1ce-3959-1ede2882d7f6-C",
+        "total_outlays": null,
+        "uei": "MBSRAWAQ9559"
+      },
+      {
+        "amount": 237715840.79,
+        "code": "833063105",
+        "name": "LEIDOS, INC.",
+        "recipient_id": "5ddb264f-234b-872c-2571-4731fde123c6-C",
+        "total_outlays": null,
+        "uei": "UE9QJD4KK1L6"
+      },
+      {
+        "amount": 223916337.4,
+        "code": "800441755",
+        "name": "SPARKSOFT CORPORATION",
+        "recipient_id": "d03d8a89-08e8-0366-c6f2-02c1551a6838-C",
+        "total_outlays": null,
+        "uei": "JXL3M7N4DWX5"
+      },
+      {
+        "amount": 213483766.94,
+        "code": "602938771",
+        "name": "PERATON INC.",
+        "recipient_id": "129fccb1-783c-9fd1-7b6d-6ddea65ace79-C",
+        "total_outlays": null,
+        "uei": "ZBPQEJVECCT4"
+      }
+    ],
+    "spending_level": "transactions"
+  },
+  "tool": "get_top_competitors"
+}

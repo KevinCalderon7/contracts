@@ -1,0 +1,108 @@
+{
+  "args": {
+    "agency": "Department of Housing and Urban Development",
+    "limit": 10,
+    "naics": "541511",
+    "years": 3
+  },
+  "recorded_at": 1796316027.1327977,
+  "response": {
+    "category": "recipient",
+    "limit": 10,
+    "messages": [
+      "For searches, time period start and end dates are currently limited to an earliest date of 2007-10-01.  For data going back to 2000-10-01, use either the Custom Award Download feature on the website or one of our download or bulk_download API endpoints as listed on https://api.usaspending.gov/docs/endpoints. ",
+      "'subawards' will be deprecated in the future. Set \u2018spending_level\u2019 to \u2018subawards\u2019 instead. See documentation for more information. "
+    ],
+    "page_metadata": {
+      "hasNext": true,
+      "hasPrevious": false,
+      "next": 2,
+      "page": 1,
+      "previous": null
+    },
+    "results": [
+      {
+        "amount": 159150728.41,
+        "code": "849550983",
+        "name": "SALIENT CRGT, INC.",
+        "recipient_id": "fd25b722-602d-ec58-3a7a-d6555b8d8ea7-C",
+        "total_outlays": null,
+        "uei": "Q5LJNF15T2R5"
+      },
+      {
+        "amount": 35658133.0,
+        "code": "788101595",
+        "name": "AMPCUS, INC.",
+        "recipient_id": "6869cbb8-39c1-a0f4-19d3-73c0ab6430a9-C",
+        "total_outlays": null,
+        "uei": "HJ8AVZ8DVNQ1"
+      },
+      {
+        "amount": 33898108.76,
+        "code": "092819977",
+        "name": "PHOENIX OVERSIGHT GROUP LLC",
+        "recipient_id": "5556ba7b-de33-66da-70a9-cc719897eb39-C",
+        "total_outlays": null,
+        "uei": "CB44G6CL51E6"
+      },
+      {
+        "amount": 12759407.0,
+        "code": null,
+        "name": "INTERNATIONAL BUSINESS MACHINES CORPORATION",
+        "recipient_id": "cae13eb7-b259-520c-9ae0-a46eb3ea2acd-C",
+        "total_outlays": null,
+        "uei": "J64CSQTQNRC1"
+      },
+      {
+        "amount": 11485138.82,
+        "code": "079197169",
+        "name": "SIMPLE TECHNOLOGY SOLUTIONS INC.",
+        "recipient_id": "79085240-f9ef-8b47-d352-4a72132c2981-C",
+        "total_outlays": null,
+        "uei": "R4G3B4GVMF79"
+      },
+      {
+        "amount": 9628936.77,
+        "code": "956122402",
+        "name": "PYRAMID SYSTEMS, INC.",
+        "recipient_id": "d8ca41dc-188f-a005-a115-b8e4cc803a8f-C",
+        "total_outlays": null,
+        "uei": "E7NQC6R9QG17"
+      },
+      {
+        "amount": 8365051.21,
+        "code": "080205103",
+        "name": "ARLLUK TECHNOLOGY SOLUTIONS LLC",
+        "recipient_id": "48bdf281-7735-5050-a5e0-d45de41b7923-C",
+        "total_outlays": null,
+        "uei": "YH7RBH5GJYJ8"
+      },
+      {
+        "amount": 7369598.0,
+        "code": "023923617",
+        "name": "SOFTTHINK SOLUTIONS, INC.",
+        "recipient_id": "ea64ab16-8416-7641-5e9d-0b50ad95f10d-C",
+        "total_outlays": null,
+        "uei": "DRMDXFQJMTU7"
+      },
+      {
+        "amount": 5703288.22,
+        "code": "929799901",
+        "name": "PENIEL SOLUTIONS, LLC",
+        "recipient_id": "2558f854-3a94-e3c5-a6a9-fa129c8f56f2-C",
+        "total_outlays": null,
+        "uei": "RL1GEPFF8NW5"
+      },
+      {
+        "amount": 5062600.0,
+        "code": "968475942",
+        "name": "MILLSAPPS, BALLINGER & ASSOCIATES, INC.",
+        "recipient_id": "7e2c07a0-e591-a2d4-abf5-fbb5a9e1d73a-C",
+        "total_outlays": null,
+        "uei": "UJZ3L7C8MMU8"
+      }
+    ],
+    "spending_level": "transactions"
+  },
+  "tool": "get_top_competitors"
+}

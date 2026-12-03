@@ -1,0 +1,108 @@
+{
+  "args": {
+    "agency": "Department of Justice",
+    "limit": 10,
+    "naics": "541512",
+    "years": 3
+  },
+  "recorded_at": 1796316040.9892795,
+  "response": {
+    "category": "recipient",
+    "limit": 10,
+    "messages": [
+      "For searches, time period start and end dates are currently limited to an earliest date of 2007-10-01.  For data going back to 2000-10-01, use either the Custom Award Download feature on the website or one of our download or bulk_download API endpoints as listed on https://api.usaspending.gov/docs/endpoints. ",
+      "'subawards' will be deprecated in the future. Set \u2018spending_level\u2019 to \u2018subawards\u2019 instead. See documentation for more information. "
+    ],
+    "page_metadata": {
+      "hasNext": true,
+      "hasPrevious": false,
+      "next": 2,
+      "page": 1,
+      "previous": null
+    },
+    "results": [
+      {
+        "amount": 328938913.01,
+        "code": "139727148",
+        "name": "ACCENTURE FEDERAL SERVICES LLC",
+        "recipient_id": "d41a6b8a-9d6a-0d28-7e24-989e31731aad-C",
+        "total_outlays": null,
+        "uei": "C47BNA8GM833"
+      },
+      {
+        "amount": 287698209.46,
+        "code": "054781240",
+        "name": "LEIDOS, INC.",
+        "recipient_id": "e77c753b-6638-3d5b-442e-c1225ca669d6-C",
+        "total_outlays": null,
+        "uei": "MDSWM6MB1BH7"
+      },
+      {
+        "amount": 134071797.59,
+        "code": "787042998",
+        "name": "ITC FEDERAL, LLC",
+        "recipient_id": "c004d114-4ef7-6b37-5b1b-dc2588174987-C",
+        "total_outlays": null,
+        "uei": "JP1AJYKRSMC4"
+      },
+      {
+        "amount": 129995895.54,
+        "code": "127354491",
+        "name": "AMENTUM TECHNOLOGY, INC",
+        "recipient_id": "32d5fb19-41e4-9715-1059-52248272216a-C",
+        "total_outlays": null,
+        "uei": "GL7BQUY8ZJ79"
+      },
+      {
+        "amount": 129725634.22,
+        "code": "957449812",
+        "name": "NETWORK DESIGNS, INC.",
+        "recipient_id": "9314c6ca-e51e-b4bb-64f5-29f569b38735-C",
+        "total_outlays": null,
+        "uei": "LCT9TCMAMQ11"
+      },
+      {
+        "amount": 129362302.9,
+        "code": "103933453",
+        "name": "BAE SYSTEMS TECHNOLOGY SOLUTIONS & SERVICES INC.",
+        "recipient_id": "2e141abe-fe8f-7ddc-e6a3-8bb2165836be-C",
+        "total_outlays": null,
+        "uei": "LX3BSV6NNW58"
+      },
+      {
+        "amount": 69834870.33,
+        "code": "965048981",
+        "name": "AMAZON WEB SERVICES, INC.",
+        "recipient_id": "645df5f2-66e3-8d2b-a612-3bff6ed3da30-C",
+        "total_outlays": null,
+        "uei": "NQEWN6C1LSU5"
+      },
+      {
+        "amount": 57224433.9,
+        "code": "081466849",
+        "name": "MICROSOFT CORPORATION",
+        "recipient_id": "dd77b7c3-663e-cb91-229f-5766a50e9b7f-C",
+        "total_outlays": null,
+        "uei": "FMVPEWNJGLM1"
+      },
+      {
+        "amount": 51406809.66,
+        "code": "129148610",
+        "name": "STEAMPUNK, INC.",
+        "recipient_id": "063933ec-ff9e-6092-a518-37a029be4c71-C",
+        "total_outlays": null,
+        "uei": "LJZTDJWPG431"
+      },
+      {
+        "amount": 47128387.15,
+        "code": "133368584",
+        "name": "BRYTECH INC",
+        "recipient_id": "070a81e9-7b99-396b-6614-a5eaebf76f81-C",
+        "total_outlays": null,
+        "uei": "CHNNG7Z26293"
+      }
+    ],
+    "spending_level": "transactions"
+  },
+  "tool": "get_top_competitors"
+}

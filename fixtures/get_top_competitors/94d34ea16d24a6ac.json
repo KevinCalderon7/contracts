@@ -1,0 +1,108 @@
+{
+  "args": {
+    "agency": "General Services Administration",
+    "limit": 10,
+    "naics": "541519",
+    "years": 3
+  },
+  "recorded_at": 1796316065.805656,
+  "response": {
+    "category": "recipient",
+    "limit": 10,
+    "messages": [
+      "For searches, time period start and end dates are currently limited to an earliest date of 2007-10-01.  For data going back to 2000-10-01, use either the Custom Award Download feature on the website or one of our download or bulk_download API endpoints as listed on https://api.usaspending.gov/docs/endpoints. ",
+      "'subawards' will be deprecated in the future. Set \u2018spending_level\u2019 to \u2018subawards\u2019 instead. See documentation for more information. "
+    ],
+    "page_metadata": {
+      "hasNext": true,
+      "hasPrevious": false,
+      "next": 2,
+      "page": 1,
+      "previous": null
+    },
+    "results": [
+      {
+        "amount": 98320899.0,
+        "code": "967488987",
+        "name": "LEIDOS, INC.",
+        "recipient_id": "0bf701d6-8935-ff83-f538-61a988d9e121-C",
+        "total_outlays": null,
+        "uei": "JSTDGZNFP4A3"
+      },
+      {
+        "amount": 94836720.16,
+        "code": "132599668",
+        "name": "SEVATEC LLC",
+        "recipient_id": "9f6bbc75-a556-15ed-3c5a-150eb76b477a-C",
+        "total_outlays": null,
+        "uei": "KLYLRLJG9921"
+      },
+      {
+        "amount": 85862859.61,
+        "code": "117561566",
+        "name": "INFINITY LABS LLC",
+        "recipient_id": "5e0ec6db-e46c-1b3e-61d2-619390536ab1-C",
+        "total_outlays": null,
+        "uei": "F9T7KTL6J1Q4"
+      },
+      {
+        "amount": 60456562.36,
+        "code": "058369562",
+        "name": "ERNST & YOUNG LLP",
+        "recipient_id": "dd8305ba-1d9b-c594-9391-076ac5a963ad-C",
+        "total_outlays": null,
+        "uei": "ECMMFNMSLXM7"
+      },
+      {
+        "amount": 54524795.3,
+        "code": "146265173",
+        "name": "SENTURE LLC",
+        "recipient_id": "5cf72d12-86d5-5a55-191e-c2bc94ea60ed-C",
+        "total_outlays": null,
+        "uei": "GC51JCDRQP95"
+      },
+      {
+        "amount": 54387333.08,
+        "code": "138982710",
+        "name": "TIBER CREEK CONSULTING INC",
+        "recipient_id": "04784286-3e6a-244e-7f54-4bb235ff510d-C",
+        "total_outlays": null,
+        "uei": "EWLGWLZX6H41"
+      },
+      {
+        "amount": 53321042.41,
+        "code": "089896737",
+        "name": "FOUR POINTS TECHNOLOGY, L.L.C.",
+        "recipient_id": "2a4d3db7-e268-7b36-3610-c75337f0b7e1-C",
+        "total_outlays": null,
+        "uei": "H1KHJPJH9R51"
+      },
+      {
+        "amount": 45801688.53,
+        "code": "011182784",
+        "name": "IMPRES TECHNOLOGY SOLUTIONS, INC",
+        "recipient_id": "729e2015-0309-7429-56c8-a6446b735171-C",
+        "total_outlays": null,
+        "uei": "MSSQQ551LG41"
+      },
+      {
+        "amount": 44533010.96,
+        "code": null,
+        "name": "JBW FEDITC JV LLC",
+        "recipient_id": "4d3d4731-3d05-8966-2b60-2b317c72785f-C",
+        "total_outlays": null,
+        "uei": "Z9MULUGCC9B6"
+      },
+      {
+        "amount": 38354118.86,
+        "code": "837788223",
+        "name": "POWERTRAIN, INC.",
+        "recipient_id": "94477b02-5db7-922d-609b-06645c13c20c-C",
+        "total_outlays": null,
+        "uei": "FFFBN9JMAKK3"
+      }
+    ],
+    "spending_level": "transactions"
+  },
+  "tool": "get_top_competitors"
+}

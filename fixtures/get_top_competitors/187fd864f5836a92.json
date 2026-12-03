@@ -1,0 +1,108 @@
+{
+  "args": {
+    "agency": "Department of Defense",
+    "limit": 10,
+    "naics": "541511",
+    "years": 3
+  },
+  "recorded_at": 1796316022.146389,
+  "response": {
+    "category": "recipient",
+    "limit": 10,
+    "messages": [
+      "For searches, time period start and end dates are currently limited to an earliest date of 2007-10-01.  For data going back to 2000-10-01, use either the Custom Award Download feature on the website or one of our download or bulk_download API endpoints as listed on https://api.usaspending.gov/docs/endpoints. ",
+      "'subawards' will be deprecated in the future. Set \u2018spending_level\u2019 to \u2018subawards\u2019 instead. See documentation for more information. "
+    ],
+    "page_metadata": {
+      "hasNext": true,
+      "hasPrevious": false,
+      "next": 2,
+      "page": 1,
+      "previous": null
+    },
+    "results": [
+      {
+        "amount": 1844004344.21,
+        "code": "825284321",
+        "name": "PALANTIR USG INC",
+        "recipient_id": "11a97fdb-cb3b-16d2-aa67-a0f7b265b4ae-C",
+        "total_outlays": null,
+        "uei": "HNN4F9JZWDY8"
+      },
+      {
+        "amount": 794544002.43,
+        "code": "002995582",
+        "name": "LOCKHEED MARTIN CORPORATION",
+        "recipient_id": "0d5744ec-afe5-eea8-0593-f35c6a784084-C",
+        "total_outlays": null,
+        "uei": "XYUMJHQ1LJV5"
+      },
+      {
+        "amount": 566264551.43,
+        "code": "067641597",
+        "name": "GENERAL DYNAMICS INFORMATION TECHNOLOGY, INC.",
+        "recipient_id": "455555be-773d-eab1-1e6b-7b94400b757e-C",
+        "total_outlays": null,
+        "uei": "SMNWM6HN79X5"
+      },
+      {
+        "amount": 552943148.91,
+        "code": "088365767",
+        "name": "CARAHSOFT TECHNOLOGY CORP",
+        "recipient_id": "4e74aeb5-dd21-20a7-63bd-e9f934d69583-C",
+        "total_outlays": null,
+        "uei": "DT8KJHZXVJH5"
+      },
+      {
+        "amount": 457829317.08,
+        "code": "034461779",
+        "name": "SECURIGENCE LLC",
+        "recipient_id": "fe569147-ec14-c7b1-0396-b9c5fa2d212f-C",
+        "total_outlays": null,
+        "uei": "Q56SJRTSJSE4"
+      },
+      {
+        "amount": 388786149.42,
+        "code": "114896066",
+        "name": "CACI, INC. - FEDERAL",
+        "recipient_id": "28eee911-76af-7147-f760-4ec5f90bec2d-C",
+        "total_outlays": null,
+        "uei": "N3PBJAVNKF61"
+      },
+      {
+        "amount": 265336679.25,
+        "code": "139727148",
+        "name": "ACCENTURE FEDERAL SERVICES LLC",
+        "recipient_id": "d41a6b8a-9d6a-0d28-7e24-989e31731aad-C",
+        "total_outlays": null,
+        "uei": "C47BNA8GM833"
+      },
+      {
+        "amount": 255890596.15,
+        "code": "147286186",
+        "name": "LOCKHEED MARTIN CORPORATION",
+        "recipient_id": "cfdb99d6-7cee-3d75-33a3-219241d6fc30-C",
+        "total_outlays": null,
+        "uei": "NPTBVK49FNB3"
+      },
+      {
+        "amount": 234331178.66,
+        "code": "006928857",
+        "name": "BOOZ ALLEN HAMILTON INC",
+        "recipient_id": "ffca72e5-fba2-798a-6969-2a6c45e9f985-C",
+        "total_outlays": null,
+        "uei": "JCBMLGPE6Z71"
+      },
+      {
+        "amount": 213990936.33,
+        "code": "808604057",
+        "name": "ENLIGHTEN, LLC",
+        "recipient_id": "ef60f1f1-d857-05bd-637d-aee1f1197946-C",
+        "total_outlays": null,
+        "uei": "R1V7DQ3VKQP5"
+      }
+    ],
+    "spending_level": "transactions"
+  },
+  "tool": "get_top_competitors"
+}

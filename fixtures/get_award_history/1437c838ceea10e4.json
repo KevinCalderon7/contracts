@@ -1,0 +1,216 @@
+{
+  "args": {
+    "agency": "Department of Housing and Urban Development",
+    "limit": 10,
+    "naics": "541511",
+    "sort": "recent",
+    "years": 3
+  },
+  "recorded_at": 1796316026.3050876,
+  "response": {
+    "limit": 10,
+    "messages": [
+      "For searches, time period start and end dates are currently limited to an earliest date of 2007-10-01.  For data going back to 2000-10-01, use either the Custom Award Download feature on the website or one of our download or bulk_download API endpoints as listed on https://api.usaspending.gov/docs/endpoints. "
+    ],
+    "page_metadata": {
+      "hasNext": true,
+      "last_record_sort_value": "1759190400000",
+      "last_record_unique_id": 291973123,
+      "page": 1
+    },
+    "results": [
+      {
+        "Award Amount": 5565641.0,
+        "Award ID": "86615526F00012",
+        "Awarding Agency": "Department of Housing and Urban Development",
+        "Awarding Sub Agency": "Department of Housing and Urban Development",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "THE SECURITY OPERATIONS CENTER (SOC) WILL ENSURE GINNIE MAE'S SYSTEMS, ASSETS, AND ENCLAVES HAVE THE NECESSARY SECURITY CONTROLS.",
+        "End Date": "2027-09-07",
+        "NAICS": {
+          "code": "541511",
+          "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+        },
+        "Recipient Name": "INTERNATIONAL BUSINESS MACHINES CORPORATION",
+        "Start Date": "2026-09-02",
+        "agency_slug": "department-of-housing-and-urban-development",
+        "awarding_agency_id": 882,
+        "generated_internal_id": "CONT_AWD_86615526F00012_8600_GS35F110DA_4732",
+        "internal_id": 362026979
+      },
+      {
+        "Award Amount": 176300.0,
+        "Award ID": "86615426C00009",
+        "Awarding Agency": "Department of Housing and Urban Development",
+        "Awarding Sub Agency": "Department of Housing and Urban Development",
+        "Contract Award Type": "DEFINITIVE CONTRACT",
+        "Description": "OCHCO CANDIDATE COMMUNICATION, JOB EVENT MANAGEMENT AND HIRING SAAS RECRUITMENT TOOL",
+        "End Date": "2027-06-29",
+        "NAICS": {
+          "code": "541511",
+          "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+        },
+        "Recipient Name": "FOUR LLC",
+        "Start Date": "2026-06-30",
+        "agency_slug": "department-of-housing-and-urban-development",
+        "awarding_agency_id": 882,
+        "generated_internal_id": "CONT_AWD_86615426C00009_8600_-NONE-_-NONE-",
+        "internal_id": 360452687
+      },
+      {
+        "Award Amount": 398883.0,
+        "Award ID": "86614626F00002",
+        "Awarding Agency": "Department of Housing and Urban Development",
+        "Awarding Sub Agency": "Department of Housing and Urban Development",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "INVENTORY MANAGEMENT SYSTEM PUBLIC HOUSING INFORMATION CENTER (IMS/PIC)BUSINESS SUPPORT(12 MTH) - PIH",
+        "End Date": "2026-12-28",
+        "NAICS": {
+          "code": "541511",
+          "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+        },
+        "Recipient Name": "CLOUD NINE TECHNOLOGIES INC",
+        "Start Date": "2026-06-29",
+        "agency_slug": "department-of-housing-and-urban-development",
+        "awarding_agency_id": 882,
+        "generated_internal_id": "CONT_AWD_86614626F00002_8600_GS35F0491Y_4732",
+        "internal_id": 359746001
+      },
+      {
+        "Award Amount": 1172520.0,
+        "Award ID": "86615426C00007",
+        "Awarding Agency": "Department of Housing and Urban Development",
+        "Awarding Sub Agency": "Department of Housing and Urban Development",
+        "Contract Award Type": "DEFINITIVE CONTRACT",
+        "Description": "NSPIRE OPERATIONS AND MAINTENANCE (O&M)",
+        "End Date": "2027-02-22",
+        "NAICS": {
+          "code": "541511",
+          "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+        },
+        "Recipient Name": "MILLSAPPS, BALLINGER & ASSOCIATES, INC.",
+        "Start Date": "2026-05-23",
+        "agency_slug": "department-of-housing-and-urban-development",
+        "awarding_agency_id": 882,
+        "generated_internal_id": "CONT_AWD_86615426C00007_8600_-NONE-_-NONE-",
+        "internal_id": 358674222
+      },
+      {
+        "Award Amount": 7193766.0,
+        "Award ID": "86615526F00008",
+        "Awarding Agency": "Department of Housing and Urban Development",
+        "Awarding Sub Agency": "Department of Housing and Urban Development",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "GINNIE MAE CONSOLIDATED CLOUD SERVICES TO MODERNIZE GINNIE MAE'S PROPRIETARY SYSTEMS AND SECURITIZATION PLATFORM.",
+        "End Date": "2027-05-19",
+        "NAICS": {
+          "code": "541511",
+          "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+        },
+        "Recipient Name": "INTERNATIONAL BUSINESS MACHINES CORPORATION",
+        "Start Date": "2026-05-20",
+        "agency_slug": "department-of-housing-and-urban-development",
+        "awarding_agency_id": 882,
+        "generated_internal_id": "CONT_AWD_86615526F00008_8600_GS35F110DA_4732",
+        "internal_id": 358471293
+      },
+      {
+        "Award Amount": 1954453.45,
+        "Award ID": "86615426F00002",
+        "Awarding Agency": "Department of Housing and Urban Development",
+        "Awarding Sub Agency": "Department of Housing and Urban Development",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "ELECTRONIC SECURITY SYSTEMS INSTALLATION AND MAINTENANCE (ESSIM)",
+        "End Date": "2027-03-31",
+        "NAICS": {
+          "code": "541511",
+          "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+        },
+        "Recipient Name": "DECISIVEINSTINCTS, LLC",
+        "Start Date": "2026-04-02",
+        "agency_slug": "department-of-housing-and-urban-development",
+        "awarding_agency_id": 882,
+        "generated_internal_id": "CONT_AWD_86615426F00002_8600_47QTCA23D005J_4732",
+        "internal_id": 356875287
+      },
+      {
+        "Award Amount": 8000138.8,
+        "Award ID": "86615426C00006",
+        "Awarding Agency": "Department of Housing and Urban Development",
+        "Awarding Sub Agency": "Department of Housing and Urban Development",
+        "Contract Award Type": "DEFINITIVE CONTRACT",
+        "Description": "MODERNIZATION AND ENHANCEMENT, AND TRANSITION SUPPORT FOR THE MULTIFAMILY HOUSING (MFH) PROGRAM OFFICE.",
+        "End Date": "2026-12-29",
+        "NAICS": {
+          "code": "541511",
+          "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+        },
+        "Recipient Name": "PYRAMID SYSTEMS, INC.",
+        "Start Date": "2026-03-30",
+        "agency_slug": "department-of-housing-and-urban-development",
+        "awarding_agency_id": 882,
+        "generated_internal_id": "CONT_AWD_86615426C00006_8600_-NONE-_-NONE-",
+        "internal_id": 356686059
+      },
+      {
+        "Award Amount": 1736684.37,
+        "Award ID": "86615426F00001",
+        "Awarding Agency": "Department of Housing and Urban Development",
+        "Awarding Sub Agency": "Department of Housing and Urban Development",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "ACQUISITION MODERNIZATION SUPPORT SERVICES (AMSS)",
+        "End Date": "2027-02-18",
+        "NAICS": {
+          "code": "541511",
+          "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+        },
+        "Recipient Name": "PYRAMID SYSTEMS, INC.",
+        "Start Date": "2026-02-18",
+        "agency_slug": "department-of-housing-and-urban-development",
+        "awarding_agency_id": 882,
+        "generated_internal_id": "CONT_AWD_86615426F00001_8600_47QTCA19D00LJ_4732",
+        "internal_id": 355678704
+      },
+      {
+        "Award Amount": 1544166.0,
+        "Award ID": "86615426C00001",
+        "Awarding Agency": "Department of Housing and Urban Development",
+        "Awarding Sub Agency": "Department of Housing and Urban Development",
+        "Contract Award Type": "DEFINITIVE CONTRACT",
+        "Description": "DEVSECOPS IMPLEMENTATION AND SOFTWARE MODERNIZATION",
+        "End Date": "2026-12-29",
+        "NAICS": {
+          "code": "541511",
+          "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+        },
+        "Recipient Name": "WORKPRO LLC",
+        "Start Date": "2025-12-30",
+        "agency_slug": "department-of-housing-and-urban-development",
+        "awarding_agency_id": 882,
+        "generated_internal_id": "CONT_AWD_86615426C00001_8600_-NONE-_-NONE-",
+        "internal_id": 357715395
+      },
+      {
+        "Award Amount": 43381.62,
+        "Award ID": "86615425C00019",
+        "Awarding Agency": "Department of Housing and Urban Development",
+        "Awarding Sub Agency": "Department of Housing and Urban Development",
+        "Contract Award Type": "DEFINITIVE CONTRACT",
+        "Description": "BEYONDTRUST AND WORDRAKE",
+        "End Date": "2026-09-29",
+        "NAICS": {
+          "code": "541511",
+          "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+        },
+        "Recipient Name": "IMPRES TECHNOLOGY SOLUTIONS, INC",
+        "Start Date": "2025-09-30",
+        "agency_slug": "department-of-housing-and-urban-development",
+        "awarding_agency_id": 882,
+        "generated_internal_id": "CONT_AWD_86615425C00019_8600_-NONE-_-NONE-",
+        "internal_id": 291973123
+      }
+    ],
+    "spending_level": "awards"
+  },
+  "tool": "get_award_history"
+}

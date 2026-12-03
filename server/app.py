@@ -113,6 +113,7 @@ async def search_opportunities(
     total = raw.get("totalRecords", len(opportunities))
     out: dict[str, Any] = {
         "source": "SAM.gov",
+        "cache_hit": result.cache_hit,  # logged by the agent-side MCP client
         "query": args,
         "opportunities": opportunities,
         "total_records": total,
@@ -184,6 +185,7 @@ async def get_award_history(
     awards = [usaspending.trim_award(r) for r in raw.get("results", [])]
     out: dict[str, Any] = {
         "source": "USAspending.gov",
+        "cache_hit": result.cache_hit,
         "query": args,
         "awards": awards,
         "has_more": bool(raw.get("page_metadata", {}).get("hasNext")),
@@ -259,6 +261,7 @@ async def get_top_competitors(
     ]
     out: dict[str, Any] = {
         "source": "USAspending.gov",
+        "cache_hit": result.cache_hit,
         "query": args,
         "competitors": competitors,
         "has_more": bool(raw.get("page_metadata", {}).get("hasNext")),

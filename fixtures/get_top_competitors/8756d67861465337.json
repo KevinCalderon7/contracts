@@ -1,0 +1,108 @@
+{
+  "args": {
+    "agency": "Department of Labor",
+    "limit": 10,
+    "naics": "541512",
+    "years": 3
+  },
+  "recorded_at": 1796316043.3874676,
+  "response": {
+    "category": "recipient",
+    "limit": 10,
+    "messages": [
+      "For searches, time period start and end dates are currently limited to an earliest date of 2007-10-01.  For data going back to 2000-10-01, use either the Custom Award Download feature on the website or one of our download or bulk_download API endpoints as listed on https://api.usaspending.gov/docs/endpoints. ",
+      "'subawards' will be deprecated in the future. Set \u2018spending_level\u2019 to \u2018subawards\u2019 instead. See documentation for more information. "
+    ],
+    "page_metadata": {
+      "hasNext": true,
+      "hasPrevious": false,
+      "next": 2,
+      "page": 1,
+      "previous": null
+    },
+    "results": [
+      {
+        "amount": 148412936.0,
+        "code": "077817617",
+        "name": "PERATON ENTERPRISE SOLUTIONS LLC",
+        "recipient_id": "333909ba-42cf-a1ce-3959-1ede2882d7f6-C",
+        "total_outlays": null,
+        "uei": "MBSRAWAQ9559"
+      },
+      {
+        "amount": 71589098.71,
+        "code": "006928857",
+        "name": "BOOZ ALLEN HAMILTON INC",
+        "recipient_id": "ffca72e5-fba2-798a-6969-2a6c45e9f985-C",
+        "total_outlays": null,
+        "uei": "JCBMLGPE6Z71"
+      },
+      {
+        "amount": 46907782.66,
+        "code": "080677704",
+        "name": "AGILE DECISION SCIENCES, LLC",
+        "recipient_id": "4b05f6bb-c9ce-8ef9-4701-7ba8cd771827-C",
+        "total_outlays": null,
+        "uei": "C6EMRJ67V4M3"
+      },
+      {
+        "amount": 44614920.41,
+        "code": "019121586",
+        "name": "DELOITTE CONSULTING LLP",
+        "recipient_id": "92663aec-4451-0476-502b-d8c6919e98e0-C",
+        "total_outlays": null,
+        "uei": "CKV2L9GZKJK3"
+      },
+      {
+        "amount": 32594700.47,
+        "code": "040767357",
+        "name": "BUCHANAN & EDWARDS, INC.",
+        "recipient_id": "9a50189f-72a4-56c3-456a-f8e0ed6ab55a-C",
+        "total_outlays": null,
+        "uei": "S4S3YCM27KM1"
+      },
+      {
+        "amount": 25401437.48,
+        "code": "808250745",
+        "name": "FAVOR TECHCONSULTING, LLC",
+        "recipient_id": "4b91d726-1ebd-eccc-8880-29db13a1daee-C",
+        "total_outlays": null,
+        "uei": "R4WTAS3E7BA4"
+      },
+      {
+        "amount": 16995578.43,
+        "code": "067641597",
+        "name": "GENERAL DYNAMICS INFORMATION TECHNOLOGY, INC.",
+        "recipient_id": "455555be-773d-eab1-1e6b-7b94400b757e-C",
+        "total_outlays": null,
+        "uei": "SMNWM6HN79X5"
+      },
+      {
+        "amount": 11888055.27,
+        "code": "080205103",
+        "name": "ARLLUK TECHNOLOGY SOLUTIONS LLC",
+        "recipient_id": "48bdf281-7735-5050-a5e0-d45de41b7923-C",
+        "total_outlays": null,
+        "uei": "YH7RBH5GJYJ8"
+      },
+      {
+        "amount": 10628237.32,
+        "code": "117436719",
+        "name": "A3 TECH SOLUTIONS LLC",
+        "recipient_id": "d50b2e9a-959f-bf4e-5dd1-a57943a1ebb6-C",
+        "total_outlays": null,
+        "uei": "FVRCAZLKPC31"
+      },
+      {
+        "amount": 9355475.97,
+        "code": "068497956",
+        "name": "RESOLVESOFT, INC.",
+        "recipient_id": "acdeb578-d068-f316-f0af-2bf4e5b4a091-C",
+        "total_outlays": null,
+        "uei": "FU9LCQB88HK3"
+      }
+    ],
+    "spending_level": "transactions"
+  },
+  "tool": "get_top_competitors"
+}

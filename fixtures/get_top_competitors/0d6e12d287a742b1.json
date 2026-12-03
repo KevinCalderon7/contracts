@@ -1,0 +1,27 @@
+{
+  "args": {
+    "agency": "Federal Deposit Insurance Corporation",
+    "limit": 10,
+    "naics": "541519",
+    "years": 3
+  },
+  "recorded_at": 1796316064.175918,
+  "response": {
+    "category": "recipient",
+    "limit": 10,
+    "messages": [
+      "For searches, time period start and end dates are currently limited to an earliest date of 2007-10-01.  For data going back to 2000-10-01, use either the Custom Award Download feature on the website or one of our download or bulk_download API endpoints as listed on https://api.usaspending.gov/docs/endpoints. ",
+      "'subawards' will be deprecated in the future. Set \u2018spending_level\u2019 to \u2018subawards\u2019 instead. See documentation for more information. "
+    ],
+    "page_metadata": {
+      "hasNext": false,
+      "hasPrevious": false,
+      "next": null,
+      "page": 1,
+      "previous": null
+    },
+    "results": [],
+    "spending_level": "transactions"
+  },
+  "tool": "get_top_competitors"
+}

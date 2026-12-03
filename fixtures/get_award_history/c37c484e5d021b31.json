@@ -1,0 +1,216 @@
+{
+  "args": {
+    "agency": "Securities and Exchange Commission",
+    "limit": 10,
+    "naics": "541512",
+    "sort": "recent",
+    "years": 3
+  },
+  "recorded_at": 1796316049.4916363,
+  "response": {
+    "limit": 10,
+    "messages": [
+      "For searches, time period start and end dates are currently limited to an earliest date of 2007-10-01.  For data going back to 2000-10-01, use either the Custom Award Download feature on the website or one of our download or bulk_download API endpoints as listed on https://api.usaspending.gov/docs/endpoints. "
+    ],
+    "page_metadata": {
+      "hasNext": true,
+      "last_record_sort_value": "1739836800000",
+      "last_record_unique_id": 290311719,
+      "page": 1
+    },
+    "results": [
+      {
+        "Award Amount": 1146886.94,
+        "Award ID": "50310226C0054",
+        "Awarding Agency": "Securities and Exchange Commission",
+        "Awarding Sub Agency": "Securities and Exchange Commission",
+        "Contract Award Type": "DEFINITIVE CONTRACT",
+        "Description": "PROVIDE OPERATIONS AND MAINTENANCE (O&M) SUPPORT SERVICES FOR EVIDENCE TRACKING SYSTEM (ETS). PROVIDE J DRIVE REPLACEMENT O&M PROJECT. PROVIDE ETS ENHANCEMENTS DME PROJECT. BUDGET: EVIDENCE TRACKING SYSTEM (ETS) - LICENSE RENEWAL AND VENDOR",
+        "End Date": "2027-10-02",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "INOVITECH LLC",
+        "Start Date": "2026-10-03",
+        "agency_slug": "securities-and-exchange-commission",
+        "awarding_agency_id": 680,
+        "generated_internal_id": "CONT_AWD_50310226C0054_5000_-NONE-_-NONE-",
+        "internal_id": 362399962
+      },
+      {
+        "Award Amount": 59251.5,
+        "Award ID": "50310226F0049",
+        "Awarding Agency": "Securities and Exchange Commission",
+        "Awarding Sub Agency": "Securities and Exchange Commission",
+        "Contract Award Type": "BPA CALL",
+        "Description": "HR AUTOMATED ADMIN ASSESSMENTS SERVICES",
+        "End Date": "2027-05-25",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "FEDERAL MANAGEMENT PARTNERS, LLC",
+        "Start Date": "2026-05-22",
+        "agency_slug": "securities-and-exchange-commission",
+        "awarding_agency_id": 680,
+        "generated_internal_id": "CONT_AWD_50310226F0049_5000_50310225A0003_5000",
+        "internal_id": 358621226
+      },
+      {
+        "Award Amount": 66049216.11,
+        "Award ID": "50310226F0028",
+        "Awarding Agency": "Securities and Exchange Commission",
+        "Awarding Sub Agency": "Securities and Exchange Commission",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "SUPPORT SERVICES FOR A CENTRALIZED FILING SYSTEM AND INTELLIGENT DISCLOSURE PLATFORM",
+        "End Date": "2028-09-12",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "INADEV CORPORATION",
+        "Start Date": "2026-04-15",
+        "agency_slug": "securities-and-exchange-commission",
+        "awarding_agency_id": 680,
+        "generated_internal_id": "CONT_AWD_50310226F0028_5000_GS35F0363Y_4732",
+        "internal_id": 356901580
+      },
+      {
+        "Award Amount": 2171473.42,
+        "Award ID": "50310226F0033",
+        "Awarding Agency": "Securities and Exchange Commission",
+        "Awarding Sub Agency": "Securities and Exchange Commission",
+        "Contract Award Type": "BPA CALL",
+        "Description": "HR PROFESSIONAL SUPPORT SERVICES",
+        "End Date": "2027-04-02",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "FEDERAL MANAGEMENT PARTNERS, LLC",
+        "Start Date": "2026-04-03",
+        "agency_slug": "securities-and-exchange-commission",
+        "awarding_agency_id": 680,
+        "generated_internal_id": "CONT_AWD_50310226F0033_5000_50310225A0003_5000",
+        "internal_id": 356763312
+      },
+      {
+        "Award Amount": 3424219.4,
+        "Award ID": "50310226F0009",
+        "Awarding Agency": "Securities and Exchange Commission",
+        "Awarding Sub Agency": "Securities and Exchange Commission",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "DISGORGEMENT AND PENALTY SYSTEM (DPS) OPERATIONS AND MAINTENANCE (O&M) SUPPORT",
+        "End Date": "2027-02-17",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "CGI FEDERAL INC.",
+        "Start Date": "2026-02-18",
+        "agency_slug": "securities-and-exchange-commission",
+        "awarding_agency_id": 680,
+        "generated_internal_id": "CONT_AWD_50310226F0009_5000_50310223D0002_5000",
+        "internal_id": 354290527
+      },
+      {
+        "Award Amount": 14312690.07,
+        "Award ID": "50310225F0087",
+        "Awarding Agency": "Securities and Exchange Commission",
+        "Awarding Sub Agency": "Securities and Exchange Commission",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "SERVICES TO DESIGN, DEVELOP, INTEGRATE, IMPLEMENT, ENHANCE, AND MAINTAIN THE ENFORCEMENT APPLICATIONS PLATFORM (EAP).",
+        "End Date": "2027-08-31",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "MAXIMUS FEDERAL TECHNOLOGY SOLUTIONS, LLC",
+        "Start Date": "2025-09-02",
+        "agency_slug": "securities-and-exchange-commission",
+        "awarding_agency_id": 680,
+        "generated_internal_id": "CONT_AWD_50310225F0087_5000_50310218D0027_5000",
+        "internal_id": 290311781
+      },
+      {
+        "Award Amount": 2468596.23,
+        "Award ID": "50310225F0075",
+        "Awarding Agency": "Securities and Exchange Commission",
+        "Awarding Sub Agency": "Securities and Exchange Commission",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "DISGORGEMENT AND PENALTY SYSTEM (DPS) ZERO TRUST ARCHITECTURE (ZTA) SUPPORT",
+        "End Date": "2026-09-10",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "CGI FEDERAL INC.",
+        "Start Date": "2025-08-11",
+        "agency_slug": "securities-and-exchange-commission",
+        "awarding_agency_id": 680,
+        "generated_internal_id": "CONT_AWD_50310225F0075_5000_50310223D0002_5000",
+        "internal_id": 290311771
+      },
+      {
+        "Award Amount": 1565889.25,
+        "Award ID": "50310225F0020",
+        "Awarding Agency": "Securities and Exchange Commission",
+        "Awarding Sub Agency": "Securities and Exchange Commission",
+        "Contract Award Type": "BPA CALL",
+        "Description": "HR PROFESSIONAL SUPPORT SERVICES",
+        "End Date": "2026-04-02",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "FEDERAL MANAGEMENT PARTNERS, LLC",
+        "Start Date": "2025-04-03",
+        "agency_slug": "securities-and-exchange-commission",
+        "awarding_agency_id": 680,
+        "generated_internal_id": "CONT_AWD_50310225F0020_5000_50310225A0003_5000",
+        "internal_id": 290311722
+      },
+      {
+        "Award Amount": 679036.8,
+        "Award ID": "50310225F0026",
+        "Awarding Agency": "Securities and Exchange Commission",
+        "Awarding Sub Agency": "Securities and Exchange Commission",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "SEARCH ENGINE AND ANALYTIC SUPPORT",
+        "End Date": "2026-03-27",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "ARETEC, INC",
+        "Start Date": "2025-03-19",
+        "agency_slug": "securities-and-exchange-commission",
+        "awarding_agency_id": 680,
+        "generated_internal_id": "CONT_AWD_50310225F0026_5000_50310220D0012_5000",
+        "internal_id": 290311728
+      },
+      {
+        "Award Amount": 3246646.38,
+        "Award ID": "50310225F0017",
+        "Awarding Agency": "Securities and Exchange Commission",
+        "Awarding Sub Agency": "Securities and Exchange Commission",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "DISGORGEMENT AND PENALTY SYSTEM (DPS) OPERATIONS AND MAINTENANCE (O&M) SUPPORT",
+        "End Date": "2026-02-17",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "CGI FEDERAL INC.",
+        "Start Date": "2025-02-18",
+        "agency_slug": "securities-and-exchange-commission",
+        "awarding_agency_id": 680,
+        "generated_internal_id": "CONT_AWD_50310225F0017_5000_50310223D0002_5000",
+        "internal_id": 290311719
+      }
+    ],
+    "spending_level": "awards"
+  },
+  "tool": "get_award_history"
+}

@@ -1,0 +1,216 @@
+{
+  "args": {
+    "agency": "Department of the Treasury",
+    "limit": 10,
+    "naics": "541512",
+    "sort": "recent",
+    "years": 3
+  },
+  "recorded_at": 1796316047.9358685,
+  "response": {
+    "limit": 10,
+    "messages": [
+      "For searches, time period start and end dates are currently limited to an earliest date of 2007-10-01.  For data going back to 2000-10-01, use either the Custom Award Download feature on the website or one of our download or bulk_download API endpoints as listed on https://api.usaspending.gov/docs/endpoints. "
+    ],
+    "page_metadata": {
+      "hasNext": true,
+      "last_record_sort_value": "1790726400000",
+      "last_record_unique_id": 363067087,
+      "page": 1
+    },
+    "results": [
+      {
+        "Award Amount": 682261.0,
+        "Award ID": "2032H527F00005",
+        "Awarding Agency": "Department of the Treasury",
+        "Awarding Sub Agency": "Internal Revenue Service",
+        "Contract Award Type": "BPA CALL",
+        "Description": "CUSTOMER ACCOUNT DATA ENGINE 2 (CADE2) FOR DATA & PLATFORM ENGINEERING (DPE) DATABASE (DB) SUPPORT",
+        "End Date": "2028-11-20",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "ACCENTURE FEDERAL SERVICES LLC",
+        "Start Date": "2026-11-21",
+        "agency_slug": "department-of-the-treasury",
+        "awarding_agency_id": 456,
+        "generated_internal_id": "CONT_AWD_2032H527F00005_2050_2032H523A00001_2050",
+        "internal_id": 364162909
+      },
+      {
+        "Award Amount": 12304842.62,
+        "Award ID": "2031ZB27F00008",
+        "Awarding Agency": "Department of the Treasury",
+        "Awarding Sub Agency": "Bureau of Engraving and Printing",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "[BRIDGE] BEP MAC-MANUFACTURING EXECUTION SYSTEM SUPPORT SERVICES-A TECHNOLOGY CENTRIC PROGRAM FOCUSED ON SYSTEMS MODERNIZATION & BUSINESS TRANSFORMATION AIMED TO IMPROVE OVERALL MANAGEMENT/AUTOMATION OF CURRENCY PRODUCTION",
+        "End Date": "2027-05-20",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "DELOITTE CONSULTING LLP",
+        "Start Date": "2026-11-21",
+        "agency_slug": "department-of-the-treasury",
+        "awarding_agency_id": 456,
+        "generated_internal_id": "CONT_AWD_2031ZB27F00008_2041_47QTCK18D0029_4732",
+        "internal_id": 364100869
+      },
+      {
+        "Award Amount": 8204511.16,
+        "Award ID": "2099CA27F00009",
+        "Awarding Agency": "Department of the Treasury",
+        "Awarding Sub Agency": "Departmental Offices",
+        "Contract Award Type": "BPA CALL",
+        "Description": "ONEFM BPA ORDER 1 INITIAL OPERATING CAPABILITIES (IOC) IMPLEMENTATION AND MIGRATION SERVICES",
+        "End Date": "2028-11-04",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "ACCENTURE FEDERAL SERVICES LLC",
+        "Start Date": "2026-11-05",
+        "agency_slug": "department-of-the-treasury",
+        "awarding_agency_id": 456,
+        "generated_internal_id": "CONT_AWD_2099CA27F00009_2001_2099CA27A00003_2001",
+        "internal_id": 363884056
+      },
+      {
+        "Award Amount": 199805.09,
+        "Award ID": "2031ZB27F00007",
+        "Awarding Agency": "Department of the Treasury",
+        "Awarding Sub Agency": "Bureau of Engraving and Printing",
+        "Contract Award Type": "BPA CALL",
+        "Description": "STRUCTURED WIRING SERVICES TO INSTALL NETWORK PORTS AND CABLES UNDER BLANKET PURCHASE AGREEMENT AS TASK ORDER 18",
+        "End Date": "2027-03-11",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "IMMERSIVE CONCEPTS L.L.C.",
+        "Start Date": "2026-11-03",
+        "agency_slug": "department-of-the-treasury",
+        "awarding_agency_id": 456,
+        "generated_internal_id": "CONT_AWD_2031ZB27F00007_2041_2031ZB22A00001_2041",
+        "internal_id": 363828744
+      },
+      {
+        "Award Amount": 122676.62,
+        "Award ID": "2031ZB27F00006",
+        "Awarding Agency": "Department of the Treasury",
+        "Awarding Sub Agency": "Bureau of Engraving and Printing",
+        "Contract Award Type": "BPA CALL",
+        "Description": "STRUCTURED WIRING SERVICES TO INSTALL NETWORK PORTS AND CABLES UNDER BLANKET PURCHASE AGREEMENT AS TASK ORDER 17",
+        "End Date": "2027-03-11",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "IMMERSIVE CONCEPTS L.L.C.",
+        "Start Date": "2026-11-03",
+        "agency_slug": "department-of-the-treasury",
+        "awarding_agency_id": 456,
+        "generated_internal_id": "CONT_AWD_2031ZB27F00006_2041_2031ZB22A00001_2041",
+        "internal_id": 363828743
+      },
+      {
+        "Award Amount": 36449.32,
+        "Award ID": "205AE927F00004",
+        "Awarding Agency": "Department of the Treasury",
+        "Awarding Sub Agency": "Internal Revenue Service",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "INTEGRATED DATA RETRIEVAL SYSTEM (IDRS) ONLINE REPORTING SERVICES (IORS)",
+        "End Date": "2027-10-28",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "HITSS JV LLC",
+        "Start Date": "2026-10-29",
+        "agency_slug": "department-of-the-treasury",
+        "awarding_agency_id": 456,
+        "generated_internal_id": "CONT_AWD_205AE927F00004_2050_75N98120D00150_7529",
+        "internal_id": 363776234
+      },
+      {
+        "Award Amount": 666663.18,
+        "Award ID": "2031ZB27F00004",
+        "Awarding Agency": "Department of the Treasury",
+        "Awarding Sub Agency": "Bureau of Engraving and Printing",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "[BRIDGE] CYBERSECURITY INFORMATION ANALYSIS PROGRAM PROVIDE TECHNICAL & PROGRAMMATIC EXPERTISE. GOAL IS TO ENHANCE CYBERSECURITY SITUATIONAL AWARENESS, ENSURE COMPLIANCE WITH FEDERAL MANDATES& PROVIDE ACTIONABLE INTELLIGENCE FOR RISK MGMT",
+        "End Date": "2027-04-20",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "COPIA CONSULTING GROUP LLC",
+        "Start Date": "2026-10-21",
+        "agency_slug": "department-of-the-treasury",
+        "awarding_agency_id": 456,
+        "generated_internal_id": "CONT_AWD_2031ZB27F00004_2041_GS35F458GA_4732",
+        "internal_id": 363576695
+      },
+      {
+        "Award Amount": 49174104.29,
+        "Award ID": "2099AC26F00075",
+        "Awarding Agency": "Department of the Treasury",
+        "Awarding Sub Agency": "Treasury Common Services Center",
+        "Contract Award Type": "BPA CALL",
+        "Description": "TCLOUD TASK ORDER 07: THE INTERNAL REVENUE SERVICE (IRS) INTENDS TO ISSUE A TASK ORDER FOR THE EXERCISE OF AN OPTION PERIOD UNDER SINGLE-AWARD BLANKET PURCHASE AGREEMENT (BPA) NO. 2032H5-23-A-00010.",
+        "End Date": "2027-09-29",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "SCIENCE APPLICATIONS INTERNATIONAL CORPORATION",
+        "Start Date": "2026-09-30",
+        "agency_slug": "department-of-the-treasury",
+        "awarding_agency_id": 456,
+        "generated_internal_id": "CONT_AWD_2099AC26F00075_2099_2032H523A00010_2050",
+        "internal_id": 363129130
+      },
+      {
+        "Award Amount": 999380.95,
+        "Award ID": "2099CH26F00020",
+        "Awarding Agency": "Department of the Treasury",
+        "Awarding Sub Agency": "Departmental Offices",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "ICAM AND CLOUD TRANSITION SUPPORT SERVICES",
+        "End Date": "2027-06-29",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "EASY DYNAMICS CORPORATION",
+        "Start Date": "2026-09-30",
+        "agency_slug": "department-of-the-treasury",
+        "awarding_agency_id": 456,
+        "generated_internal_id": "CONT_AWD_2099CH26F00020_2099_47QTCB22D0022_4732",
+        "internal_id": 363067114
+      },
+      {
+        "Award Amount": 1434207.46,
+        "Award ID": "2043FY26F00193",
+        "Awarding Agency": "Department of the Treasury",
+        "Awarding Sub Agency": "Internal Revenue Service",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "YK1 COMPLEX STRUCTURE GRAPH AND ANALYTICS",
+        "End Date": "2027-09-29",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "ARCH SYSTEMS LLC",
+        "Start Date": "2026-09-30",
+        "agency_slug": "department-of-the-treasury",
+        "awarding_agency_id": 456,
+        "generated_internal_id": "CONT_AWD_2043FY26F00193_2050_75N98120D00133_7529",
+        "internal_id": 363067087
+      }
+    ],
+    "spending_level": "awards"
+  },
+  "tool": "get_award_history"
+}

@@ -1,0 +1,216 @@
+{
+  "args": {
+    "agency": "Department of Energy",
+    "limit": 10,
+    "naics": "541512",
+    "sort": "recent",
+    "years": 3
+  },
+  "recorded_at": 1796316034.6909988,
+  "response": {
+    "limit": 10,
+    "messages": [
+      "For searches, time period start and end dates are currently limited to an earliest date of 2007-10-01.  For data going back to 2000-10-01, use either the Custom Award Download feature on the website or one of our download or bulk_download API endpoints as listed on https://api.usaspending.gov/docs/endpoints. "
+    ],
+    "page_metadata": {
+      "hasNext": true,
+      "last_record_sort_value": "1785110400000",
+      "last_record_unique_id": 362232310,
+      "page": 1
+    },
+    "results": [
+      {
+        "Award Amount": 299089.0,
+        "Award ID": "89303027FIM000233",
+        "Awarding Agency": "Department of Energy",
+        "Awarding Sub Agency": "Department of Energy",
+        "Contract Award Type": "BPA CALL",
+        "Description": "ESTABLISHMENT OF BPA CALL FOR CHIEF INFORMATION OFFICER, BUSINESS OPERATIONS SUPPORT SERVICES - CBOSS 2.0 FOR IM-60 APPLICATION OPERATIONS AND MAINTENANCE",
+        "End Date": "2032-07-27",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "ACCENTURE FEDERAL SERVICES LLC",
+        "Start Date": "2026-11-20",
+        "agency_slug": "department-of-energy",
+        "awarding_agency_id": 930,
+        "generated_internal_id": "CONT_AWD_89303027FIM000233_8900_89303025AIM000023_8900",
+        "internal_id": 364175153
+      },
+      {
+        "Award Amount": 300000.0,
+        "Award ID": "89233127FNA000247",
+        "Awarding Agency": "Department of Energy",
+        "Awarding Sub Agency": "Department of Energy",
+        "Contract Award Type": "BPA CALL",
+        "Description": "DEPARTMENT OF ENERGY (DOE) NATIONAL NUCLEAR SECURITY ADMINISTRATION (NNSA) OFFICE OF SECURE TRANSPORTATION (OST) NA-15 INFORMATION TECHNOLOGY, TELECOMMUNICATIONS AND CYBER SECURITY SUPPORT (IT2&CS2)",
+        "End Date": "2027-12-31",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "ACCENTURE FEDERAL SERVICES LLC",
+        "Start Date": "2026-11-19",
+        "agency_slug": "department-of-energy",
+        "awarding_agency_id": 930,
+        "generated_internal_id": "CONT_AWD_89233127FNA000247_8900_89303025AIM000023_8900",
+        "internal_id": 364167945
+      },
+      {
+        "Award Amount": 11066848.98,
+        "Award ID": "89303027FIM000232",
+        "Awarding Agency": "Department of Energy",
+        "Awarding Sub Agency": "Department of Energy",
+        "Contract Award Type": "BPA CALL",
+        "Description": "NEW BPA ORDER UNDER CHIEF INFORMATION OFFICER (CIO) BUSINESS OPERATIONS SUPPORT SERVICES (CBOSS) 2.0 FOR IM30 OFFICE OF CYBERSECURITY PROGRAMS AND OPERATIONS.",
+        "End Date": "2032-07-27",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "ACCENTURE FEDERAL SERVICES LLC",
+        "Start Date": "2026-10-27",
+        "agency_slug": "department-of-energy",
+        "awarding_agency_id": 930,
+        "generated_internal_id": "CONT_AWD_89303027FIM000232_8900_89303025AIM000023_8900",
+        "internal_id": 363749631
+      },
+      {
+        "Award Amount": 11964.0,
+        "Award ID": "89603026P0015",
+        "Awarding Agency": "Department of Energy",
+        "Awarding Sub Agency": "Federal Energy Regulatory Commission",
+        "Contract Award Type": "PURCHASE ORDER",
+        "Description": "MEKEL MACH7 MICROFICHE SCANNER - WARRANTY, MAINTENANCE & SERVICE COVERAGE",
+        "End Date": "2027-10-17",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "CROWLEY MICROGRAPHICS, INC.",
+        "Start Date": "2026-10-18",
+        "agency_slug": "department-of-energy",
+        "awarding_agency_id": 930,
+        "generated_internal_id": "CONT_AWD_89603026P0015_8960_-NONE-_-NONE-",
+        "internal_id": 361775648
+      },
+      {
+        "Award Amount": 6378545.66,
+        "Award ID": "89303026FHC000048",
+        "Awarding Agency": "Department of Energy",
+        "Awarding Sub Agency": "Department of Energy",
+        "Contract Award Type": "BPA CALL",
+        "Description": "ESTABLISH BPA ORDER FOR WORKDAY PLATFORM DEVELOPMENT AND SUPPORT",
+        "End Date": "2027-09-29",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "ACCENTURE FEDERAL SERVICES LLC",
+        "Start Date": "2026-09-30",
+        "agency_slug": "department-of-energy",
+        "awarding_agency_id": 930,
+        "generated_internal_id": "CONT_AWD_89303026FHC000048_8900_89303025AIM000023_8900",
+        "internal_id": 362505795
+      },
+      {
+        "Award Amount": 263753.5,
+        "Award ID": "89303026FIM000221",
+        "Awarding Agency": "Department of Energy",
+        "Awarding Sub Agency": "Department of Energy",
+        "Contract Award Type": "BPA CALL",
+        "Description": "ENERGY AND WATER DASHBOARD",
+        "End Date": "2031-09-26",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "ACCENTURE FEDERAL SERVICES LLC",
+        "Start Date": "2026-09-27",
+        "agency_slug": "department-of-energy",
+        "awarding_agency_id": 930,
+        "generated_internal_id": "CONT_AWD_89303026FIM000221_8900_89303025AIM000023_8900",
+        "internal_id": 362117733
+      },
+      {
+        "Award Amount": 4628105.21,
+        "Award ID": "89303026FIM000209",
+        "Awarding Agency": "Department of Energy",
+        "Awarding Sub Agency": "Department of Energy",
+        "Contract Award Type": "BPA CALL",
+        "Description": "ESTABLISHMENT OF A BLANKET PURCHASE AGREEMENT (BPA) ORDER UNDER CIO BUSINESS OPERATIONS SUPPORT SERVICES (CBOSS 2.0) FOR INFORMATION SYSTEM SECURITY OFFICER (ISSO) AND INFORMATION SYSTEM CONTINUOUS MONITORING (ISCM) SUPPORT SERVICES FOR THE U.S. DEPA",
+        "End Date": "2027-08-27",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "ACCENTURE FEDERAL SERVICES LLC",
+        "Start Date": "2026-08-28",
+        "agency_slug": "department-of-energy",
+        "awarding_agency_id": 930,
+        "generated_internal_id": "CONT_AWD_89303026FIM000209_8900_89303025AIM000023_8900",
+        "internal_id": 361831922
+      },
+      {
+        "Award Amount": 54010554.02,
+        "Award ID": "89303026FIM000213",
+        "Awarding Agency": "Department of Energy",
+        "Awarding Sub Agency": "Department of Energy",
+        "Contract Award Type": "BPA CALL",
+        "Description": "BLANKET PURCHASE AGREEMENT (BPA) ORDER FOR EITS OPERATIONS, SHARED SERVICES AND MODERNIZATION PROJECTS",
+        "End Date": "2032-07-27",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "ACCENTURE FEDERAL SERVICES LLC",
+        "Start Date": "2026-08-19",
+        "agency_slug": "department-of-energy",
+        "awarding_agency_id": 930,
+        "generated_internal_id": "CONT_AWD_89303026FIM000213_8900_89303025AIM000023_8900",
+        "internal_id": 361595733
+      },
+      {
+        "Award Amount": 46708.04,
+        "Award ID": "89503526PSP000079",
+        "Awarding Agency": "Department of Energy",
+        "Awarding Sub Agency": "Department of Energy",
+        "Contract Award Type": "PURCHASE ORDER",
+        "Description": "DATTO BACKUP SOLUTION SUBSCRIPTION  PERIOD OF PERFORMANCE: 08/01/2026-07/31/2027",
+        "End Date": "2027-07-31",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "CARAHSOFT TECHNOLOGY CORP",
+        "Start Date": "2026-08-01",
+        "agency_slug": "department-of-energy",
+        "awarding_agency_id": 930,
+        "generated_internal_id": "CONT_AWD_89503526PSP000079_8900_-NONE-_-NONE-",
+        "internal_id": 360254537
+      },
+      {
+        "Award Amount": 28288.0,
+        "Award ID": "89303326PEM000271",
+        "Awarding Agency": "Department of Energy",
+        "Awarding Sub Agency": "Department of Energy",
+        "Contract Award Type": "PURCHASE ORDER",
+        "Description": "THE PURPOSE OF THIS PURCHASE ORDER IS TO PROCURE AUTOCAD A SUBSCRIPTION FOR AUTOCAD TOOLS FOR EMCBC.",
+        "End Date": "2027-07-31",
+        "NAICS": {
+          "code": "541512",
+          "description": "COMPUTER SYSTEMS DESIGN SERVICES"
+        },
+        "Recipient Name": "AMERICAN BUSINESS SOLUTIONS INC",
+        "Start Date": "2026-07-27",
+        "agency_slug": "department-of-energy",
+        "awarding_agency_id": 930,
+        "generated_internal_id": "CONT_AWD_89303326PEM000271_8900_-NONE-_-NONE-",
+        "internal_id": 362232310
+      }
+    ],
+    "spending_level": "awards"
+  },
+  "tool": "get_award_history"
+}

@@ -32,7 +32,7 @@ def test_offline_fixture_returns_trimmed_awards_with_ids():
 
 def test_offline_miss_tells_model_what_is_recorded():
     with pytest.raises(ToolError, match="recorded args") as e:
-        call({"naics": "541512", "agency": "Department of Energy"})
+        call({"naics": "541512", "agency": "Department of State"})  # never recorded
     assert VA in str(e.value)
 
 

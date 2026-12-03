@@ -1,0 +1,216 @@
+{
+  "args": {
+    "agency": "Department of Defense",
+    "limit": 10,
+    "naics": "541519",
+    "sort": "recent",
+    "years": 3
+  },
+  "recorded_at": 1796316052.3050518,
+  "response": {
+    "limit": 10,
+    "messages": [
+      "For searches, time period start and end dates are currently limited to an earliest date of 2007-10-01.  For data going back to 2000-10-01, use either the Custom Award Download feature on the website or one of our download or bulk_download API endpoints as listed on https://api.usaspending.gov/docs/endpoints. "
+    ],
+    "page_metadata": {
+      "hasNext": true,
+      "last_record_sort_value": "1795996800000",
+      "last_record_unique_id": 367991964,
+      "page": 1
+    },
+    "results": [
+      {
+        "Award Amount": 201959.64,
+        "Award ID": "N6832224FD005",
+        "Awarding Agency": "Department of Defense",
+        "Awarding Sub Agency": "Department of the Navy",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "2 YR EXTENDED WARRANTY DELL",
+        "End Date": "2030-09-12",
+        "NAICS": {
+          "code": "541519",
+          "description": "OTHER COMPUTER RELATED SERVICES"
+        },
+        "Recipient Name": "AURORA SYSTEMS CONSULTING INC",
+        "Start Date": "2028-09-13",
+        "agency_slug": "department-of-defense",
+        "awarding_agency_id": 1173,
+        "generated_internal_id": "CONT_AWD_N6832224FD005_9700_NNG15SD79B_8000",
+        "internal_id": 311073883
+      },
+      {
+        "Award Amount": 122400.0,
+        "Award ID": "FA865225F0045",
+        "Awarding Agency": "Department of Defense",
+        "Awarding Sub Agency": "Department of the Air Force",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "STORAGE APPLIANCE WITH TB CAPACITY AND SELF-ENCRYPTING DRIVES.",
+        "End Date": "2028-08-31",
+        "NAICS": {
+          "code": "541519",
+          "description": "OTHER COMPUTER RELATED SERVICES"
+        },
+        "Recipient Name": "PARAGON MICRO INC",
+        "Start Date": "2028-08-31",
+        "agency_slug": "department-of-defense",
+        "awarding_agency_id": 1173,
+        "generated_internal_id": "CONT_AWD_FA865225F0045_9700_NNG15SD91B_8000",
+        "internal_id": 352972747
+      },
+      {
+        "Award Amount": 46977.2,
+        "Award ID": "FA714626F0042",
+        "Awarding Agency": "Department of Defense",
+        "Awarding Sub Agency": "Department of the Air Force",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "GITLAB SOFTWARE FOR INTELLIGENCE SYSTEMS SUPPORT OFFICE",
+        "End Date": "2028-07-28",
+        "NAICS": {
+          "code": "541519",
+          "description": "OTHER COMPUTER RELATED SERVICES"
+        },
+        "Recipient Name": "FLYWHEEL DATA LLC",
+        "Start Date": "2027-07-29",
+        "agency_slug": "department-of-defense",
+        "awarding_agency_id": 1173,
+        "generated_internal_id": "CONT_AWD_FA714626F0042_9700_NNG15SD90B_8000",
+        "internal_id": 363620087
+      },
+      {
+        "Award Amount": 998280.6,
+        "Award ID": "HB000126C0009",
+        "Awarding Agency": "Department of Defense",
+        "Awarding Sub Agency": "U.S. Cyber Command",
+        "Contract Award Type": "DEFINITIVE CONTRACT",
+        "Description": "PALO ALTO ILI",
+        "End Date": "2028-06-03",
+        "NAICS": {
+          "code": "541519",
+          "description": "OTHER COMPUTER RELATED SERVICES"
+        },
+        "Recipient Name": "CARBON 9 DEFENSE LLC",
+        "Start Date": "2027-06-04",
+        "agency_slug": "department-of-defense",
+        "awarding_agency_id": 1173,
+        "generated_internal_id": "CONT_AWD_HB000126C0009_9700_-NONE-_-NONE-",
+        "internal_id": 363333438
+      },
+      {
+        "Award Amount": 491725.0,
+        "Award ID": "FA872626FB054",
+        "Awarding Agency": "Department of Defense",
+        "Awarding Sub Agency": "Department of the Air Force",
+        "Contract Award Type": "BPA CALL",
+        "Description": "IPSWITCH 2601",
+        "End Date": "2027-03-31",
+        "NAICS": {
+          "code": "541519",
+          "description": "OTHER COMPUTER RELATED SERVICES"
+        },
+        "Recipient Name": "UNISTAR-SPARCO COMPUTERS, INC.",
+        "Start Date": "2027-03-31",
+        "agency_slug": "department-of-defense",
+        "awarding_agency_id": 1173,
+        "generated_internal_id": "CONT_AWD_FA872626FB054_9700_47QTCA21A000A_4732",
+        "internal_id": 361659887
+      },
+      {
+        "Award Amount": 1483582.57,
+        "Award ID": "FA485526F0066",
+        "Awarding Agency": "Department of Defense",
+        "Awarding Sub Agency": "Department of the Air Force",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "FY26 ROC TECH REFRESH 56 SOIS MEDIA WALL",
+        "End Date": "2028-01-31",
+        "NAICS": {
+          "code": "541519",
+          "description": "OTHER COMPUTER RELATED SERVICES"
+        },
+        "Recipient Name": "ATP GOV, LLC",
+        "Start Date": "2027-02-01",
+        "agency_slug": "department-of-defense",
+        "awarding_agency_id": 1173,
+        "generated_internal_id": "CONT_AWD_FA485526F0066_9700_47QTCA19D00A1_4732",
+        "internal_id": 367988168
+      },
+      {
+        "Award Amount": 28315.76,
+        "Award ID": "HT001526K0018",
+        "Awarding Agency": "Department of Defense",
+        "Awarding Sub Agency": "Defense Health Agency",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "ORACLE LINUX PREMIER SOFTWARE",
+        "End Date": "2027-12-30",
+        "NAICS": {
+          "code": "541519",
+          "description": "OTHER COMPUTER RELATED SERVICES"
+        },
+        "Recipient Name": "V3GATE, LLC",
+        "Start Date": "2026-12-31",
+        "agency_slug": "department-of-defense",
+        "awarding_agency_id": 1173,
+        "generated_internal_id": "CONT_AWD_HT001526K0018_9700_NNG15SD27B_8000",
+        "internal_id": 357434214
+      },
+      {
+        "Award Amount": 326386.64,
+        "Award ID": "FA850726FB016",
+        "Awarding Agency": "Department of Defense",
+        "Awarding Sub Agency": "Department of the Air Force",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "TIME SERVER PROCUREMENT",
+        "End Date": "2026-12-11",
+        "NAICS": {
+          "code": "541519",
+          "description": "OTHER COMPUTER RELATED SERVICES"
+        },
+        "Recipient Name": "NEW TECH SOLUTIONS, INC.",
+        "Start Date": "2026-12-11",
+        "agency_slug": "department-of-defense",
+        "awarding_agency_id": 1173,
+        "generated_internal_id": "CONT_AWD_FA850726FB016_9700_NNG15SC82B_8000",
+        "internal_id": 367992107
+      },
+      {
+        "Award Amount": 6360.0,
+        "Award ID": "FA564126F0020",
+        "Awarding Agency": "Department of Defense",
+        "Awarding Sub Agency": "Department of the Air Force",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "ACBN NON-PERSONAL SERVICES FOR ENGINEERING, FIELDING, SECURING, OPERATION AND MAINTENANCE, TRAINING, AND TECHNICAL SUPPORT TO ENABLE COALITION NETWORK CAPABILITIES FOR USAFE-AFAFRICA A6",
+        "End Date": "2027-09-01",
+        "NAICS": {
+          "code": "541519",
+          "description": "OTHER COMPUTER RELATED SERVICES"
+        },
+        "Recipient Name": "GENERAL DYNAMICS INFORMATION TECHNOLOGY, INC.",
+        "Start Date": "2026-12-02",
+        "agency_slug": "department-of-defense",
+        "awarding_agency_id": 1173,
+        "generated_internal_id": "CONT_AWD_FA564126F0020_9700_FA564122D0003_9700",
+        "internal_id": 367989362
+      },
+      {
+        "Award Amount": 10527033.51,
+        "Award ID": "FA830726FB156",
+        "Awarding Agency": "Department of Defense",
+        "Awarding Sub Agency": "Department of the Air Force",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "THE AIR FORCE MATERIEL COMMAND (AFMC) AIR FORCE LIFE CYCLE MANAGEMENT CENTER (AFLCMC) DEFENSIVE CYBER SYSTEMS BRANCH (HNCD) HAS A REQUIREMENT TO SUPPORT CISCO SOLUTIONS.",
+        "End Date": "2027-11-30",
+        "NAICS": {
+          "code": "541519",
+          "description": "OTHER COMPUTER RELATED SERVICES"
+        },
+        "Recipient Name": "VETERAN TECHNOLOGY PARTNERS LLC",
+        "Start Date": "2026-11-30",
+        "agency_slug": "department-of-defense",
+        "awarding_agency_id": 1173,
+        "generated_internal_id": "CONT_AWD_FA830726FB156_9700_NNG15SD43B_8000",
+        "internal_id": 367991964
+      }
+    ],
+    "spending_level": "awards"
+  },
+  "tool": "get_award_history"
+}

@@ -1,0 +1,108 @@
+{
+  "args": {
+    "agency": "Department of the Interior",
+    "limit": 10,
+    "naics": "541519",
+    "years": 3
+  },
+  "recorded_at": 1796316062.7510128,
+  "response": {
+    "category": "recipient",
+    "limit": 10,
+    "messages": [
+      "For searches, time period start and end dates are currently limited to an earliest date of 2007-10-01.  For data going back to 2000-10-01, use either the Custom Award Download feature on the website or one of our download or bulk_download API endpoints as listed on https://api.usaspending.gov/docs/endpoints. ",
+      "'subawards' will be deprecated in the future. Set \u2018spending_level\u2019 to \u2018subawards\u2019 instead. See documentation for more information. "
+    ],
+    "page_metadata": {
+      "hasNext": true,
+      "hasPrevious": false,
+      "next": 2,
+      "page": 1,
+      "previous": null
+    },
+    "results": [
+      {
+        "amount": 137871055.07,
+        "code": "139727148",
+        "name": "ACCENTURE FEDERAL SERVICES LLC",
+        "recipient_id": "d41a6b8a-9d6a-0d28-7e24-989e31731aad-C",
+        "total_outlays": null,
+        "uei": "C47BNA8GM833"
+      },
+      {
+        "amount": 112118386.75,
+        "code": "013020685",
+        "name": "PLANET TECHNOLOGIES, INC.",
+        "recipient_id": "a4fe8f37-20e5-864d-34f2-35ccc6e4c65c-C",
+        "total_outlays": null,
+        "uei": "K7U4K35DBUM4"
+      },
+      {
+        "amount": 78592779.55,
+        "code": "114896066",
+        "name": "CACI, INC. - FEDERAL",
+        "recipient_id": "28eee911-76af-7147-f760-4ec5f90bec2d-C",
+        "total_outlays": null,
+        "uei": "N3PBJAVNKF61"
+      },
+      {
+        "amount": 53471274.82,
+        "code": "081097564",
+        "name": "WESTERN DOOR FEDERAL, LLC",
+        "recipient_id": "e4de6a96-7d30-8880-6a7b-e142b83ef1cd-C",
+        "total_outlays": null,
+        "uei": "EJVWRH7GWKM3"
+      },
+      {
+        "amount": 48277080.74,
+        "code": "831720946",
+        "name": "COLOSSAL CONTRACTING LLC",
+        "recipient_id": "decd8e4d-0c57-0c5c-0a05-c76dce02e356-C",
+        "total_outlays": null,
+        "uei": "F4M9NB1HD785"
+      },
+      {
+        "amount": 46992750.24,
+        "code": "144293636",
+        "name": "COUNTERTRADE PRODUCTS, INC.",
+        "recipient_id": "99253b24-712b-034b-e1a4-77c8e86b4b5b-C",
+        "total_outlays": null,
+        "uei": "CN4KSKX2UQY5"
+      },
+      {
+        "amount": 46773609.18,
+        "code": "141089040",
+        "name": "AFFIGENT, LLC",
+        "recipient_id": "b8d01603-144c-7b0c-ecf0-24060cd72b94-C",
+        "total_outlays": null,
+        "uei": "M46UYYHVH4B1"
+      },
+      {
+        "amount": 45127194.12,
+        "code": "130477032",
+        "name": "NUAXIS LLC",
+        "recipient_id": "70a6f95a-f4b2-900a-5139-f371a6ea68e3-C",
+        "total_outlays": null,
+        "uei": "HJP8JPSEC2G4"
+      },
+      {
+        "amount": 42476584.06,
+        "code": "145969783",
+        "name": "CGI FEDERAL INC.",
+        "recipient_id": "d86df7af-f6c1-a07a-ccc4-ec74331bafc5-C",
+        "total_outlays": null,
+        "uei": "TRKEP1HEBNS5"
+      },
+      {
+        "amount": 38782497.41,
+        "code": "079345699",
+        "name": "CENTERPOINT LLC",
+        "recipient_id": "c498ba8f-66e9-94c9-9cad-3b4f93e640ff-C",
+        "total_outlays": null,
+        "uei": "HSKBZDAKYH87"
+      }
+    ],
+    "spending_level": "transactions"
+  },
+  "tool": "get_top_competitors"
+}

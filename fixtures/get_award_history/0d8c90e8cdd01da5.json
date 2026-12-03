@@ -1,0 +1,216 @@
+{
+  "args": {
+    "agency": "Department of Homeland Security",
+    "limit": 10,
+    "naics": "541511",
+    "sort": "recent",
+    "years": 3
+  },
+  "recorded_at": 1796316024.6043093,
+  "response": {
+    "limit": 10,
+    "messages": [
+      "For searches, time period start and end dates are currently limited to an earliest date of 2007-10-01.  For data going back to 2000-10-01, use either the Custom Award Download feature on the website or one of our download or bulk_download API endpoints as listed on https://api.usaspending.gov/docs/endpoints. "
+    ],
+    "page_metadata": {
+      "hasNext": true,
+      "last_record_sort_value": "1790726400000",
+      "last_record_unique_id": 363156217,
+      "page": 1
+    },
+    "results": [
+      {
+        "Award Amount": 13720.0,
+        "Award ID": "70ZU0127PMECP0022",
+        "Awarding Agency": "Department of Homeland Security",
+        "Awarding Sub Agency": "U.S. Coast Guard",
+        "Contract Award Type": "PURCHASE ORDER",
+        "Description": "USCGC VIGOROUS - FUEL OIL PURIFIER REPAIR SERVICES",
+        "End Date": "2026-12-18",
+        "NAICS": {
+          "code": "541511",
+          "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+        },
+        "Recipient Name": "ALFA LAVAL INC",
+        "Start Date": "2026-11-30",
+        "agency_slug": "department-of-homeland-security",
+        "awarding_agency_id": 766,
+        "generated_internal_id": "CONT_AWD_70ZU0127PMECP0022_7008_-NONE-_-NONE-",
+        "internal_id": 367378496
+      },
+      {
+        "Award Amount": 894116.0,
+        "Award ID": "70B01C27F00000027",
+        "Awarding Agency": "Department of Homeland Security",
+        "Awarding Sub Agency": "U.S. Customs and Border Protection",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "THIS IS AN OFFICE OF FINANCE 8-MONTH TASK ORDER UNDER GSA MULTIPLE AWARD SCHEDULE (MAS) CONTRACT GS-33F-0007U TO MLINQS LLC TO CONTINUE THE CBP REQUIREMENT OF RELOCATION PROGRAM SOLUTION, SUPPORTED BY THE MLINQS RELOCATION MANAGEMENT PLATFORM.",
+        "End Date": "2027-07-19",
+        "NAICS": {
+          "code": "541511",
+          "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+        },
+        "Recipient Name": "MLINQS, LLC",
+        "Start Date": "2026-11-20",
+        "agency_slug": "department-of-homeland-security",
+        "awarding_agency_id": 766,
+        "generated_internal_id": "CONT_AWD_70B01C27F00000027_7014_GS33F0007U_4730",
+        "internal_id": 364125484
+      },
+      {
+        "Award Amount": 2199000.0,
+        "Award ID": "70FB8027F00000002",
+        "Awarding Agency": "Department of Homeland Security",
+        "Awarding Sub Agency": "Federal Emergency Management Agency",
+        "Contract Award Type": "BPA CALL",
+        "Description": "THE PURPOSE OF THIS BPA IS FOR THE PROCUREMENT OF THE SALESFORCE SOFTWARE LICENSES.",
+        "End Date": "2027-10-31",
+        "NAICS": {
+          "code": "541511",
+          "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+        },
+        "Recipient Name": "V3GATE, LLC",
+        "Start Date": "2026-11-01",
+        "agency_slug": "department-of-homeland-security",
+        "awarding_agency_id": 766,
+        "generated_internal_id": "CONT_AWD_70FB8027F00000002_7022_70FB8026A00000008_7022",
+        "internal_id": 363765442
+      },
+      {
+        "Award Amount": 628695.84,
+        "Award ID": "70FB8027F00000001",
+        "Awarding Agency": "Department of Homeland Security",
+        "Awarding Sub Agency": "Federal Emergency Management Agency",
+        "Contract Award Type": "BPA CALL",
+        "Description": "THIS TASK ORDER IS FOR AUTOMATED CONSTRUCTION ESTIMATING (ACE) SYSTEM SUSTAINMENT AND MODERNIZATION.",
+        "End Date": "2027-10-17",
+        "NAICS": {
+          "code": "541511",
+          "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+        },
+        "Recipient Name": "APPDDICTIONSTUDIO LIMITED LIABILITY COMPANY",
+        "Start Date": "2026-10-18",
+        "agency_slug": "department-of-homeland-security",
+        "awarding_agency_id": 766,
+        "generated_internal_id": "CONT_AWD_70FB8027F00000001_7022_70FA3021A00000006_7022",
+        "internal_id": 363471117
+      },
+      {
+        "Award Amount": 2003826.24,
+        "Award ID": "70SBUR26F00000284",
+        "Awarding Agency": "Department of Homeland Security",
+        "Awarding Sub Agency": "U.S. Citizenship and Immigration Services",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "TECHNICAL & MISSION SUPPORT SERVICES FOR USCIS OFFICE OF SECURITY AND INTEGRITY (OSI) & OFFICE OF INVESTIGATIONS (OI)",
+        "End Date": "2027-10-11",
+        "NAICS": {
+          "code": "541511",
+          "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+        },
+        "Recipient Name": "1 SOURCE CONSULTING, INC.",
+        "Start Date": "2026-10-12",
+        "agency_slug": "department-of-homeland-security",
+        "awarding_agency_id": 766,
+        "generated_internal_id": "CONT_AWD_70SBUR26F00000284_7003_47QTCA19D00AQ_4732",
+        "internal_id": 362400718
+      },
+      {
+        "Award Amount": 474067.2,
+        "Award ID": "70T05026F7672N011",
+        "Awarding Agency": "Department of Homeland Security",
+        "Awarding Sub Agency": "Transportation Security Administration",
+        "Contract Award Type": "BPA CALL",
+        "Description": "TSA HEREBY ISSUES THIS FIRM FIXED  PRICE TASK ORDER 70T05026F7672N011 UNDER THE INTEGRATED PROGRAM MANAGEMENT SUPPORT SERVICES (IPMSS) BLANKET PURCHASE AGREEMENT (BPA) 70T05024A7503N002 WITH RELI GROUP, INC",
+        "End Date": "2027-09-30",
+        "NAICS": {
+          "code": "541511",
+          "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+        },
+        "Recipient Name": "RELI GROUP INC",
+        "Start Date": "2026-10-01",
+        "agency_slug": "department-of-homeland-security",
+        "awarding_agency_id": 766,
+        "generated_internal_id": "CONT_AWD_70T05026F7672N011_7013_70T05024A7503N002_7013",
+        "internal_id": 363156339
+      },
+      {
+        "Award Amount": 461220.0,
+        "Award ID": "70VT1526F00043",
+        "Awarding Agency": "Department of Homeland Security",
+        "Awarding Sub Agency": "Office of the Inspector General",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "CLOUD-BASED, ARTIFICIAL INTELLIGENCE-ENABLED CALL CENTER SEC. 4(A).",
+        "End Date": "2027-09-29",
+        "NAICS": {
+          "code": "541511",
+          "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+        },
+        "Recipient Name": "SIMPLE TECHNOLOGY SOLUTIONS INC.",
+        "Start Date": "2026-09-30",
+        "agency_slug": "department-of-homeland-security",
+        "awarding_agency_id": 766,
+        "generated_internal_id": "CONT_AWD_70VT1526F00043_7004_GS35F271GA_4732",
+        "internal_id": 363156363
+      },
+      {
+        "Award Amount": 3548464.0,
+        "Award ID": "70T05026F7500N003",
+        "Awarding Agency": "Department of Homeland Security",
+        "Awarding Sub Agency": "Transportation Security Administration",
+        "Contract Award Type": "BPA CALL",
+        "Description": "COUNTER-UNMANNED AIRCRAFT SYSTEMS ENTERPRISE PROGRAM MANAGEMENT AND TECHNICAL SUPPORT SERVICES",
+        "End Date": "2029-09-30",
+        "NAICS": {
+          "code": "541511",
+          "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+        },
+        "Recipient Name": "RELI GROUP INC",
+        "Start Date": "2026-09-30",
+        "agency_slug": "department-of-homeland-security",
+        "awarding_agency_id": 766,
+        "generated_internal_id": "CONT_AWD_70T05026F7500N003_7013_70T05024A7503N002_7013",
+        "internal_id": 363156338
+      },
+      {
+        "Award Amount": 4593129.84,
+        "Award ID": "70T04026F7503N007",
+        "Awarding Agency": "Department of Homeland Security",
+        "Awarding Sub Agency": "Transportation Security Administration",
+        "Contract Award Type": "BPA CALL",
+        "Description": "INTEGRATED PROGRAM MANAGEMENT SUPPORT SERVICES FOR THE VETTING ANALYSIS DIVISION",
+        "End Date": "2027-09-29",
+        "NAICS": {
+          "code": "541511",
+          "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+        },
+        "Recipient Name": "RELI GROUP INC",
+        "Start Date": "2026-09-30",
+        "agency_slug": "department-of-homeland-security",
+        "awarding_agency_id": 766,
+        "generated_internal_id": "CONT_AWD_70T04026F7503N007_7013_70T05024A7503N002_7013",
+        "internal_id": 363156318
+      },
+      {
+        "Award Amount": 2601570.53,
+        "Award ID": "70RDA126FR0000048",
+        "Awarding Agency": "Department of Homeland Security",
+        "Awarding Sub Agency": "Office of Procurement Operations",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "TASK ORDER FOR REAL PROPERTY MANAGEMENT SYSTEM (RPMS) TO SUPPORT THE IMPLEMENTATION OF TRIRIGA, A SINGLE-SOURCE, SCALABLE, CLOUD-BASED SOLUTION TO ASSIST WITH OVERALL AGENCY SERVICES AND RESPONSIBILITIES. SCOPE WILL INCLUDE TRANSITION FROM IBM TRIRIG",
+        "End Date": "2031-09-29",
+        "NAICS": {
+          "code": "541511",
+          "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+        },
+        "Recipient Name": "WORKSTATE CONSULTING, LLC",
+        "Start Date": "2026-09-30",
+        "agency_slug": "department-of-homeland-security",
+        "awarding_agency_id": 766,
+        "generated_internal_id": "CONT_AWD_70RDA126FR0000048_7001_47QTCA22D003F_4732",
+        "internal_id": 363156217
+      }
+    ],
+    "spending_level": "awards"
+  },
+  "tool": "get_award_history"
+}

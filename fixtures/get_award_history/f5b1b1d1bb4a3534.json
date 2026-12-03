@@ -1,0 +1,216 @@
+{
+  "args": {
+    "agency": "Department of Veterans Affairs",
+    "limit": 10,
+    "naics": "541511",
+    "sort": "recent",
+    "years": 3
+  },
+  "recorded_at": 1796316027.94773,
+  "response": {
+    "limit": 10,
+    "messages": [
+      "For searches, time period start and end dates are currently limited to an earliest date of 2007-10-01.  For data going back to 2000-10-01, use either the Custom Award Download feature on the website or one of our download or bulk_download API endpoints as listed on https://api.usaspending.gov/docs/endpoints. "
+    ],
+    "page_metadata": {
+      "hasNext": true,
+      "last_record_sort_value": "1794528000000",
+      "last_record_unique_id": 363933852,
+      "page": 1
+    },
+    "results": [
+      {
+        "Award Amount": 294893.32,
+        "Award ID": "36C10M26F50060",
+        "Awarding Agency": "Department of Veterans Affairs",
+        "Awarding Sub Agency": "Department of Veterans Affairs",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "AUDIO VISUAL EQUIPMENT",
+        "End Date": "2027-09-01",
+        "NAICS": {
+          "code": "541511",
+          "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+        },
+        "Recipient Name": "CELLENTIA INFORMATION TECHNOLOGY COMPANY",
+        "Start Date": "2027-08-27",
+        "agency_slug": "department-of-veterans-affairs",
+        "awarding_agency_id": 561,
+        "generated_internal_id": "CONT_AWD_36C10M26F50060_3600_47QTCA19D00JA_4732",
+        "internal_id": 361944027
+      },
+      {
+        "Award Amount": 29157.52,
+        "Award ID": "36C77626N0257",
+        "Awarding Agency": "Department of Veterans Affairs",
+        "Awarding Sub Agency": "Department of Veterans Affairs",
+        "Contract Award Type": "BPA CALL",
+        "Description": "BPA FOR EQUIPMENT RELOCATION TO SUPPORT EHRM INFRASTRUCTURE CONSTRUCTION PROJECTS.",
+        "End Date": "2027-02-23",
+        "NAICS": {
+          "code": "541511",
+          "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+        },
+        "Recipient Name": "EMERGING TECH, LLC",
+        "Start Date": "2027-02-23",
+        "agency_slug": "department-of-veterans-affairs",
+        "awarding_agency_id": 561,
+        "generated_internal_id": "CONT_AWD_36C77626N0257_3600_36C77625A0009_3600",
+        "internal_id": 355622352
+      },
+      {
+        "Award Amount": 568733.8,
+        "Award ID": "36C26227F0084",
+        "Awarding Agency": "Department of Veterans Affairs",
+        "Awarding Sub Agency": "Department of Veterans Affairs",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "SAVAHCS MEDICAL CODING SERVICES",
+        "End Date": "2027-12-31",
+        "NAICS": {
+          "code": "541511",
+          "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+        },
+        "Recipient Name": "COOPER THOMAS LLC",
+        "Start Date": "2027-01-01",
+        "agency_slug": "department-of-veterans-affairs",
+        "awarding_agency_id": 561,
+        "generated_internal_id": "CONT_AWD_36C26227F0084_3600_GS35F0283W_4730",
+        "internal_id": 367374117
+      },
+      {
+        "Award Amount": 23000.0,
+        "Award ID": "36C25227P0024",
+        "Awarding Agency": "Department of Veterans Affairs",
+        "Awarding Sub Agency": "Department of Veterans Affairs",
+        "Contract Award Type": "PURCHASE ORDER",
+        "Description": "MIM MAESTRO SOFTWARE",
+        "End Date": "2027-12-31",
+        "NAICS": {
+          "code": "541511",
+          "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+        },
+        "Recipient Name": "GE PRECISION HEALTHCARE LLC",
+        "Start Date": "2027-01-01",
+        "agency_slug": "department-of-veterans-affairs",
+        "awarding_agency_id": 561,
+        "generated_internal_id": "CONT_AWD_36C25227P0024_3600_-NONE-_-NONE-",
+        "internal_id": 363446204
+      },
+      {
+        "Award Amount": 380770.94,
+        "Award ID": "36C26327N0238",
+        "Awarding Agency": "Department of Veterans Affairs",
+        "Awarding Sub Agency": "Department of Veterans Affairs",
+        "Contract Award Type": "BPA CALL",
+        "Description": "CODING EO 14398",
+        "End Date": "2027-12-18",
+        "NAICS": {
+          "code": "541511",
+          "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+        },
+        "Recipient Name": "SIERRA7, INC.",
+        "Start Date": "2026-12-19",
+        "agency_slug": "department-of-veterans-affairs",
+        "awarding_agency_id": 561,
+        "generated_internal_id": "CONT_AWD_36C26327N0238_3600_36C26325A0002_3600",
+        "internal_id": 364163210
+      },
+      {
+        "Award Amount": 160780.3,
+        "Award ID": "36C25227P0020",
+        "Awarding Agency": "Department of Veterans Affairs",
+        "Awarding Sub Agency": "Department of Veterans Affairs",
+        "Contract Award Type": "PURCHASE ORDER",
+        "Description": "IMPLEMENTATION OF EO 14398 TO ADD 52.222-90 DEI POWERSCRIBE ONE MIGRATION AND SUPPORT",
+        "End Date": "2027-12-14",
+        "NAICS": {
+          "code": "541511",
+          "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+        },
+        "Recipient Name": "CARAHSOFT TECHNOLOGY CORP",
+        "Start Date": "2026-12-15",
+        "agency_slug": "department-of-veterans-affairs",
+        "awarding_agency_id": 561,
+        "generated_internal_id": "CONT_AWD_36C25227P0020_3600_-NONE-_-NONE-",
+        "internal_id": 363776426
+      },
+      {
+        "Award Amount": 29779.0,
+        "Award ID": "36C77627N0050",
+        "Awarding Agency": "Department of Veterans Affairs",
+        "Awarding Sub Agency": "Department of Veterans Affairs",
+        "Contract Award Type": "BPA CALL",
+        "Description": "RELOCATION OF SENSITIVE EQUIPMENT (DATA CENTER), EDWARD P. BOLAND VA MEDICAL CENTER, 421 NORTH MAIN ST., LEEDS, MA 01035",
+        "End Date": "2027-11-30",
+        "NAICS": {
+          "code": "541511",
+          "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+        },
+        "Recipient Name": "EMERGING TECH, LLC",
+        "Start Date": "2026-12-01",
+        "agency_slug": "department-of-veterans-affairs",
+        "awarding_agency_id": 561,
+        "generated_internal_id": "CONT_AWD_36C77627N0050_3600_36C77625A0009_3600",
+        "internal_id": 368394688
+      },
+      {
+        "Award Amount": 101780.52,
+        "Award ID": "36C24127N0012",
+        "Awarding Agency": "Department of Veterans Affairs",
+        "Awarding Sub Agency": "Department of Veterans Affairs",
+        "Contract Award Type": "BPA CALL",
+        "Description": "SAFETY SERVICES",
+        "End Date": "2027-11-30",
+        "NAICS": {
+          "code": "541511",
+          "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+        },
+        "Recipient Name": "VLOGIC SYSTEMS, INC",
+        "Start Date": "2026-12-01",
+        "agency_slug": "department-of-veterans-affairs",
+        "awarding_agency_id": 561,
+        "generated_internal_id": "CONT_AWD_36C24127N0012_3600_36C24124A0012_3600",
+        "internal_id": 363745904
+      },
+      {
+        "Award Amount": 3029856.88,
+        "Award ID": "36C10B27F0345",
+        "Awarding Agency": "Department of Veterans Affairs",
+        "Awarding Sub Agency": "Department of Veterans Affairs",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "IT COST ACCOUNTING SUPPORT INCLUDING DETAILED COST MODELING, OPTIMIZATION, BENCHMARKING, AND COST-BENEFIT ANALYSES",
+        "End Date": "2027-11-15",
+        "NAICS": {
+          "code": "541511",
+          "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+        },
+        "Recipient Name": "ANDREW MORGAN, LLC",
+        "Start Date": "2026-11-16",
+        "agency_slug": "department-of-veterans-affairs",
+        "awarding_agency_id": 561,
+        "generated_internal_id": "CONT_AWD_36C10B27F0345_3600_47QTCA19D00EM_4732",
+        "internal_id": 363745861
+      },
+      {
+        "Award Amount": 8539.66,
+        "Award ID": "36C77627F0004",
+        "Awarding Agency": "Department of Veterans Affairs",
+        "Awarding Sub Agency": "Department of Veterans Affairs",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "FIRE PROTECTION AND LIFE SAFETY SERVICES REVIEW",
+        "End Date": "2026-12-03",
+        "NAICS": {
+          "code": "541511",
+          "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+        },
+        "Recipient Name": "STEERBRIDGE STRATEGIES LLC",
+        "Start Date": "2026-11-13",
+        "agency_slug": "department-of-veterans-affairs",
+        "awarding_agency_id": 561,
+        "generated_internal_id": "CONT_AWD_36C77627F0004_3600_47QTCA21D00BE_4732",
+        "internal_id": 363933852
+      }
+    ],
+    "spending_level": "awards"
+  },
+  "tool": "get_award_history"
+}

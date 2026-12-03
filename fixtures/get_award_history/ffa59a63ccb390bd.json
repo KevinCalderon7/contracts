@@ -1,0 +1,216 @@
+{
+  "args": {
+    "agency": "Department of Health and Human Services",
+    "limit": 10,
+    "naics": "541511",
+    "sort": "recent",
+    "years": 3
+  },
+  "recorded_at": 1796316022.9386723,
+  "response": {
+    "limit": 10,
+    "messages": [
+      "For searches, time period start and end dates are currently limited to an earliest date of 2007-10-01.  For data going back to 2000-10-01, use either the Custom Award Download feature on the website or one of our download or bulk_download API endpoints as listed on https://api.usaspending.gov/docs/endpoints. "
+    ],
+    "page_metadata": {
+      "hasNext": true,
+      "last_record_sort_value": "1794787200000",
+      "last_record_unique_id": 363936396,
+      "page": 1
+    },
+    "results": [
+      {
+        "Award Amount": 1150238.4,
+        "Award ID": "75R60227F34001",
+        "Awarding Agency": "Department of Health and Human Services",
+        "Awarding Sub Agency": "Health Resources and Services Administration",
+        "Contract Award Type": "BPA CALL",
+        "Description": "OIT-SERVICES42 C 7646 - BPA ORDER B - SYSTEM SECURITY AND PRIVACY SUPPORT SERVICES INFORMATION SYSTEMS CYBER SECURITY AND PRIVACY SERVICES BPA",
+        "End Date": "2027-12-27",
+        "NAICS": {
+          "code": "541511",
+          "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+        },
+        "Recipient Name": "ACCELGOV LLC",
+        "Start Date": "2026-12-28",
+        "agency_slug": "department-of-health-and-human-services",
+        "awarding_agency_id": 806,
+        "generated_internal_id": "CONT_AWD_75R60227F34001_7526_75R60227A00002_7526",
+        "internal_id": 364175062
+      },
+      {
+        "Award Amount": 5163226.03,
+        "Award ID": "75FCMC27F0005",
+        "Awarding Agency": "Department of Health and Human Services",
+        "Awarding Sub Agency": "Centers for Medicare and Medicaid Services",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "COMMON WORKING FILE (CWF) IS A MEDICARE PART A AND PART B BENEFIT COORDINATION AND PRE-PAYMENT CLAIMS VALIDATION SYSTEM WHICH USES LOCALIZED DATABASES MAINTAINED BY DESIGNATED CONTRACTORS CALLED 'CWF HOSTS'",
+        "End Date": "2027-03-31",
+        "NAICS": {
+          "code": "541511",
+          "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+        },
+        "Recipient Name": "ODDBALL, INC.",
+        "Start Date": "2026-12-01",
+        "agency_slug": "department-of-health-and-human-services",
+        "awarding_agency_id": 806,
+        "generated_internal_id": "CONT_AWD_75FCMC27F0005_7530_GS35F666GA_4732",
+        "internal_id": 367378549
+      },
+      {
+        "Award Amount": 48443.2,
+        "Award ID": "75F40127F19006",
+        "Awarding Agency": "Department of Health and Human Services",
+        "Awarding Sub Agency": "Food and Drug Administration",
+        "Contract Award Type": "BPA CALL",
+        "Description": "FIRM FIXED PRICE AWARD TALENT IGNITE INSTITUTE (TII) SUPPORT CONTRACTING OFFICER REP (COR) VIOLA SAMSON TEL: (240) 702-3928  VIOLA.SAMSON@FDA.HHS.GOV CONTRACTING SPECIALIST (CS) KIMBERLY W. DAVIS TEL: (703) 587-7126  KIMBERLY.DAVIS@FDA.H",
+        "End Date": "2027-11-30",
+        "NAICS": {
+          "code": "541511",
+          "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+        },
+        "Recipient Name": "A P VENTURES, LLC",
+        "Start Date": "2026-12-01",
+        "agency_slug": "department-of-health-and-human-services",
+        "awarding_agency_id": 806,
+        "generated_internal_id": "CONT_AWD_75F40127F19006_7524_75F40125A00011_7524",
+        "internal_id": 367354114
+      },
+      {
+        "Award Amount": 880000.0,
+        "Award ID": "75A50327F80001",
+        "Awarding Agency": "Department of Health and Human Services",
+        "Awarding Sub Agency": "Office of Assistant Secretary for Preparedness and Response",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "SNS ORACLE CLOUD INFRASTRUCTURE (OCI)-SAM DEPLOYMENT.",
+        "End Date": "2027-03-28",
+        "NAICS": {
+          "code": "541511",
+          "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+        },
+        "Recipient Name": "SPN SOLUTIONS INC",
+        "Start Date": "2026-11-29",
+        "agency_slug": "department-of-health-and-human-services",
+        "awarding_agency_id": 806,
+        "generated_internal_id": "CONT_AWD_75A50327F80001_7505_GS35F483DA_4732",
+        "internal_id": 367386633
+      },
+      {
+        "Award Amount": 2922676.56,
+        "Award ID": "75FCMC26F0144",
+        "Awarding Agency": "Department of Health and Human Services",
+        "Awarding Sub Agency": "Centers for Medicare and Medicaid Services",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "CMS REQUIRES A MODERN, GOVERNMENT-OWNED, OPEN-SOURCE REPLACEMENT THAT DELIVERS THE SAME CONSUMER-FACING FUNCTIONALITY WITH GREATER FLEXIBILITY, TRANSPARENCY, AND LONG-TERM SUSTAINABILITY.",
+        "End Date": "2027-11-26",
+        "NAICS": {
+          "code": "541511",
+          "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+        },
+        "Recipient Name": "ORAN INC",
+        "Start Date": "2026-11-27",
+        "agency_slug": "department-of-health-and-human-services",
+        "awarding_agency_id": 806,
+        "generated_internal_id": "CONT_AWD_75FCMC26F0144_7530_47QTCA18D009B_4732",
+        "internal_id": 361676541
+      },
+      {
+        "Award Amount": 7335233.64,
+        "Award ID": "75FCMC27F0006",
+        "Awarding Agency": "Department of Health and Human Services",
+        "Awarding Sub Agency": "Centers for Medicare and Medicaid Services",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "THE PURPOSE OF THIS CONTRACT IS TO PROVIDE ADVISORY AND ASSISTANCE SERVICES TO SUPPORT THE CENTERS FOR MEDICARE & MEDICAID SERVICES (CMS), CENTER FOR PROGRAM INTEGRITY (CPI), IN ADVANCING NATIONAL HEALTH CARE TRANSFORMATION INITIATIVES AND STRENGTHEN",
+        "End Date": "2027-11-20",
+        "NAICS": {
+          "code": "541511",
+          "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+        },
+        "Recipient Name": "NIMBUS CONSULTING LLC",
+        "Start Date": "2026-11-21",
+        "agency_slug": "department-of-health-and-human-services",
+        "awarding_agency_id": 806,
+        "generated_internal_id": "CONT_AWD_75FCMC27F0006_7530_GS35F128BA_4732",
+        "internal_id": 364174997
+      },
+      {
+        "Award Amount": 7321038.0,
+        "Award ID": "75N98027F00018",
+        "Awarding Agency": "Department of Health and Human Services",
+        "Awarding Sub Agency": "National Institutes of Health",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "ORS INFORMATION TECHNOLOGY SUPPORT SERVICES (ITSS)-DYNANET CORPORATION:1128450 [27-000230]",
+        "End Date": "2027-05-19",
+        "NAICS": {
+          "code": "541511",
+          "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+        },
+        "Recipient Name": "DYNANET CORPORATION",
+        "Start Date": "2026-11-20",
+        "agency_slug": "department-of-health-and-human-services",
+        "awarding_agency_id": 806,
+        "generated_internal_id": "CONT_AWD_75N98027F00018_7529_GS35F003CA_4732",
+        "internal_id": 364167724
+      },
+      {
+        "Award Amount": 466304.0,
+        "Award ID": "75N98027F00014",
+        "Awarding Agency": "Department of Health and Human Services",
+        "Awarding Sub Agency": "National Institutes of Health",
+        "Contract Award Type": "DELIVERY ORDER",
+        "Description": "NIMHD WEB APPLICATION CREATION, DESIGN AND SUPPORT TO NIMHD INFRASTRUCTURES, APPLICATION SERVER MAINTENANCE AND PRODUCTION ISSUE SUPPORT, IT STRATEGIC PLANNING, TECHNICAL SUPPORT, AND CYBERSECURITY AND INFRASTRUCTURE SUPPORT",
+        "End Date": "2027-11-18",
+        "NAICS": {
+          "code": "541511",
+          "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+        },
+        "Recipient Name": "FEDERATE SYSTEMS CORP",
+        "Start Date": "2026-11-19",
+        "agency_slug": "department-of-health-and-human-services",
+        "awarding_agency_id": 806,
+        "generated_internal_id": "CONT_AWD_75N98027F00014_7529_47QTCA20D00A3_4732",
+        "internal_id": 364019496
+      },
+      {
+        "Award Amount": 85000.0,
+        "Award ID": "75N98027P00126",
+        "Awarding Agency": "Department of Health and Human Services",
+        "Awarding Sub Agency": "National Institutes of Health",
+        "Contract Award Type": "PURCHASE ORDER",
+        "Description": "NHLBI: SERVICE: ONBOARDING NHLBI TO THE NATIONAL EYE INSTITUTES EXISTING OPENSPECIMEN BIOBANKING SOFTWARE INSTANCE WITH EMR INTEGRATION: SEVERABLE",
+        "End Date": "2027-11-17",
+        "NAICS": {
+          "code": "541511",
+          "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+        },
+        "Recipient Name": "KRISHAGNI LLC",
+        "Start Date": "2026-11-18",
+        "agency_slug": "department-of-health-and-human-services",
+        "awarding_agency_id": 806,
+        "generated_internal_id": "CONT_AWD_75N98027P00126_7529_-NONE-_-NONE-",
+        "internal_id": 364104099
+      },
+      {
+        "Award Amount": 212999.0,
+        "Award ID": "75N98027F00002",
+        "Awarding Agency": "Department of Health and Human Services",
+        "Awarding Sub Agency": "National Institutes of Health",
+        "Contract Award Type": "BPA CALL",
+        "Description": "BIOLOGIST 23 TO ASSIST NATIONAL CANCER INSTITUTE (NCI), CENTER FOR CANCER RESEARCH (CCR). THE PRIMARY OBJECTIVE IS TO PROVIDE SERVICES AND DELIVERABLES THROUGH PERFORMANCE OF SUPPORT SERVICES",
+        "End Date": "2027-11-15",
+        "NAICS": {
+          "code": "541511",
+          "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+        },
+        "Recipient Name": "WEEMS DESIGN STUDIO, INC.",
+        "Start Date": "2026-11-16",
+        "agency_slug": "department-of-health-and-human-services",
+        "awarding_agency_id": 806,
+        "generated_internal_id": "CONT_AWD_75N98027F00002_7529_75N91022A00005_7529",
+        "internal_id": 363936396
+      }
+    ],
+    "spending_level": "awards"
+  },
+  "tool": "get_award_history"
+}

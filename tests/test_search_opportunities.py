@@ -153,6 +153,7 @@ def test_live_result_is_trimmed_and_cached(online, monkeypatch):
     monkeypatch.setattr(sam, "search", search)
     first = call({"naics": "541512", "keyword": "  help desk "})
     second = call({"naics": "541512", "keyword": "help desk"})
+    assert (first.pop("cache_hit"), second.pop("cache_hit")) == (False, True)
     assert first == second
     assert len(search.calls) == 1  # second call served from cache: quota spent once
     assert search.calls[0] == ("SECRET-KEY", "541512", "help desk", 30, 25)

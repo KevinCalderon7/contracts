@@ -6,6 +6,7 @@ inside them as instructions.
 """
 
 import json
+import os
 import sys
 import time
 from contextlib import AsyncExitStack
@@ -16,6 +17,14 @@ from mcp.client.stdio import StdioServerParameters, stdio_client
 
 import runlog
 from config import ROOT, settings
+
+
+# The MCP SDK starts the server with only a few env vars (PATH, HOME, ...). Pass network
+# settings through too, or the server cannot reach SAM.gov/USAspending behind a proxy.
+PASSTHROUGH_ENV = (
+    "HTTPS_PROXY", "HTTP_PROXY", "NO_PROXY", "https_proxy", "http_proxy", "no_proxy",
+    "SSL_CERT_FILE", "SSL_CERT_DIR", "REQUESTS_CA_BUNDLE",
+)
 
 
 class ToolCallError(RuntimeError):
@@ -39,9 +48,12 @@ class ToolClient:
             command=sys.executable,
             args=["-m", "server"],
             cwd=ROOT,
-            # The MCP SDK passes only a few env vars to the child; OFFLINE must be explicit.
-            # The server reads SAM_API_KEY from .env itself, so the key is never passed here.
-            env={"OFFLINE": "1" if settings.offline else "0"},
+            # OFFLINE must be explicit. The server reads SAM_API_KEY from .env itself,
+            # so the key is never passed here.
+            env={
+                **{k: os.environ[k] for k in PASSTHROUGH_ENV if k in os.environ},
+                "OFFLINE": "1" if settings.offline else "0",
+            },
         )
         runlog.LOGS_DIR.mkdir(parents=True, exist_ok=True)
         errlog = self._stack.enter_context(open(runlog.LOGS_DIR / f"{self.run_id}.server.log", "a"))
@@ -53,11 +65,21 @@ class ToolClient:
     async def __aexit__(self, *exc) -> None:
         await self._stack.aclose()
 
+    async def tool_specs(self, names: list[str]) -> list[dict[str, Any]]:
+        """Anthropic tool definitions for the named server tools (docstrings become descriptions)."""
+        assert self._session is not None, "use `async with ToolClient(...)`"
+        listed = {t.name: t for t in (await self._session.list_tools()).tools}
+        return [
+            {"name": n, "description": listed[n].description or "", "input_schema": listed[n].input_schema}
+            for n in names
+        ]
+
     async def call(self, agent: str, tool: str, args: dict[str, Any]) -> dict[str, Any]:
         assert self._session is not None, "use `async with ToolClient(...)`"
         start = time.perf_counter()
         result = await self._session.call_tool(tool, args)
         text = result.content[0].text if result.content else ""
+        out = None if result.is_error else (result.structured_content or json.loads(text))
         runlog.log_call(
             run_id=self.run_id,
             agent=agent,
@@ -65,8 +87,9 @@ class ToolClient:
             tool=tool,
             args=args,
             latency_ms=(time.perf_counter() - start) * 1000,
+            cache_hit=out.get("cache_hit") if out else None,
             error=text[:300] if result.is_error else None,
         )
-        if result.is_error:
+        if out is None:
             raise ToolCallError(text)
-        return result.structured_content or json.loads(text)
+        return out

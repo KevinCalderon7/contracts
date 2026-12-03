@@ -1,0 +1,108 @@
+{
+  "args": {
+    "agency": "Department of Defense",
+    "limit": 10,
+    "naics": "541519",
+    "years": 3
+  },
+  "recorded_at": 1796316053.3860505,
+  "response": {
+    "category": "recipient",
+    "limit": 10,
+    "messages": [
+      "For searches, time period start and end dates are currently limited to an earliest date of 2007-10-01.  For data going back to 2000-10-01, use either the Custom Award Download feature on the website or one of our download or bulk_download API endpoints as listed on https://api.usaspending.gov/docs/endpoints. ",
+      "'subawards' will be deprecated in the future. Set \u2018spending_level\u2019 to \u2018subawards\u2019 instead. See documentation for more information. "
+    ],
+    "page_metadata": {
+      "hasNext": true,
+      "hasPrevious": false,
+      "next": 2,
+      "page": 1,
+      "previous": null
+    },
+    "results": [
+      {
+        "amount": 895711185.48,
+        "code": "614948396",
+        "name": "WORLD WIDE TECHNOLOGY LLC",
+        "recipient_id": "d96a4bfd-2da7-00c1-948d-44005efba1a1-C",
+        "total_outlays": null,
+        "uei": "C8VFSNKTMQB6"
+      },
+      {
+        "amount": 751652460.38,
+        "code": "615378007",
+        "name": "FCN, INC.",
+        "recipient_id": "3792ca7f-d5d2-d89c-872b-8c64e4e6390e-C",
+        "total_outlays": null,
+        "uei": "JEANDJTZ8HJ3"
+      },
+      {
+        "amount": 686644454.63,
+        "code": "827714507",
+        "name": "IRON BOW TECHNOLOGIES, LLC",
+        "recipient_id": "132f5878-a9b2-eeda-115a-041797eaf981-C",
+        "total_outlays": null,
+        "uei": "Q2M4FYALZJ89"
+      },
+      {
+        "amount": 635657256.02,
+        "code": "020149303",
+        "name": "NEW TECH SOLUTIONS, INC.",
+        "recipient_id": "e0f8746a-9a3b-810a-257a-cae2d63868da-C",
+        "total_outlays": null,
+        "uei": "XK11LLUL61A7"
+      },
+      {
+        "amount": 632200171.42,
+        "code": "786468199",
+        "name": "DLT SOLUTIONS, LLC",
+        "recipient_id": "abde3f7b-54a5-dbb5-7db4-5c1474b8cdff-C",
+        "total_outlays": null,
+        "uei": "F1N2KDGBDTU8"
+      },
+      {
+        "amount": 618428306.45,
+        "code": "067641597",
+        "name": "GENERAL DYNAMICS INFORMATION TECHNOLOGY, INC.",
+        "recipient_id": "455555be-773d-eab1-1e6b-7b94400b757e-C",
+        "total_outlays": null,
+        "uei": "SMNWM6HN79X5"
+      },
+      {
+        "amount": 560614349.65,
+        "code": "116193400",
+        "name": "ADVANCED COMPUTER CONCEPTS, INC.",
+        "recipient_id": "72ca0d6d-bfb3-664d-fa88-47cacc8687d3-C",
+        "total_outlays": null,
+        "uei": "CGE8ABMZLZN9"
+      },
+      {
+        "amount": 549544079.8,
+        "code": "139727148",
+        "name": "ACCENTURE FEDERAL SERVICES LLC",
+        "recipient_id": "d41a6b8a-9d6a-0d28-7e24-989e31731aad-C",
+        "total_outlays": null,
+        "uei": "C47BNA8GM833"
+      },
+      {
+        "amount": 428522994.87,
+        "code": "144293636",
+        "name": "COUNTERTRADE PRODUCTS, INC.",
+        "recipient_id": "99253b24-712b-034b-e1a4-77c8e86b4b5b-C",
+        "total_outlays": null,
+        "uei": "CN4KSKX2UQY5"
+      },
+      {
+        "amount": 417621395.36,
+        "code": "141089040",
+        "name": "AFFIGENT, LLC",
+        "recipient_id": "b8d01603-144c-7b0c-ecf0-24060cd72b94-C",
+        "total_outlays": null,
+        "uei": "M46UYYHVH4B1"
+      }
+    ],
+    "spending_level": "transactions"
+  },
+  "tool": "get_top_competitors"
+}

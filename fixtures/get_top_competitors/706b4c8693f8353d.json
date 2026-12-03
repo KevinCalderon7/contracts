@@ -1,0 +1,108 @@
+{
+  "args": {
+    "agency": "National Aeronautics and Space Administration",
+    "limit": 10,
+    "naics": "541519",
+    "years": 3
+  },
+  "recorded_at": 1796316067.491676,
+  "response": {
+    "category": "recipient",
+    "limit": 10,
+    "messages": [
+      "For searches, time period start and end dates are currently limited to an earliest date of 2007-10-01.  For data going back to 2000-10-01, use either the Custom Award Download feature on the website or one of our download or bulk_download API endpoints as listed on https://api.usaspending.gov/docs/endpoints. ",
+      "'subawards' will be deprecated in the future. Set \u2018spending_level\u2019 to \u2018subawards\u2019 instead. See documentation for more information. "
+    ],
+    "page_metadata": {
+      "hasNext": true,
+      "hasPrevious": false,
+      "next": 2,
+      "page": 1,
+      "previous": null
+    },
+    "results": [
+      {
+        "amount": 154465777.83,
+        "code": "809887164",
+        "name": "THUNDERCAT TECHNOLOGY, LLC",
+        "recipient_id": "dbceb126-f729-60e7-d55a-ba235f519653-C",
+        "total_outlays": null,
+        "uei": "UER4AJLUB8D5"
+      },
+      {
+        "amount": 151960713.45,
+        "code": "089896737",
+        "name": "FOUR POINTS TECHNOLOGY, L.L.C.",
+        "recipient_id": "2a4d3db7-e268-7b36-3610-c75337f0b7e1-C",
+        "total_outlays": null,
+        "uei": "H1KHJPJH9R51"
+      },
+      {
+        "amount": 121499754.84,
+        "code": "965431815",
+        "name": "MINBURN TECHNOLOGY GROUP, LLC",
+        "recipient_id": "625ff1da-e9a2-cbdc-c8b3-fdd521fd1efc-C",
+        "total_outlays": null,
+        "uei": "WN8JFVZTBCA5"
+      },
+      {
+        "amount": 40457932.94,
+        "code": "078815475",
+        "name": "DH TECHNOLOGIES, INC.",
+        "recipient_id": "3b8298c2-5bfd-7fc4-bb07-ad4c20d92543-C",
+        "total_outlays": null,
+        "uei": "NKC2AB3ESFP5"
+      },
+      {
+        "amount": 38667750.88,
+        "code": "020149303",
+        "name": "NEW TECH SOLUTIONS, INC.",
+        "recipient_id": "e0f8746a-9a3b-810a-257a-cae2d63868da-C",
+        "total_outlays": null,
+        "uei": "XK11LLUL61A7"
+      },
+      {
+        "amount": 24368811.7,
+        "code": "116193400",
+        "name": "ADVANCED COMPUTER CONCEPTS, INC.",
+        "recipient_id": "72ca0d6d-bfb3-664d-fa88-47cacc8687d3-C",
+        "total_outlays": null,
+        "uei": "CGE8ABMZLZN9"
+      },
+      {
+        "amount": 23731502.58,
+        "code": "789007064",
+        "name": "FOUR LLC",
+        "recipient_id": "c07a6919-cdf9-7d1f-a566-40a65f12479b-C",
+        "total_outlays": null,
+        "uei": "X1JJYEW4HAN9"
+      },
+      {
+        "amount": 16635086.55,
+        "code": "141089040",
+        "name": "AFFIGENT, LLC",
+        "recipient_id": "b8d01603-144c-7b0c-ecf0-24060cd72b94-C",
+        "total_outlays": null,
+        "uei": "M46UYYHVH4B1"
+      },
+      {
+        "amount": 16104814.87,
+        "code": "615378007",
+        "name": "FCN, INC.",
+        "recipient_id": "3792ca7f-d5d2-d89c-872b-8c64e4e6390e-C",
+        "total_outlays": null,
+        "uei": "JEANDJTZ8HJ3"
+      },
+      {
+        "amount": 14816817.09,
+        "code": "962024274",
+        "name": "TMC TECHNOLOGIES OF WEST VIRGINIA CORP",
+        "recipient_id": "b82c00e0-55f7-580b-c38b-6ff4e109c35d-C",
+        "total_outlays": null,
+        "uei": "RBWGZG3FLMB7"
+      }
+    ],
+    "spending_level": "transactions"
+  },
+  "tool": "get_top_competitors"
+}

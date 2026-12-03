@@ -1,0 +1,108 @@
+{
+  "args": {
+    "agency": "Department of Energy",
+    "limit": 10,
+    "naics": "541512",
+    "years": 3
+  },
+  "recorded_at": 1796316035.4639692,
+  "response": {
+    "category": "recipient",
+    "limit": 10,
+    "messages": [
+      "For searches, time period start and end dates are currently limited to an earliest date of 2007-10-01.  For data going back to 2000-10-01, use either the Custom Award Download feature on the website or one of our download or bulk_download API endpoints as listed on https://api.usaspending.gov/docs/endpoints. ",
+      "'subawards' will be deprecated in the future. Set \u2018spending_level\u2019 to \u2018subawards\u2019 instead. See documentation for more information. "
+    ],
+    "page_metadata": {
+      "hasNext": true,
+      "hasPrevious": false,
+      "next": 2,
+      "page": 1,
+      "previous": null
+    },
+    "results": [
+      {
+        "amount": 1428124762.2,
+        "code": "139727148",
+        "name": "ACCENTURE FEDERAL SERVICES LLC",
+        "recipient_id": "d41a6b8a-9d6a-0d28-7e24-989e31731aad-C",
+        "total_outlays": null,
+        "uei": "C47BNA8GM833"
+      },
+      {
+        "amount": 47494675.4,
+        "code": "364221593",
+        "name": "MAXIMUS FEDERAL SERVICES, INC.",
+        "recipient_id": "f87b435f-0b05-95c9-7c0e-e60df7cdff50-C",
+        "total_outlays": null,
+        "uei": "TREKW6J3QSF5"
+      },
+      {
+        "amount": 45411709.35,
+        "code": "829877328",
+        "name": "EPSILON INC",
+        "recipient_id": "a8d6b655-c921-67cd-f712-5775d68904ca-C",
+        "total_outlays": null,
+        "uei": "JY5SWCCPG5L7"
+      },
+      {
+        "amount": 30492066.89,
+        "code": "831112466",
+        "name": "MAXIMUS FEDERAL TECHNOLOGY SOLUTIONS, LLC",
+        "recipient_id": "6be0884c-0933-1815-48c1-7b0b343222c0-C",
+        "total_outlays": null,
+        "uei": "RYMXZHTX4WP3"
+      },
+      {
+        "amount": 17503709.0,
+        "code": "118324461",
+        "name": "VMD SYSTEMS INTEGRATORS, LLC",
+        "recipient_id": "081854d2-9dbc-7747-de70-1e76902a0f78-C",
+        "total_outlays": null,
+        "uei": "ULHMANN9V8A5"
+      },
+      {
+        "amount": 13176592.58,
+        "code": "079825663",
+        "name": "CONVISO-V LLC",
+        "recipient_id": "efbe864c-d6f2-7884-4c9d-f73978af2336-C",
+        "total_outlays": null,
+        "uei": "U4JFDCB6SSH4"
+      },
+      {
+        "amount": 12986046.44,
+        "code": "122237503",
+        "name": "AUTONOMIC INTEGRA LLC",
+        "recipient_id": "8cc3ea45-188f-c714-0700-829f5fd3a51b-C",
+        "total_outlays": null,
+        "uei": "YJCKJY5GSX71"
+      },
+      {
+        "amount": 10876785.28,
+        "code": "040540304",
+        "name": "THE MITRE CORPORATION",
+        "recipient_id": "3903ae3c-2661-60bb-cdd3-1f26ad214167-C",
+        "total_outlays": null,
+        "uei": "DMHDNDCPWUD1"
+      },
+      {
+        "amount": 10210585.16,
+        "code": "136794802",
+        "name": "AMYX INC",
+        "recipient_id": "625359d7-a8d0-018c-dd8b-ee00141360af-C",
+        "total_outlays": null,
+        "uei": "HBZPLZ5PJH12"
+      },
+      {
+        "amount": 7606085.9,
+        "code": "965031359",
+        "name": "ACATO INFORMATION MANAGEMENT, LLC",
+        "recipient_id": "d44a61fa-e8d9-e890-8b26-1678c0f28954-C",
+        "total_outlays": null,
+        "uei": "WHW5K373CL88"
+      }
+    ],
+    "spending_level": "transactions"
+  },
+  "tool": "get_top_competitors"
+}

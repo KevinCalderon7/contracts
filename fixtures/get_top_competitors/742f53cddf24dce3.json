@@ -1,0 +1,108 @@
+{
+  "args": {
+    "agency": "Department of the Interior",
+    "limit": 10,
+    "naics": "541512",
+    "years": 3
+  },
+  "recorded_at": 1796316047.1499376,
+  "response": {
+    "category": "recipient",
+    "limit": 10,
+    "messages": [
+      "For searches, time period start and end dates are currently limited to an earliest date of 2007-10-01.  For data going back to 2000-10-01, use either the Custom Award Download feature on the website or one of our download or bulk_download API endpoints as listed on https://api.usaspending.gov/docs/endpoints. ",
+      "'subawards' will be deprecated in the future. Set \u2018spending_level\u2019 to \u2018subawards\u2019 instead. See documentation for more information. "
+    ],
+    "page_metadata": {
+      "hasNext": true,
+      "hasPrevious": false,
+      "next": 2,
+      "page": 1,
+      "previous": null
+    },
+    "results": [
+      {
+        "amount": 590495608.12,
+        "code": "067641597",
+        "name": "GENERAL DYNAMICS INFORMATION TECHNOLOGY, INC.",
+        "recipient_id": "455555be-773d-eab1-1e6b-7b94400b757e-C",
+        "total_outlays": null,
+        "uei": "SMNWM6HN79X5"
+      },
+      {
+        "amount": 506580142.89,
+        "code": "022582428",
+        "name": "GUIDEHOUSE INC.",
+        "recipient_id": "a0cb5664-8703-c7dc-a188-4a96f90a16c9-C",
+        "total_outlays": null,
+        "uei": "N9NJK877QJK9"
+      },
+      {
+        "amount": 59089764.49,
+        "code": "006928857",
+        "name": "BOOZ ALLEN HAMILTON INC",
+        "recipient_id": "ffca72e5-fba2-798a-6969-2a6c45e9f985-C",
+        "total_outlays": null,
+        "uei": "JCBMLGPE6Z71"
+      },
+      {
+        "amount": 57378949.5,
+        "code": "139627525",
+        "name": "MANTECH ADVANCED SYSTEMS INTERNATIONAL, INC.",
+        "recipient_id": "ceac1920-9ceb-17a6-9bf7-026817a02917-C",
+        "total_outlays": null,
+        "uei": "JY2BDT2K58Z6"
+      },
+      {
+        "amount": 45840989.4,
+        "code": "827860300",
+        "name": "TEKSYNAP CORPORATION",
+        "recipient_id": "bf8c69f8-88f5-8c87-a3f1-229dde3c0af4-C",
+        "total_outlays": null,
+        "uei": "C2T2JWN1D2K4"
+      },
+      {
+        "amount": 45657887.89,
+        "code": "175344753",
+        "name": "NTT DATA SERVICES FEDERAL GOVERNMENT, LLC",
+        "recipient_id": "ad6d4497-4e7a-be0e-04c5-aa74aaf2a70b-C",
+        "total_outlays": null,
+        "uei": "TMT1PKFK7XG6"
+      },
+      {
+        "amount": 36621192.12,
+        "code": "191214100",
+        "name": "RESEARCH DATA AND COMMUNICATION TECHNOLOGIES BENEFIT CORP",
+        "recipient_id": "4204ed96-24c9-c129-26d7-bd72e5d6687c-C",
+        "total_outlays": null,
+        "uei": "VVQ4GHN5L5Z4"
+      },
+      {
+        "amount": 33968524.86,
+        "code": "788518996",
+        "name": "NATIONWIDE IT SERVICES INC",
+        "recipient_id": "6185f9d1-db2b-d628-2eb4-6958d29d264b-C",
+        "total_outlays": null,
+        "uei": "RR2VC8Y3MK47"
+      },
+      {
+        "amount": 32155633.02,
+        "code": "010639917",
+        "name": "NTT DATA FEDHEALTH, INC.",
+        "recipient_id": "4f394754-7572-e289-d3d3-fa73d9ab1325-C",
+        "total_outlays": null,
+        "uei": "PEGKK4X8EMS5"
+      },
+      {
+        "amount": 31613719.9,
+        "code": "079495837",
+        "name": "TUKNIK GOVERNMENT SERVICES LLC",
+        "recipient_id": "eb3864be-89b2-cfc7-91d3-27a3caebeda0-C",
+        "total_outlays": null,
+        "uei": "GN2VKJH7LBC3"
+      }
+    ],
+    "spending_level": "transactions"
+  },
+  "tool": "get_top_competitors"
+}

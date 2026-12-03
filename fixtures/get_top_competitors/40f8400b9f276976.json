@@ -1,0 +1,108 @@
+{
+  "args": {
+    "agency": "Department of Health and Human Services",
+    "limit": 10,
+    "naics": "541519",
+    "years": 3
+  },
+  "recorded_at": 1796316055.0908973,
+  "response": {
+    "category": "recipient",
+    "limit": 10,
+    "messages": [
+      "For searches, time period start and end dates are currently limited to an earliest date of 2007-10-01.  For data going back to 2000-10-01, use either the Custom Award Download feature on the website or one of our download or bulk_download API endpoints as listed on https://api.usaspending.gov/docs/endpoints. ",
+      "'subawards' will be deprecated in the future. Set \u2018spending_level\u2019 to \u2018subawards\u2019 instead. See documentation for more information. "
+    ],
+    "page_metadata": {
+      "hasNext": true,
+      "hasPrevious": false,
+      "next": 2,
+      "page": 1,
+      "previous": null
+    },
+    "results": [
+      {
+        "amount": 311497585.59,
+        "code": "785013215",
+        "name": "I3 FEDERAL LLC",
+        "recipient_id": "d466924a-46e8-7e29-9360-266030d4c8d9-C",
+        "total_outlays": null,
+        "uei": "T8BVM29MEWU5"
+      },
+      {
+        "amount": 304757163.5,
+        "code": "967488987",
+        "name": "LEIDOS, INC.",
+        "recipient_id": "0bf701d6-8935-ff83-f538-61a988d9e121-C",
+        "total_outlays": null,
+        "uei": "JSTDGZNFP4A3"
+      },
+      {
+        "amount": 229642335.86,
+        "code": "187107958",
+        "name": "DELOITTE & TOUCHE LLP",
+        "recipient_id": "921ab747-c89d-0aa2-e86e-5fa9b858e626-C",
+        "total_outlays": null,
+        "uei": "F9KSDU7L9VP6"
+      },
+      {
+        "amount": 219253950.91,
+        "code": "155384121",
+        "name": "SEMANTICBITS LLC",
+        "recipient_id": "01169c62-a67e-9a7f-9c39-d3c6258605f9-C",
+        "total_outlays": null,
+        "uei": "C4KLXJ2N4G91"
+      },
+      {
+        "amount": 219179771.0,
+        "code": "020277339",
+        "name": "AXLE INFORMATICS, LLC",
+        "recipient_id": "42cd8754-63c7-5fcd-2bef-651175ecc88f-C",
+        "total_outlays": null,
+        "uei": "J4DNP7JJ1MU3"
+      },
+      {
+        "amount": 185740588.73,
+        "code": "020149303",
+        "name": "NEW TECH SOLUTIONS, INC.",
+        "recipient_id": "e0f8746a-9a3b-810a-257a-cae2d63868da-C",
+        "total_outlays": null,
+        "uei": "XK11LLUL61A7"
+      },
+      {
+        "amount": 161683945.14,
+        "code": "089896737",
+        "name": "FOUR POINTS TECHNOLOGY, L.L.C.",
+        "recipient_id": "2a4d3db7-e268-7b36-3610-c75337f0b7e1-C",
+        "total_outlays": null,
+        "uei": "H1KHJPJH9R51"
+      },
+      {
+        "amount": 159188639.46,
+        "code": "067641597",
+        "name": "GENERAL DYNAMICS INFORMATION TECHNOLOGY, INC.",
+        "recipient_id": "455555be-773d-eab1-1e6b-7b94400b757e-C",
+        "total_outlays": null,
+        "uei": "SMNWM6HN79X5"
+      },
+      {
+        "amount": 142724110.32,
+        "code": "809887164",
+        "name": "THUNDERCAT TECHNOLOGY, LLC",
+        "recipient_id": "dbceb126-f729-60e7-d55a-ba235f519653-C",
+        "total_outlays": null,
+        "uei": "UER4AJLUB8D5"
+      },
+      {
+        "amount": 142691475.47,
+        "code": "145969783",
+        "name": "CGI FEDERAL INC.",
+        "recipient_id": "d86df7af-f6c1-a07a-ccc4-ec74331bafc5-C",
+        "total_outlays": null,
+        "uei": "TRKEP1HEBNS5"
+      }
+    ],
+    "spending_level": "transactions"
+  },
+  "tool": "get_top_competitors"
+}

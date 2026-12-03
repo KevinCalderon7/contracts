@@ -1,0 +1,216 @@
+{
+  "args": {
+    "agency": "National Aeronautics and Space Administration",
+    "limit": 10,
+    "naics": "541511",
+    "sort": "recent",
+    "years": 3
+  },
+  "recorded_at": 1796316031.3742106,
+  "response": {
+    "limit": 10,
+    "messages": [
+      "For searches, time period start and end dates are currently limited to an earliest date of 2007-10-01.  For data going back to 2000-10-01, use either the Custom Award Download feature on the website or one of our download or bulk_download API endpoints as listed on https://api.usaspending.gov/docs/endpoints. "
+    ],
+    "page_metadata": {
+      "hasNext": true,
+      "last_record_sort_value": "1785283200000",
+      "last_record_unique_id": 360934711,
+      "page": 1
+    },
+    "results": [
+      {
+        "Award Amount": 34375.0,
+        "Award ID": "80NSSC27P0325",
+        "Awarding Agency": "National Aeronautics and Space Administration",
+        "Awarding Sub Agency": "National Aeronautics and Space Administration",
+        "Contract Award Type": "PURCHASE ORDER",
+        "Description": "HACKWEEK EVENT THAT WILL FACILITATE THE INTEGRATION OF DATA FROM MULTIPLE MISSIONS AND THE DEVELOPMENT OF NEW PRODUCTS AND APPLICATIONS.",
+        "End Date": "2027-08-06",
+        "NAICS": {
+          "code": "541511",
+          "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+        },
+        "Recipient Name": "MITAGS INC",
+        "Start Date": "2027-08-02",
+        "agency_slug": "national-aeronautics-and-space-administration",
+        "awarding_agency_id": 862,
+        "generated_internal_id": "CONT_AWD_80NSSC27P0325_8000_-NONE-_-NONE-",
+        "internal_id": 368399981
+      },
+      {
+        "Award Amount": 194529.0,
+        "Award ID": "80AFRC26P0010",
+        "Awarding Agency": "National Aeronautics and Space Administration",
+        "Awarding Sub Agency": "National Aeronautics and Space Administration",
+        "Contract Award Type": "PURCHASE ORDER",
+        "Description": "BOEING BUSINESS JETS SERVICES BUNDLE FOR THE NASA 737 AIRCRAFT WITH SERIAL NUMBER 40116",
+        "End Date": "2027-09-30",
+        "NAICS": {
+          "code": "541511",
+          "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+        },
+        "Recipient Name": "THE BOEING COMPANY",
+        "Start Date": "2026-10-01",
+        "agency_slug": "national-aeronautics-and-space-administration",
+        "awarding_agency_id": 862,
+        "generated_internal_id": "CONT_AWD_80AFRC26P0010_8000_-NONE-_-NONE-",
+        "internal_id": 362401822
+      },
+      {
+        "Award Amount": 16377.12,
+        "Award ID": "80NSSC26P1345",
+        "Awarding Agency": "National Aeronautics and Space Administration",
+        "Awarding Sub Agency": "National Aeronautics and Space Administration",
+        "Contract Award Type": "PURCHASE ORDER",
+        "Description": "FY27 EVENTPRO LICENSE RENEWAL",
+        "End Date": "2027-10-02",
+        "NAICS": {
+          "code": "541511",
+          "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+        },
+        "Recipient Name": "PROFIT SYSTEMS INC",
+        "Start Date": "2026-10-01",
+        "agency_slug": "national-aeronautics-and-space-administration",
+        "awarding_agency_id": 862,
+        "generated_internal_id": "CONT_AWD_80NSSC26P1345_8000_-NONE-_-NONE-",
+        "internal_id": 361467689
+      },
+      {
+        "Award Amount": 80540.0,
+        "Award ID": "80NSSC26P1575",
+        "Awarding Agency": "National Aeronautics and Space Administration",
+        "Awarding Sub Agency": "National Aeronautics and Space Administration",
+        "Contract Award Type": "PURCHASE ORDER",
+        "Description": "ORBUSINFINITY CONSULTANCY BUNDLE",
+        "End Date": "2027-07-14",
+        "NAICS": {
+          "code": "541511",
+          "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+        },
+        "Recipient Name": "IRSA UMAR",
+        "Start Date": "2026-09-30",
+        "agency_slug": "national-aeronautics-and-space-administration",
+        "awarding_agency_id": 862,
+        "generated_internal_id": "CONT_AWD_80NSSC26P1575_8000_-NONE-_-NONE-",
+        "internal_id": 362145322
+      },
+      {
+        "Award Amount": 20000.0,
+        "Award ID": "80NSSC26P1484",
+        "Awarding Agency": "National Aeronautics and Space Administration",
+        "Awarding Sub Agency": "National Aeronautics and Space Administration",
+        "Contract Award Type": "PURCHASE ORDER",
+        "Description": "VASP 6 SOURCE CODE",
+        "End Date": "2029-08-31",
+        "NAICS": {
+          "code": "541511",
+          "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+        },
+        "Recipient Name": "MATERIALS DESIGN, INC.",
+        "Start Date": "2026-09-30",
+        "agency_slug": "national-aeronautics-and-space-administration",
+        "awarding_agency_id": 862,
+        "generated_internal_id": "CONT_AWD_80NSSC26P1484_8000_-NONE-_-NONE-",
+        "internal_id": 361907220
+      },
+      {
+        "Award Amount": 50621.52,
+        "Award ID": "80NSSC26P1522",
+        "Awarding Agency": "National Aeronautics and Space Administration",
+        "Awarding Sub Agency": "National Aeronautics and Space Administration",
+        "Contract Award Type": "PURCHASE ORDER",
+        "Description": "SUSTAINMENT FOR H30 SERVER IN E109 ENGINEERING LAB",
+        "End Date": "2026-11-30",
+        "NAICS": {
+          "code": "541511",
+          "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+        },
+        "Recipient Name": "NETACQUIRE CORP",
+        "Start Date": "2026-09-03",
+        "agency_slug": "national-aeronautics-and-space-administration",
+        "awarding_agency_id": 862,
+        "generated_internal_id": "CONT_AWD_80NSSC26P1522_8000_-NONE-_-NONE-",
+        "internal_id": 361977993
+      },
+      {
+        "Award Amount": 83121.2,
+        "Award ID": "80NSSC26P1198",
+        "Awarding Agency": "National Aeronautics and Space Administration",
+        "Awarding Sub Agency": "National Aeronautics and Space Administration",
+        "Contract Award Type": "PURCHASE ORDER",
+        "Description": "MTS FLEXTEST 40 UPGRADE COMPUTERS",
+        "End Date": "2027-08-31",
+        "NAICS": {
+          "code": "541511",
+          "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+        },
+        "Recipient Name": "MTS SYSTEMS CORPORATION",
+        "Start Date": "2026-09-01",
+        "agency_slug": "national-aeronautics-and-space-administration",
+        "awarding_agency_id": 862,
+        "generated_internal_id": "CONT_AWD_80NSSC26P1198_8000_-NONE-_-NONE-",
+        "internal_id": 361127958
+      },
+      {
+        "Award Amount": 138420.0,
+        "Award ID": "80NSSC26P1321",
+        "Awarding Agency": "National Aeronautics and Space Administration",
+        "Awarding Sub Agency": "National Aeronautics and Space Administration",
+        "Contract Award Type": "PURCHASE ORDER",
+        "Description": "VICON VALKYRIE VK6 CAMERA SYSTEM WITH DELIVERY, INSTALLATION, AND TRAINING.",
+        "End Date": "2026-09-17",
+        "NAICS": {
+          "code": "541511",
+          "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+        },
+        "Recipient Name": "VICON MOTION SYSTEMS, INC.",
+        "Start Date": "2026-08-20",
+        "agency_slug": "national-aeronautics-and-space-administration",
+        "awarding_agency_id": 862,
+        "generated_internal_id": "CONT_AWD_80NSSC26P1321_8000_-NONE-_-NONE-",
+        "internal_id": 361659438
+      },
+      {
+        "Award Amount": 52000.0,
+        "Award ID": "80NSSC26P1025",
+        "Awarding Agency": "National Aeronautics and Space Administration",
+        "Awarding Sub Agency": "National Aeronautics and Space Administration",
+        "Contract Award Type": "PURCHASE ORDER",
+        "Description": "FY26 SILICON EXPERT 12 MONTH RENEWAL",
+        "End Date": "2027-08-16",
+        "NAICS": {
+          "code": "541511",
+          "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+        },
+        "Recipient Name": "SILICONEXPERT TECHNOLOGIES, INC.",
+        "Start Date": "2026-08-17",
+        "agency_slug": "national-aeronautics-and-space-administration",
+        "awarding_agency_id": 862,
+        "generated_internal_id": "CONT_AWD_80NSSC26P1025_8000_-NONE-_-NONE-",
+        "internal_id": 360430727
+      },
+      {
+        "Award Amount": 42696.86,
+        "Award ID": "80NSSC26P1126",
+        "Awarding Agency": "National Aeronautics and Space Administration",
+        "Awarding Sub Agency": "National Aeronautics and Space Administration",
+        "Contract Award Type": "PURCHASE ORDER",
+        "Description": "ORCHARD ANNUAL HARVEST SUPPORT RENEWAL",
+        "End Date": "2027-06-30",
+        "NAICS": {
+          "code": "541511",
+          "description": "CUSTOM COMPUTER PROGRAMMING SERVICES"
+        },
+        "Recipient Name": "ORCHARD SOFTWARE CORP",
+        "Start Date": "2026-07-29",
+        "agency_slug": "national-aeronautics-and-space-administration",
+        "awarding_agency_id": 862,
+        "generated_internal_id": "CONT_AWD_80NSSC26P1126_8000_-NONE-_-NONE-",
+        "internal_id": 360934711
+      }
+    ],
+    "spending_level": "awards"
+  },
+  "tool": "get_award_history"
+}
