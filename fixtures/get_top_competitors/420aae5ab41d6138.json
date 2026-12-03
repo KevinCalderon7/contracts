@@ -1,0 +1,108 @@
+{
+  "args": {
+    "agency": null,
+    "limit": 10,
+    "naics": "541512",
+    "years": 3
+  },
+  "recorded_at": 1796314951.7091017,
+  "response": {
+    "category": "recipient",
+    "limit": 10,
+    "messages": [
+      "For searches, time period start and end dates are currently limited to an earliest date of 2007-10-01.  For data going back to 2000-10-01, use either the Custom Award Download feature on the website or one of our download or bulk_download API endpoints as listed on https://api.usaspending.gov/docs/endpoints. ",
+      "'subawards' will be deprecated in the future. Set \u2018spending_level\u2019 to \u2018subawards\u2019 instead. See documentation for more information. "
+    ],
+    "page_metadata": {
+      "hasNext": true,
+      "hasPrevious": false,
+      "next": 2,
+      "page": 1,
+      "previous": null
+    },
+    "results": [
+      {
+        "amount": 8868907271.71,
+        "code": "139727148",
+        "name": "ACCENTURE FEDERAL SERVICES LLC",
+        "recipient_id": "d41a6b8a-9d6a-0d28-7e24-989e31731aad-C",
+        "total_outlays": null,
+        "uei": "C47BNA8GM833"
+      },
+      {
+        "amount": 6216023176.98,
+        "code": "067641597",
+        "name": "GENERAL DYNAMICS INFORMATION TECHNOLOGY, INC.",
+        "recipient_id": "455555be-773d-eab1-1e6b-7b94400b757e-C",
+        "total_outlays": null,
+        "uei": "SMNWM6HN79X5"
+      },
+      {
+        "amount": 5831601100.33,
+        "code": "006928857",
+        "name": "BOOZ ALLEN HAMILTON INC",
+        "recipient_id": "ffca72e5-fba2-798a-6969-2a6c45e9f985-C",
+        "total_outlays": null,
+        "uei": "JCBMLGPE6Z71"
+      },
+      {
+        "amount": 4471881755.2,
+        "code": "078883327",
+        "name": "SCIENCE APPLICATIONS INTERNATIONAL CORPORATION",
+        "recipient_id": "20af0683-f17d-1f8f-38ee-2f11bd124559-C",
+        "total_outlays": null,
+        "uei": "MMLKPW9JLX64"
+      },
+      {
+        "amount": 4173557313.79,
+        "code": "114896066",
+        "name": "CACI, INC. - FEDERAL",
+        "recipient_id": "28eee911-76af-7147-f760-4ec5f90bec2d-C",
+        "total_outlays": null,
+        "uei": "N3PBJAVNKF61"
+      },
+      {
+        "amount": 4123857757.52,
+        "code": "019121586",
+        "name": "DELOITTE CONSULTING LLP",
+        "recipient_id": "92663aec-4451-0476-502b-d8c6919e98e0-C",
+        "total_outlays": null,
+        "uei": "CKV2L9GZKJK3"
+      },
+      {
+        "amount": 3948021003.43,
+        "code": "080898173",
+        "name": "ORACLE HEALTH GOVERNMENT SERVICES, INC.",
+        "recipient_id": "9232b26d-789d-bdd2-5a6d-28714f1dfa2c-C",
+        "total_outlays": null,
+        "uei": "DT2KS3HH5FP5"
+      },
+      {
+        "amount": 3730794716.37,
+        "code": "833063105",
+        "name": "LEIDOS, INC.",
+        "recipient_id": "5ddb264f-234b-872c-2571-4731fde123c6-C",
+        "total_outlays": null,
+        "uei": "UE9QJD4KK1L6"
+      },
+      {
+        "amount": 2820454207.22,
+        "code": "602938771",
+        "name": "PERATON INC.",
+        "recipient_id": "129fccb1-783c-9fd1-7b6d-6ddea65ace79-C",
+        "total_outlays": null,
+        "uei": "ZBPQEJVECCT4"
+      },
+      {
+        "amount": 2273044796.82,
+        "code": "849550983",
+        "name": "SALIENT CRGT, INC.",
+        "recipient_id": "fd25b722-602d-ec58-3a7a-d6555b8d8ea7-C",
+        "total_outlays": null,
+        "uei": "Q5LJNF15T2R5"
+      }
+    ],
+    "spending_level": "transactions"
+  },
+  "tool": "get_top_competitors"
+}

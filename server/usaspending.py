@@ -12,6 +12,8 @@ import httpx
 
 AWARD_SEARCH_URL = "https://api.usaspending.gov/api/v2/search/spending_by_award/"
 AWARD_PAGE_URL = "https://www.usaspending.gov/award/{id}"
+RECIPIENT_SEARCH_URL = "https://api.usaspending.gov/api/v2/search/spending_by_category/recipient/"
+RECIPIENT_PAGE_URL = "https://www.usaspending.gov/recipient/{id}/latest"
 
 # Contract award types only: A=BPA call, B=purchase order, C=delivery order, D=definitive contract.
 CONTRACT_AWARD_TYPES = ["A", "B", "C", "D"]
@@ -35,15 +37,8 @@ DESCRIPTION_MAX_CHARS = 200
 TIMEOUT_S = 30.0
 
 
-async def search_awards(
-    naics: str,
-    agency: str | None,
-    years: int,
-    limit: int,
-    sort: Literal["recent", "largest"],
-    today: date | None = None,
-) -> dict[str, Any]:
-    """POST to spending_by_award and return the raw JSON. Raises httpx.HTTPError on failure."""
+def build_filters(naics: str, agency: str | None, years: int, today: date | None = None) -> dict[str, Any]:
+    """USAspending search filters shared by award and recipient searches: contracts only."""
     today = today or date.today()
     filters: dict[str, Any] = {
         "award_type_codes": CONTRACT_AWARD_TYPES,
@@ -54,19 +49,47 @@ async def search_awards(
     }
     if agency:
         filters["agencies"] = [{"type": "awarding", "tier": "toptier", "name": agency}]
+    return filters
 
+
+async def _post(url: str, body: dict[str, Any]) -> dict[str, Any]:
+    """POST JSON and return the raw response. Raises httpx.HTTPError on failure."""
+    async with httpx.AsyncClient(timeout=TIMEOUT_S) as client:
+        resp = await client.post(url, json=body)
+        resp.raise_for_status()
+        return resp.json()
+
+
+async def search_awards(
+    naics: str,
+    agency: str | None,
+    years: int,
+    limit: int,
+    sort: Literal["recent", "largest"],
+    today: date | None = None,
+) -> dict[str, Any]:
+    """spending_by_award: individual contract awards, newest or largest first."""
     body = {
-        "filters": filters,
+        "filters": build_filters(naics, agency, years, today),
         "fields": AWARD_FIELDS,
         "limit": limit,
         "page": 1,
         "sort": SORT_FIELDS[sort],
         "order": "desc",
     }
-    async with httpx.AsyncClient(timeout=TIMEOUT_S) as client:
-        resp = await client.post(AWARD_SEARCH_URL, json=body)
-        resp.raise_for_status()
-        return resp.json()
+    return await _post(AWARD_SEARCH_URL, body)
+
+
+async def top_recipients(
+    naics: str,
+    agency: str | None,
+    years: int,
+    limit: int,
+    today: date | None = None,
+) -> dict[str, Any]:
+    """spending_by_category/recipient: recipients ranked by total obligated contract dollars."""
+    body = {"filters": build_filters(naics, agency, years, today), "limit": limit, "page": 1}
+    return await _post(RECIPIENT_SEARCH_URL, body)
 
 
 def trim_award(raw: dict[str, Any]) -> dict[str, Any]:
@@ -88,4 +111,24 @@ def trim_award(raw: dict[str, Any]) -> dict[str, Any]:
         "naics": (raw.get("NAICS") or {}).get("code"),
         "description": description,
         "url": AWARD_PAGE_URL.format(id=award_id),
+    }
+
+
+def trim_recipient(raw: dict[str, Any], rank: int) -> dict[str, Any]:
+    """Keep only what agents need.
+
+    `id` is USAspending's recipient hash (stable across calls). A few rows (e.g. redacted
+    or multiple recipients) have no recipient_id; fall back to UEI, then the name, so every
+    record still has an id an agent can cite.
+    """
+    name = raw.get("name")
+    recipient_id = raw.get("recipient_id")
+    record_id = recipient_id or (f"UEI:{raw['uei']}" if raw.get("uei") else f"NAME:{name}")
+    return {
+        "id": record_id,
+        "rank": rank,
+        "name": name,
+        "uei": raw.get("uei"),
+        "amount": raw.get("amount"),
+        "url": RECIPIENT_PAGE_URL.format(id=recipient_id) if recipient_id else None,
     }

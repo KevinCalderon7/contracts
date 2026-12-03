@@ -1,0 +1,108 @@
+{
+  "args": {
+    "agency": "Department of Veterans Affairs",
+    "limit": 10,
+    "naics": "541512",
+    "years": 3
+  },
+  "recorded_at": 1796314958.0579162,
+  "response": {
+    "category": "recipient",
+    "limit": 10,
+    "messages": [
+      "For searches, time period start and end dates are currently limited to an earliest date of 2007-10-01.  For data going back to 2000-10-01, use either the Custom Award Download feature on the website or one of our download or bulk_download API endpoints as listed on https://api.usaspending.gov/docs/endpoints. ",
+      "'subawards' will be deprecated in the future. Set \u2018spending_level\u2019 to \u2018subawards\u2019 instead. See documentation for more information. "
+    ],
+    "page_metadata": {
+      "hasNext": true,
+      "hasPrevious": false,
+      "next": 2,
+      "page": 1,
+      "previous": null
+    },
+    "results": [
+      {
+        "amount": 3948021003.43,
+        "code": "080898173",
+        "name": "ORACLE HEALTH GOVERNMENT SERVICES, INC.",
+        "recipient_id": "9232b26d-789d-bdd2-5a6d-28714f1dfa2c-C",
+        "total_outlays": null,
+        "uei": "DT2KS3HH5FP5"
+      },
+      {
+        "amount": 1874034962.99,
+        "code": "085631448",
+        "name": "BOOZ ALLEN HAMILTON INC",
+        "recipient_id": "30b32b62-ffbf-d7e6-5b9d-95a295b95a6d-C",
+        "total_outlays": null,
+        "uei": "KHK6E1JW9C15"
+      },
+      {
+        "amount": 836837529.05,
+        "code": "139727148",
+        "name": "ACCENTURE FEDERAL SERVICES LLC",
+        "recipient_id": "d41a6b8a-9d6a-0d28-7e24-989e31731aad-C",
+        "total_outlays": null,
+        "uei": "C47BNA8GM833"
+      },
+      {
+        "amount": 646098826.03,
+        "code": "019121586",
+        "name": "DELOITTE CONSULTING LLP",
+        "recipient_id": "92663aec-4451-0476-502b-d8c6919e98e0-C",
+        "total_outlays": null,
+        "uei": "CKV2L9GZKJK3"
+      },
+      {
+        "amount": 618108191.05,
+        "code": "965605293",
+        "name": "LIBERTY IT SOLUTIONS LLC",
+        "recipient_id": "2d9a559d-25cf-52c9-ab77-545026f70977-C",
+        "total_outlays": null,
+        "uei": "GLGMWJ8EVMR9"
+      },
+      {
+        "amount": 552196183.38,
+        "code": "849550983",
+        "name": "SALIENT CRGT, INC.",
+        "recipient_id": "fd25b722-602d-ec58-3a7a-d6555b8d8ea7-C",
+        "total_outlays": null,
+        "uei": "Q5LJNF15T2R5"
+      },
+      {
+        "amount": 529565073.0,
+        "code": null,
+        "name": "SOLDIERPOINT DIGITAL HEALTH, LLC",
+        "recipient_id": "028e2d7f-cbff-9566-abcd-0fa8199499cc-C",
+        "total_outlays": null,
+        "uei": "PULLHCE2VM13"
+      },
+      {
+        "amount": 444143252.88,
+        "code": "968872213",
+        "name": "IT CONCEPTS, INC.",
+        "recipient_id": "06a58e22-1667-d970-e0c2-078eacc221ed-C",
+        "total_outlays": null,
+        "uei": "GJ5YALPQMCH1"
+      },
+      {
+        "amount": 397108108.68,
+        "code": "965479863",
+        "name": "GOVCIO, LLC",
+        "recipient_id": "0eac385c-8f65-cdfa-5f38-e31678aede60-C",
+        "total_outlays": null,
+        "uei": "D84JK2RNL7V4"
+      },
+      {
+        "amount": 378492591.58,
+        "code": "169939688",
+        "name": "COGNOSANTE MVH LLC",
+        "recipient_id": "8040802b-969d-bb42-f639-49fa32dcf7ea-C",
+        "total_outlays": null,
+        "uei": "XDDKMXTVJSN8"
+      }
+    ],
+    "spending_level": "transactions"
+  },
+  "tool": "get_top_competitors"
+}

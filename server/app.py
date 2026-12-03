@@ -3,8 +3,8 @@
 Planned tools (all read-only, all external calls go through cache.py):
   - search_opportunities  (SAM.gov Opportunities API)       - done
   - get_award_history     (USAspending)                     - done
-  - get_top_competitors   (USAspending)                     - not yet
-  - load_skill            (returns a skills/<name>/SKILL.md) - not yet
+  - get_top_competitors   (USAspending)                     - done
+  - load_skill            (returns a skills/<name>/SKILL.md) - done
 
 Errors are raised as ToolError with a message that tells the model what to do next.
 Note: in mcp>=2, the class formerly called FastMCP is named MCPServer.
@@ -20,7 +20,7 @@ from mcp.server.mcpserver.exceptions import ToolError
 
 from cache import SAM_TTL_S, USASPENDING_TTL_S, OfflineMiss, cache
 from config import settings
-from server import sam, usaspending
+from server import sam, skills, usaspending
 
 # httpx logs every full request URL at INFO. SAM.gov puts api_key in the URL, so
 # silence those lines; we write our own redacted JSONL logs instead.
@@ -196,3 +196,99 @@ async def get_award_history(
             "prefix or more years."
         )
     return out
+
+
+@mcp.tool()
+async def get_top_competitors(
+    naics: str,
+    agency: str | None = None,
+    years: int = 3,
+    limit: int = 10,
+) -> dict[str, Any]:
+    """Companies that won the most federal CONTRACT dollars for a NAICS code, from USAspending.gov.
+
+    Use this to size up the competition for an opportunity: who dominates this kind of work,
+    optionally at one agency.
+
+    Args:
+        naics: 2-6 digit NAICS code. A prefix matches all child codes ("5415" covers 541511-541519).
+        agency: Exact top-tier awarding agency name, e.g. "Department of Veterans Affairs".
+            Omit to rank across all agencies.
+        years: Look-back window in years (1-10).
+        limit: How many top recipients to return (1-25).
+
+    Example:
+        get_top_competitors(naics="541512", limit=3)
+        -> {"competitors": [{"id": "0a1b2c...-C", "rank": 1, "name": "LEIDOS, INC.",
+            "uei": "...", "amount": 1234567890.12, "url": "https://www.usaspending.gov/recipient/..."}],
+            "has_more": true, ...}
+
+    `amount` is total obligated contract dollars in the window. Cite competitors by their `id`.
+    """
+    naics = naics.strip()
+    agency = agency.strip() if agency and agency.strip() else None
+    if not NAICS_RE.match(naics):
+        raise ToolError(f"naics must be 2-6 digits, e.g. '541512' or prefix '5415'; got {naics!r}.")
+    if not 1 <= years <= 10:
+        raise ToolError(f"years must be between 1 and 10; got {years}.")
+    if not 1 <= limit <= 25:
+        raise ToolError(f"limit must be between 1 and 25; got {limit}.")
+
+    args = {"naics": naics, "agency": agency, "years": years, "limit": limit}
+    try:
+        result = await cache.get_or_fetch(
+            tool="get_top_competitors",
+            args=args,
+            ttl_s=USASPENDING_TTL_S,
+            fetch=lambda: usaspending.top_recipients(naics, agency, years, limit),
+        )
+    except OfflineMiss as e:
+        raise ToolError(str(e)) from e
+    except httpx.HTTPStatusError as e:
+        raise ToolError(
+            f"USAspending returned HTTP {e.response.status_code}: {e.response.text[:200]}. "
+            "Check the arguments; do not retry the same call."
+        ) from e
+    except httpx.RequestError as e:
+        raise ToolError(f"USAspending is unreachable ({type(e).__name__}); try again later.") from e
+
+    raw = result.data
+    competitors = [
+        usaspending.trim_recipient(r, rank) for rank, r in enumerate(raw.get("results", []), start=1)
+    ]
+    out: dict[str, Any] = {
+        "source": "USAspending.gov",
+        "query": args,
+        "competitors": competitors,
+        "has_more": bool(raw.get("page_metadata", {}).get("hasNext")),
+    }
+    if not competitors:
+        out["hint"] = (
+            "No competitors found. If an agency was given, check it is the exact top-tier name "
+            "(e.g. 'Department of Veterans Affairs', not 'VA'). Otherwise try a shorter NAICS "
+            "prefix or more years."
+        )
+    return out
+
+
+@mcp.tool()
+def load_skill(name: str) -> dict[str, Any]:
+    """Full instructions for one skill (for example the bid/no-bid scoring rubric).
+
+    You are told each skill's name and a one-line description; call this to read the body
+    before doing the task the skill covers.
+
+    Args:
+        name: Skill name in lowercase-kebab-case, e.g. "bid-no-bid".
+
+    Example:
+        load_skill(name="bid-no-bid")
+        -> {"name": "bid-no-bid", "description": "Rubric for ...", "body": "# Bid/no-bid rubric ..."}
+    """
+    name = name.strip()
+    try:
+        skill = skills.read_skill(settings.skills_dir, name)
+    except skills.SkillError as e:
+        available = [s.name for s in skills.list_skills(settings.skills_dir)]
+        raise ToolError(f"{e}. Available skills: {available}. Call load_skill with one of those names.") from None
+    return {"name": skill.name, "description": skill.description, "body": skill.body}
