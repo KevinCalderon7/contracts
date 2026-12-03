@@ -1,4 +1,4 @@
-"""Entry point: `uv run python -m agents --input samples/acme_capabilities.md [--as-of 2026-12-01]`."""
+"""Entry point: `uv run python -m agents --input samples/acme_capabilities.md [--as-of 2026-12-01] [--out PATH]`."""
 
 import argparse
 import asyncio
@@ -31,8 +31,8 @@ def as_of_datetime(day: date | None) -> datetime:
     return datetime.combine(day, time(12, 0), tzinfo=timezone.utc)
 
 
-async def run(capabilities: str, now: datetime) -> int:
-    result = await run_pipeline(capabilities, now)
+async def run(capabilities: str, now: datetime, out_path: Path | None = None) -> int:
+    result = await run_pipeline(capabilities, now, out_path)
     orch = result.orchestrator
     print(
         f"{orch.profile.name}: {len(orch.opportunities)} notices found, {len(orch.filtered.kept)} pass the "
@@ -54,12 +54,13 @@ def main() -> int:
         "--as-of", type=date.fromisoformat,
         help="Judge deadlines as of this day (YYYY-MM-DD). Offline default: the fixtures' record date.",
     )
+    parser.add_argument("--out", type=Path, help="Where to write the brief (default out/brief.md)")
     args = parser.parse_args()
 
     if not args.input.exists():
         print(f"error: input file not found: {args.input}", file=sys.stderr)
         return 2
-    return asyncio.run(run(args.input.read_text(encoding="utf-8"), as_of_datetime(args.as_of)))
+    return asyncio.run(run(args.input.read_text(encoding="utf-8"), as_of_datetime(args.as_of), args.out))
 
 
 if __name__ == "__main__":
