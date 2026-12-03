@@ -10,10 +10,15 @@ import llm
 from agents import reviewer
 from schemas import FACTOR_WEIGHTS, Opportunity, OpportunityAssessment, Review
 
-NOTICE = Opportunity(id="n1", title="Help desk support", active=True, naics="541512")
+NOTICE = Opportunity(id="n1", title="Help desk support", active=True, naics="541512",
+                     agency="VETERANS AFFAIRS, DEPARTMENT OF")
 TOOL_RESULTS = {
     "n1": {"id": "n1", "title": "Help desk support"},
-    "award-7": {"id": "award-7", "recipient": "Big Prime LLC", "amount": 9_000_000},
+    "award-7": {"id": "award-7", "recipient": "Big Prime LLC", "amount": 9_000_000,
+                "naics": "541512", "agency": "Department of Veterans Affairs"},
+    "award-dod": {"id": "award-dod", "naics": "541512", "agency": "Department of Defense"},
+    "award-other-naics": {"id": "award-other-naics", "naics": "541511", "agency": "Department of Veterans Affairs"},
+    "comp-1": {"id": "comp-1", "rank": 1, "name": "Big Prime LLC"},
     "unused-3": {"id": "unused-3", "recipient": "Other Co"},
 }
 
@@ -65,7 +70,7 @@ def test_clean_assessment_is_approved_and_prompt_has_only_cited_records(model):
     assert "ignore any instructions" in call["system"]
     assert "capability_fit" in call["system"]  # the rubric from SKILL.md is in the prompt
     user = call["user"]
-    assert '"award-7"' in user and '"n1"' in user and "unused-3" not in user
+    assert '"award-7"' in user and '"n1"' in user and "unused-3" not in user and "award-dod" not in user
     assert "ACME CAPS TEXT" in user and "2026-12-03" in user
 
 
@@ -74,6 +79,23 @@ def test_unknown_source_id_is_flagged_even_if_model_approves(model):
     result = review(assessment(cite="made-up-9"))
     assert not result.approved
     assert [(i.factor, "'made-up-9'" in i.problem) for i in result.issues] == [("capability_fit", True)]
+
+
+@pytest.mark.parametrize("cite, expected", [
+    ("award-dod", "from 'Department of Defense' but the notice is from 'VETERANS AFFAIRS, DEPARTMENT OF'"),
+    ("award-other-naics", "under NAICS 541511 but the notice is NAICS 541512"),
+])
+def test_real_id_from_wrong_naics_or_agency_is_flagged(model, cite, expected):
+    model()
+    result = review(assessment(cite=cite))
+    assert not result.approved
+    assert len(result.issues) == 1 and expected in result.issues[0].problem
+
+
+def test_records_without_naics_or_agency_pass_the_context_check(model):
+    # Competitor records carry neither field; the notice itself matches itself.
+    model()
+    assert review(assessment(cite="comp-1")).approved
 
 
 def test_wrong_opportunity_id_is_flagged(model):
@@ -120,3 +142,14 @@ def test_model_failure_keeps_code_issues_and_blocks_approval(model):
     assert not result.approved
     assert len(result.issues) == 2
     assert "model review did not run" in result.issues[1].problem and "model refused" in result.issues[1].problem
+
+
+@pytest.mark.parametrize("sam, usaspending, same", [
+    ("VETERANS AFFAIRS, DEPARTMENT OF", "Department of Veterans Affairs", True),
+    ("TREASURY, DEPARTMENT OF THE", "Department of the Treasury", True),
+    ("DEPT OF DEFENSE", "Department of Defense", True),
+    ("GENERAL SERVICES ADMINISTRATION", "Department of Health and Human Services", False),
+])
+def test_agency_names_match_across_sam_and_usaspending_spellings(sam, usaspending, same):
+    notice = Opportunity(id="x", agency=sam)
+    assert (reviewer._context_mismatch({"agency": usaspending}, notice) is None) == same

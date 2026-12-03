@@ -3,8 +3,9 @@
 Two layers, and the assessment is approved only if neither finds a problem:
 
   (a) Code checks, no model. Every evidence source_id must be a record the worker saw
-      (a key of tool_results) or "capabilities"; the assessment must be about this notice;
-      each risk must name a source id.
+      (a key of tool_results) or "capabilities"; a cited award must be for the notice's
+      NAICS and agency (a real id from the wrong context is still wrong evidence); the
+      assessment must be about this notice; each risk must name a source id.
   (b) One model call. For each rating, is the quote supported by the record it cites,
       and does the rating fit the anchors in skills/bid-no-bid/SKILL.md? The model sees
       only the records the assessment cites, so the prompt stays small.
@@ -71,6 +72,12 @@ def code_checks(
                     problem=f"cites {e.source_id!r}, which is not a tool-result id you saw; "
                             f"cite a real record id or {CAPABILITIES_ID!r}, or set the rating to null",
                 ))
+            elif problem := _context_mismatch(tool_results.get(e.source_id), notice):
+                issues.append(ReviewIssue(
+                    factor=r.factor,
+                    problem=f"cites {e.source_id!r}, {problem}; cite records for this notice's "
+                            f"NAICS and agency, or set the rating to null",
+                ))
 
     for risk in assessment.risks:
         if not any(_mentions(risk, i) for i in valid_ids):
@@ -79,6 +86,30 @@ def code_checks(
                 problem=f"risk {risk!r} names no source id; add the id of the record it comes from",
             ))
     return issues
+
+
+# Words that differ between SAM.gov ("DEFENSE, DEPARTMENT OF", "DEPT OF DEFENSE") and
+# USAspending ("Department of Defense") agency names without changing which agency it is.
+_AGENCY_FILLER = {"department", "dept", "of", "the", "u.s.", "us"}
+
+
+def _agency_words(name: str) -> set[str]:
+    return {w for w in re.split(r"[\s,]+", name.lower()) if w and w not in _AGENCY_FILLER}
+
+
+def _context_mismatch(record: dict | None, notice: Opportunity) -> str | None:
+    """For a record that carries naics/agency (award records do), say how it differs from the notice.
+
+    Competitor records carry neither field, so they pass; fields missing on either side pass too.
+    """
+    if not record:
+        return None
+    rec_naics, rec_agency = record.get("naics"), record.get("agency")
+    if rec_naics and notice.naics and rec_naics != notice.naics:
+        return f"a record under NAICS {rec_naics} but the notice is NAICS {notice.naics}"
+    if rec_agency and notice.agency and _agency_words(rec_agency) != _agency_words(notice.agency):
+        return f"a record from {rec_agency!r} but the notice is from {notice.agency!r}"
+    return None
 
 
 def _mentions(text: str, record_id: str) -> bool:
