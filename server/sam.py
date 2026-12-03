@@ -87,11 +87,11 @@ def trim_opportunity(raw: dict[str, Any]) -> dict[str, Any]:
         "office": path[-1] if len(path) > 1 else None,
         "type": raw.get("type"),
         "posted_date": raw.get("postedDate"),
-        "response_deadline": raw.get("responseDeadLine"),
+        "response_deadline": raw.get("responseDeadLine") or None,  # SAM sometimes sends ""
         "naics": raw.get("naicsCode"),
         "psc": raw.get("classificationCode"),
         "set_aside": raw.get("typeOfSetAsideDescription"),
-        "set_aside_code": raw.get("typeOfSetAside"),
+        "set_aside_code": raw.get("typeOfSetAside") or None,
         "active": raw.get("active") == "Yes",
         "place_of_performance": _place(raw),
         "url": raw.get("uiLink"),

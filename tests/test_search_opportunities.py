@@ -108,6 +108,12 @@ def test_trim_opportunity_handles_missing_optional_fields():
     assert t["active"] is False
 
 
+def test_trim_opportunity_turns_empty_strings_into_none():
+    # SAM sends "" for some missing deadlines/set-asides; "" would fail datetime parsing downstream.
+    t = sam.trim_opportunity({"noticeId": "x", "responseDeadLine": "", "typeOfSetAside": ""})
+    assert t["response_deadline"] is None and t["set_aside_code"] is None
+
+
 # --- tool behavior -------------------------------------------------------
 
 
