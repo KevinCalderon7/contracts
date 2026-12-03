@@ -30,6 +30,8 @@ def test_offline_fixture_returns_ranked_competitors_with_ids(args):
     for c in comps:
         assert c["id"] and c["name"]
         assert c["url"].endswith(f"/recipient/{c['id']}/latest")
+        assert c["naics"] == "541512"
+        assert c["agency"] == args.get("agency")
     assert len({c["id"] for c in comps}) == 10
     assert "hint" not in out
 
@@ -65,12 +67,13 @@ def test_empty_results_include_a_hint(tmp_path, monkeypatch):
 
 
 def test_trim_recipient_falls_back_to_uei_then_name_for_id():
-    with_uei = usaspending.trim_recipient({"recipient_id": None, "uei": "ABC123", "name": "X"}, rank=1)
+    with_uei = usaspending.trim_recipient({"recipient_id": None, "uei": "ABC123", "name": "X"}, 1, "541512", None)
     assert with_uei["id"] == "UEI:ABC123"
     assert with_uei["url"] is None
-    name_only = usaspending.trim_recipient({"name": "MULTIPLE RECIPIENTS", "amount": 5.0}, rank=2)
+    name_only = usaspending.trim_recipient({"name": "MULTIPLE RECIPIENTS", "amount": 5.0}, 2, "5415", VA)
     assert name_only["id"] == "NAME:MULTIPLE RECIPIENTS"
     assert name_only["rank"] == 2
+    assert (name_only["naics"], name_only["agency"]) == ("5415", VA)
 
 
 def test_filters_are_shared_with_award_search():

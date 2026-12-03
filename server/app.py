@@ -220,10 +220,11 @@ async def get_top_competitors(
     Example:
         get_top_competitors(naics="541512", limit=3)
         -> {"competitors": [{"id": "0a1b2c...-C", "rank": 1, "name": "LEIDOS, INC.",
-            "uei": "...", "amount": 1234567890.12, "url": "https://www.usaspending.gov/recipient/..."}],
+            "uei": "...", "amount": 1234567890.12, "naics": "541512", "agency": null, "url": "https://www.usaspending.gov/recipient/..."}],
             "has_more": true, ...}
 
-    `amount` is total obligated contract dollars in the window. Cite competitors by their `id`.
+    `amount` is total obligated contract dollars in the window. `naics` and `agency` echo the
+    query filters the ranking covers (agency is null for all agencies). Cite competitors by their `id`.
     """
     naics = naics.strip()
     agency = agency.strip() if agency and agency.strip() else None
@@ -254,7 +255,7 @@ async def get_top_competitors(
 
     raw = result.data
     competitors = [
-        usaspending.trim_recipient(r, rank) for rank, r in enumerate(raw.get("results", []), start=1)
+        usaspending.trim_recipient(r, rank, naics, agency) for rank, r in enumerate(raw.get("results", []), start=1)
     ]
     out: dict[str, Any] = {
         "source": "USAspending.gov",
