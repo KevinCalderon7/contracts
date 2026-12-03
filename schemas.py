@@ -62,3 +62,17 @@ class Opportunity(BaseModel):
     active: bool = False
     place_of_performance: str | None = None
     url: str | None = None
+
+
+class FitPick(BaseModel):
+    """One notice the ranking model thinks fits the company, with its reason."""
+
+    id: str = Field(description="The notice id, copied exactly from the list you were given")
+    fit: Literal["strong", "moderate"]
+    reason: str = Field(description="One sentence: which company capability matches which part of the notice")
+
+
+class FitRanking(BaseModel):
+    """Model output for the ranking step: best fit first. Notices that fit poorly are left out."""
+
+    picks: list[FitPick]

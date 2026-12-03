@@ -31,9 +31,13 @@ async def run(capabilities: str, now: datetime) -> int:
         f"Found {len(result.opportunities)} notices; {len(result.filtered.kept)} pass the filters "
         f"as of {now.date()}; {len(result.filtered.rejected)} rejected."
     )
-    print("Shortlist:")
-    for o in result.shortlist:
-        print(f"  [{o.id}] {o.type} | due {o.response_deadline:%Y-%m-%d} | {o.set_aside or 'unrestricted'} | {o.title}")
+    print(f"Shortlist (ranked by {result.ranking.source}):")
+    for r in result.ranking.ranked:
+        o = r.opportunity
+        print(f"  [{o.id}] {r.fit} fit | {o.type} | due {o.response_deadline:%Y-%m-%d} | {o.title}")
+        print(f"      why: {r.reason}")
+    for note in result.ranking.notes:
+        print(f"  note: {note}")
     print(f"Log: {runlog.LOGS_DIR / (run_id + '.jsonl')}")
     print("(Research workers, scoring, reviewer and brief are not implemented yet.)", file=sys.stderr)
     return 0

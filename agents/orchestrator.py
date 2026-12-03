@@ -1,15 +1,16 @@
-"""Orchestrator: capabilities statement -> CompanyProfile -> SAM.gov search -> filters -> top 5.
+"""Orchestrator: capabilities statement -> CompanyProfile -> SAM.gov search -> filters -> fit ranking -> top 5.
 
-Only one step uses a model: reading the free-text capabilities statement into a
-validated CompanyProfile. Searching, filtering and shortlisting are plain code, so
-they are reproducible and easy to explain.
+Two steps use a model: reading the free-text capabilities statement into a validated
+CompanyProfile, and ranking the filtered notices by fit (agents/ranker.py). Searching
+and filtering are plain code, so which notices are even eligible is reproducible.
 """
 
 from dataclasses import dataclass, field
 from datetime import datetime
 
 import llm
-from agents.filters import FilterResult, apply_filters, shortlist
+from agents import ranker
+from agents.filters import FilterResult, apply_filters
 from agents.mcp_client import ToolCallError, ToolClient
 from schemas import CompanyProfile, Opportunity
 
@@ -35,8 +36,12 @@ class OrchestratorResult:
     profile: CompanyProfile
     opportunities: list[Opportunity]
     filtered: FilterResult
-    shortlist: list[Opportunity]
+    ranking: ranker.RankResult
     search_errors: dict[str, str] = field(default_factory=dict)  # naics -> tool error
+
+    @property
+    def shortlist(self) -> list[Opportunity]:
+        return [r.opportunity for r in self.ranking.ranked]
 
 
 async def extract_profile(capabilities: str, run_id: str) -> CompanyProfile:
@@ -68,10 +73,11 @@ async def run(capabilities: str, tools: ToolClient, run_id: str, now: datetime) 
     profile = await extract_profile(capabilities, run_id)
     opportunities, errors = await search(profile, tools)
     filtered = apply_filters(opportunities, profile, now)
+    ranking = await ranker.rank(capabilities, profile, filtered.kept, run_id)
     return OrchestratorResult(
         profile=profile,
         opportunities=opportunities,
         filtered=filtered,
-        shortlist=shortlist(filtered.kept),
+        ranking=ranking,
         search_errors=errors,
     )

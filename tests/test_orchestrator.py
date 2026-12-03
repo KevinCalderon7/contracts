@@ -2,6 +2,7 @@
 
 import asyncio
 import json
+import re
 from datetime import datetime, timezone
 
 import pytest
@@ -11,7 +12,7 @@ import llm
 import runlog
 from agents import orchestrator
 from agents.mcp_client import ToolCallError, ToolClient
-from schemas import CompanyProfile
+from schemas import CompanyProfile, FitRanking
 
 NOW = datetime(2026, 12, 1, 12, 0, tzinfo=timezone.utc)
 ACME = CompanyProfile(
@@ -24,14 +25,18 @@ ACME = CompanyProfile(
 
 @pytest.fixture
 def fake_profile(monkeypatch, tmp_path):
-    """Replace the one model call with a fake that returns `profile`; logs go to tmp_path."""
+    """Fake both model calls: the profile step returns `profile`; the ranking step picks the
+    first 3 notices it is shown. Logs go to tmp_path."""
     monkeypatch.setattr(runlog, "LOGS_DIR", tmp_path)
     seen = {}
 
     def install(profile: CompanyProfile):
         async def fake_complete_json(**kwargs):
-            seen.update(kwargs)
-            return profile
+            seen[kwargs["agent"]] = kwargs
+            if kwargs["schema"] is CompanyProfile:
+                return profile
+            ids = re.findall(r'"id": "([^"]+)"', kwargs["user"])
+            return FitRanking(picks=[{"id": i, "fit": "strong", "reason": "test"} for i in ids[:3]])
 
         monkeypatch.setattr(llm, "complete_json", fake_complete_json)
         return seen
@@ -51,11 +56,12 @@ def test_end_to_end_over_real_mcp_server(fake_profile, tmp_path):
     seen = fake_profile(ACME)
     result = run("Acme does cloud migration.")
 
-    assert seen["schema"] is CompanyProfile
-    assert "<capabilities_statement>\nAcme does cloud migration.\n</capabilities_statement>" == seen["user"]
+    assert seen["orchestrator"]["schema"] is CompanyProfile
+    assert seen["orchestrator"]["user"] == "<capabilities_statement>\nAcme does cloud migration.\n</capabilities_statement>"
     assert len(result.opportunities) == 75 and result.search_errors == {}
     assert len(result.filtered.kept) == 18
-    assert len(result.shortlist) == 5
+    assert result.ranking.source == "model" and len(result.shortlist) == 3
+    assert {o.id for o in result.shortlist} <= {o.id for o in result.filtered.kept}
 
     tool_lines = [json.loads(line) for line in (tmp_path / "run1.jsonl").read_text().splitlines()]
     assert [line["args"]["naics"] for line in tool_lines] == ACME.naics
