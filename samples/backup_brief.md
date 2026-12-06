@@ -1,6 +1,6 @@
 # Bid/no-bid brief: Acme Digital Services, LLC
 
-As of 2026-11-30 12:00 UTC · Run `20261206T182740Z-833eff` · Log `logs\20261206T182740Z-833eff.jsonl`
+As of 2026-11-30 12:00 UTC · Run `20261206T190449Z-88a6fe` · Log `logs\20261206T190449Z-88a6fe.jsonl`
 
 > **A human makes the decision.** This brief ranks notices and recommends, but it does not decide. Ratings come from a model reading tool results; scores and recommendations are computed in code from those ratings. Every claim cites the record it came from in [brackets] (a notice, award or competitor id, or `capabilities` for the capabilities statement). Check the cited records before committing bid resources.
 
@@ -10,54 +10,13 @@ Company NAICS: 541512, 541511, 541519 · Set-asides held: SBA, SBP [capabilities
 
 | # | Notice | Recommendation | Score | Confidence | Deadline |
 |---|---|---|---|---|---|
-| 1 | Pharmacy Patient Workflow Tracking System [a256a1717dc74c16997a65128246ea88] | REVIEW | 56.2 | normal | 2026-12-09 (9 days) |
-| 2 | DA01--Appeals Innovation and Integration Services (AI2S) RFI (VA-27-00017929) [733942773e284c9b9efae3fe73b163f1] | NO-BID | 48.6 | normal | 2026-12-21 (21 days) |
-| 3 | Fountainhead [f3142a61940f44bea4117d2d2bae91fd] | NO-BID | 44.6 | normal | 2026-12-24 (24 days) |
-| 4 | D--Rapid Deployment, Operations & Sustainment Support [a6ddec3385a54a7b8373f35f08d23f37] | NO-BID | 41.2 | normal | 2026-12-04 (4 days) |
-| 5 | FIID Advanced Anti-Fraud and Risk-Modeling Proof of Concept [17878c50e7734edf9371b6c03f867aa5] | NO-BID | 40.0 | normal | 2026-12-11 (11 days) |
+| 1 | DA01--Appeals Innovation and Integration Services (AI2S) RFI (VA-27-00017929) [733942773e284c9b9efae3fe73b163f1] | NO-BID | 48.6 | normal | 2026-12-21 (21 days) |
+| 2 | Pharmacy Patient Workflow Tracking System [a256a1717dc74c16997a65128246ea88] | NO-BID | 45.8 | normal | 2026-12-09 (9 days) |
+| 3 | D--Rapid Deployment, Operations & Sustainment Support [a6ddec3385a54a7b8373f35f08d23f37] | NO-BID | 38.8 | normal | 2026-12-04 (4 days) |
+| 4 | FIID Advanced Anti-Fraud and Risk-Modeling Proof of Concept [17878c50e7734edf9371b6c03f867aa5] | NO-BID | 36.1 | normal | 2026-12-11 (11 days) |
+| 5 | Fountainhead [f3142a61940f44bea4117d2d2bae91fd] | INSUFFICIENT_EVIDENCE | — | low (3 factors unrated) | 2026-12-24 (24 days) |
 
-## 1. Pharmacy Patient Workflow Tracking System [a256a1717dc74c16997a65128246ea88]
-
-**Recommendation: REVIEW** · Score: 56.2 / 100 · Confidence: normal
-
-- Agency: HEALTH AND HUMAN SERVICES, DEPARTMENT OF / NAVAJO AREA INDIAN HEALTH SVC [a256a1717dc74c16997a65128246ea88]
-- Type: Solicitation · Solicitation: 75H71027Q00004 [a256a1717dc74c16997a65128246ea88]
-- Response deadline: 2026-12-09 (9 days) [a256a1717dc74c16997a65128246ea88]
-- NAICS 541512 · Set-aside: Small Business Set Aside - Total [a256a1717dc74c16997a65128246ea88]
-- Why it was shortlisted: Small business set-aside pharmacy patient workflow tracking system at IHS fits Acme's custom application development and prior health-agency system modernization experience. [capabilities] [a256a1717dc74c16997a65128246ea88]
-- SAM.gov: https://sam.gov/workspace/contract/opp/a256a1717dc74c16997a65128246ea88/view
-
-**What they are buying:** Navajo Area Indian Health Service is soliciting a Pharmacy Patient Workflow Tracking System, performed in Gallup, NM. It is a small business total set-aside under NAICS 541512 and PSC 7E20, which is an IT and software development services code. The notice gives no scope detail or value, so the buy looks like a custom workflow application. [a256a1717dc74c16997a65128246ea88]
-
-| Factor | Weight | Rating | Evidence | Rationale |
-|---|---|---|---|---|
-| capability_fit | 30 | 3/4 | Pharmacy Patient Workflow Tracking System, NAICS 541512, PSC 7E20. [a256a1717dc74c16997a65128246ea88]<br>Core competencies include custom web and API development, data engineering and dashboards, and cloud modernization; 541512 is the primary NAICS. [capabilities] | A workflow tracking system most likely fits custom application development, but the notice has no scope detail, so pharmacy-specific or EHR integration needs are unconfirmed. |
-| past_performance | 20 | 3/4 | Prime on an $8.2M veterans health scheduling system modernization (2021-2024), plus a $2.1M dashboards contract. [capabilities] | Comparable healthcare application work at a similar or larger size, but nothing specific to pharmacy or clinical workflow tracking. |
-| competition | 15 | 1/4 | Accenture Federal Services is ranked #2 for HHS 541512 with about $739M in awards, and the top-10 list is made up of large recipients. [d41a6b8a-9d6a-0d28-7e24-989e31731aad-C]<br>Sparksoft Corporation received a $468,974 HRSA delivery order for National Practitioner Data Bank customer service and program operations support. [CONT_AWD_75R60227F80003_7526_47QTCC26DW042_4732] | Large primes dominate HHS 541512 spending, and the small business set-aside removes only some of them; no incumbent for this requirement is identified in the data. |
-| set_aside_advantage | 10 | 2/4 | Set aside: Small Business Set Aside - Total (SBA). [a256a1717dc74c16997a65128246ea88] | A total small business set-aside matches the company's status, but it does not narrow the field beyond other small businesses. |
-| contract_value_fit | 10 | 3/4 | Digital Management LLC received a CDC delivery order of $3,696,255.71 for application hosting services. [CONT_AWD_75D30127F21764_7523_47QTCK18D0019_4732]<br>HRSA delivery order of $468,974 for customer service and program operations support. [CONT_AWD_75R60227F80003_7526_47QTCC26DW042_4732]<br>Typical deal size is $500K to $10M. [capabilities] | The notice states no value. Recent HHS 541512 orders of roughly $0.5M to $3.7M fall within or near the company's typical range, but this is an estimate. |
-| timeline_feasibility | 10 | 1/4 | Solicitation posted 2026-11-25 with response deadline 2026-12-09, which is 9 days from today. [a256a1717dc74c16997a65128246ea88] | Nine days is just under the 10-29 day anchor for a full solicitation response, so there is very little time to write a strong proposal. |
-| agency_familiarity | 5 | 0/4 | Past customers are a veterans health agency, an Interior bureau and a defense logistics office; none is HHS or IHS. [capabilities] | The company has no listed history with HHS or Indian Health Service. |
-
-**Risks**
-
-- Only 9 days remain to respond to a full solicitation (a256a1717dc74c16997a65128246ea88).
-- The company has no HHS or IHS past performance (capabilities).
-- Large primes dominate HHS 541512 awards (d41a6b8a-9d6a-0d28-7e24-989e31731aad-C).
-- The notice gives no scope or value detail, so the fit and size estimates are provisional (a256a1717dc74c16997a65128246ea88).
-
-**Open questions for the capture manager**
-
-- Read the full solicitation on SAM.gov to find the actual scope, such as EHR/RPMS integration, clearance, hosting and security requirements.
-- Is there an incumbent or an existing pharmacy tracking system at Navajo Area IHS?
-- What is the estimated value, and is it a firm-fixed-price quote under simplified procedures?
-- Can the team produce a compliant quote in 9 days, including Gallup, NM on-site needs?
-
-**Reviewer:** NOT approved: check these before relying on this notice's ratings
-
-- competition: The Accenture quote claims the HHS 541512 top-10 list is made up of large recipients, but the record only shows Accenture at rank 2 with $738,762,896.95, so remove that claim or cite records that show the other top recipients.
-
-## 2. DA01--Appeals Innovation and Integration Services (AI2S) RFI (VA-27-00017929) [733942773e284c9b9efae3fe73b163f1]
+## 1. DA01--Appeals Innovation and Integration Services (AI2S) RFI (VA-27-00017929) [733942773e284c9b9efae3fe73b163f1]
 
 **Recommendation: NO-BID** · Score: 48.6 / 100 · Confidence: normal
 
@@ -65,159 +24,202 @@ Company NAICS: 541512, 541511, 541519 · Set-asides held: SBA, SBP [capabilities
 - Type: Sources Sought · Solicitation: 36C10B27Q0141 [733942773e284c9b9efae3fe73b163f1]
 - Response deadline: 2026-12-21 (21 days) [733942773e284c9b9efae3fe73b163f1]
 - NAICS 541519 · Set-aside: none (full and open) [733942773e284c9b9efae3fe73b163f1]
-- Why it was shortlisted: VA Appeals Innovation and Integration Services (PSC DA01) aligns with Acme's VA scheduling modernization on AWS GovCloud plus custom web/API development and DevSecOps. [capabilities] [733942773e284c9b9efae3fe73b163f1]
+- Why it was shortlisted: VA appeals innovation and integration services (DA01) match Acme's VA scheduling modernization on AWS GovCloud plus its custom web/API development and DevSecOps skills. [capabilities] [733942773e284c9b9efae3fe73b163f1]
 - SAM.gov: https://sam.gov/workspace/contract/opp/733942773e284c9b9efae3fe73b163f1/view
 
 Score is rescaled over the rated factors (90/100 of the weight). Unrated: contract_value_fit.
 
-**What they are buying:** VA's Technology Acquisition Center (NJ) has posted a Sources Sought/RFI for Appeals Innovation and Integration Services (AI2S) under PSC DA01 and NAICS 541519. The notice has no description. The title suggests IT modernization and integration for the VA appeals process. The notice only gathers market information and does not solicit a proposal. [733942773e284c9b9efae3fe73b163f1]
+**What they are buying:** The VA Technology Acquisition Center NJ posted a Sources Sought/RFI titled Appeals Innovation and Integration Services (AI2S), under PSC DA01 and NAICS 541519. The notice text gives no scope, value or set-aside. The title suggests IT innovation and integration work supporting VA appeals. [733942773e284c9b9efae3fe73b163f1]
 
 | Factor | Weight | Rating | Evidence | Rationale |
 |---|---|---|---|---|
-| capability_fit | 30 | 2/4 | Title is 'Appeals Innovation and Integration Services (AI2S) RFI' with PSC code DA01, and no detailed scope is shown. [733942773e284c9b9efae3fe73b163f1]<br>Core competencies include cloud modernization, custom web/API development, DevSecOps and data engineering for program offices. [capabilities] | The title suggests software modernization and integration that overlap Acme's strengths, but the scope is undocumented and may need a teaming partner, so I rated it a cautious 2. |
-| past_performance | 20 | 3/4 | Prime on an $8.2M VA scheduling system modernization (2021-2024) and a $2.1M defense data dashboards contract. [capabilities] | Acme has relevant prime modernization work at VA, but not specifically appeals or case-management systems, and the size of this requirement is unknown. |
-| competition | 15 | 1/4 | V3GATE, LLC is the top VA recipient under NAICS 541519 with about $1.42B. [d46ad2a7-ed19-9535-4f24-787705845610-C]<br>THUNDERCAT TECHNOLOGY ranks second at about $785M. [dbceb126-f729-60e7-d55a-ba235f519653-C] | The top VA 541519 recipients have hundreds of millions to $1.4B in obligations, which points to a field dominated by high-volume awardees, but these records do not identify an incumbent for this work, so I rated it 1 rather than 0. |
-| set_aside_advantage | 10 | 0/4 | set_aside is null, so no set-aside is listed and the notice appears to be unrestricted. [733942773e284c9b9efae3fe73b163f1] | With no set-aside, Acme gets no competitive advantage, though a sources-sought response could still influence whether one is applied later. |
-| contract_value_fit | 10 | null | — | The notice gives no value, and the recent VA 541519 awards in the market data are mostly small license and subscription buys that don't indicate a likely value for this requirement. |
-| timeline_feasibility | 10 | 3/4 | Sources Sought notice with a response deadline of 2026-12-21, which is 21 days away. [733942773e284c9b9efae3fe73b163f1] | A sources-sought response needs only a capability statement, and 21 days is enough to write one. |
-| agency_familiarity | 5 | 2/4 | Acme was prime on a veterans health agency scheduling system modernization from 2021 to 2024. [capabilities]<br>The buying office is the Technology Acquisition Center NJ (36C10B) at the Department of Veterans Affairs. [733942773e284c9b9efae3fe73b163f1] | Acme has worked for VA, but with the health agency and not the Technology Acquisition Center that is buying here, which fits the same-department, different-sub-agency anchor of 2. |
+| capability_fit | 30 | 2/4 | Title is 'Appeals Innovation and Integration Services (AI2S) RFI', PSC DA01, with no detailed scope shown. [733942773e284c9b9efae3fe73b163f1]<br>Core competencies include custom web/API development, data engineering and dashboards, and DevSecOps. [capabilities] | The title suggests the work overlaps with the company's development and integration skills, but with no scope statement, only partial overlap can be confirmed. |
+| past_performance | 20 | 3/4 | Prime on a $8.2M veterans health agency scheduling system modernization (2021-2024), plus a $2.1M defense logistics dashboards contract. [capabilities] | The company has comparable-size prime work for a veterans agency, but the scope of AI2S is not known, so the match is not confirmed. |
+| competition | 15 | 1/4 | V3GATE, LLC is the top recipient for NAICS 541519 at VA, with about $1.42B in awards. [d46ad2a7-ed19-9535-4f24-787705845610-C]<br>THUNDERCAT TECHNOLOGY, LLC is ranked second at VA for this NAICS, with about $785M. [dbceb126-f729-60e7-d55a-ba235f519653-C] | The top recipients in this NAICS at VA hold very large award totals, and no incumbent for AI2S is identified in the records, so the field looks tough but is not confirmed. |
+| set_aside_advantage | 10 | 0/4 | The notice lists no set-aside (set_aside is null). [733942773e284c9b9efae3fe73b163f1] | No set-aside is listed, so the notice gives the company no advantage; a later solicitation could differ. |
+| contract_value_fit | 10 | null | — | The notice states no value, and the sampled VA 541519 awards (mostly small license and subscription buys) do not support an estimate for AI2S. |
+| timeline_feasibility | 10 | 3/4 | Sources Sought posted 2026-11-24 with a response deadline of 2026-12-21, which is 21 days away. [733942773e284c9b9efae3fe73b163f1] | Only a capability response is needed, and 21 days is enough, which matches the computed anchor of 3 or 4. |
+| agency_familiarity | 5 | 2/4 | The company was prime on a veterans health agency scheduling system modernization from 2021 to 2024. [capabilities]<br>The buyer is the Department of Veterans Affairs, Technology Acquisition Center NJ. [733942773e284c9b9efae3fe73b163f1] | The capabilities statement names only a generic veterans health agency and not this VA office or sub-agency as a customer, which fits the anchor of 2 (same department, different sub-agency). |
 
 **Risks**
 
-- Scope is undocumented, so the fit with Acme's capabilities is a guess from the title alone (733942773e284c9b9efae3fe73b163f1).
-- The notice appears unrestricted, and the top VA 541519 recipients are very high-volume awardees (d46ad2a7-ed19-9535-4f24-787705845610-C).
-- A future solicitation could be much larger than Acme's typical $500K-$10M range, but no value is stated (capabilities).
+- Large recipients dominate VA NAICS 541519 awards (V3GATE, LLC id d46ad2a7-ed19-9535-4f24-787705845610-C).
+- No set-aside is listed, so the work may be full and open (notice 733942773e284c9b9efae3fe73b163f1).
+- The notice gives no scope or value, so fit and size are uncertain (notice 733942773e284c9b9efae3fe73b163f1).
 
 **Open questions for the capture manager**
 
-- Does the full SAM.gov notice or its attachments give a scope, estimated value or planned set-aside for AI2S?
-- Is there an incumbent for the current VA appeals IT support?
-- Would a teaming partner be needed for appeals-specific systems or integrations?
-- Is a sources-sought response worthwhile to shape a possible small business set-aside?
+- What is the AI2S scope, expected value and contract vehicle in the full RFI document on SAM.gov?
+- Is there an incumbent for VA appeals IT work?
+- Will a set-aside be used for the follow-on solicitation?
+- Does the company's past performance for a veterans health agency count as the same VA customer?
 
 **Reviewer:** NOT approved: check these before relying on this notice's ratings
 
-- contract_value_fit: The rationale says recent VA 541519 awards are 'mostly small license and subscription buys', but no award-history record in cited_records says this, so remove that claim and say only that the notice gives no value and no cited evidence supports an estimate.
+- contract_value_fit: The rationale cites 'sampled VA 541519 awards (mostly small license and subscription buys)', but no such awards are in the cited records, which show only two recipients with $1.42B and $785M totals; remove that claim and just say the notice states no value and no award evidence supports an estimate.
 
-## 3. Fountainhead [f3142a61940f44bea4117d2d2bae91fd]
+## 2. Pharmacy Patient Workflow Tracking System [a256a1717dc74c16997a65128246ea88]
 
-**Recommendation: NO-BID** · Score: 44.6 / 100 · Confidence: normal
+**Recommendation: NO-BID** · Score: 45.8 / 100 · Confidence: normal
 
-- Agency: JUSTICE, DEPARTMENT OF / HEADQUATERS [f3142a61940f44bea4117d2d2bae91fd]
-- Type: Sources Sought · Solicitation: 15DDHQ-27-RFI-FABT02 [f3142a61940f44bea4117d2d2bae91fd]
-- Response deadline: 2026-12-24 (24 days) [f3142a61940f44bea4117d2d2bae91fd]
-- NAICS 541512 · Set-aside: Small Business Set Aside - Total [f3142a61940f44bea4117d2d2bae91fd]
-- Why it was shortlisted: DOJ small business set-aside IT development/operations notice (PSC DA01) fits Acme's small business status and DevSecOps, cloud and custom development capabilities. [capabilities] [f3142a61940f44bea4117d2d2bae91fd]
-- SAM.gov: https://sam.gov/workspace/contract/opp/f3142a61940f44bea4117d2d2bae91fd/view
+- Agency: HEALTH AND HUMAN SERVICES, DEPARTMENT OF / NAVAJO AREA INDIAN HEALTH SVC [a256a1717dc74c16997a65128246ea88]
+- Type: Solicitation · Solicitation: 75H71027Q00004 [a256a1717dc74c16997a65128246ea88]
+- Response deadline: 2026-12-09 (9 days) [a256a1717dc74c16997a65128246ea88]
+- NAICS 541512 · Set-aside: Small Business Set Aside - Total [a256a1717dc74c16997a65128246ea88]
+- Why it was shortlisted: A small-business set-aside for a patient workflow tracking system lines up with Acme's custom application development and health-sector past performance, though it may turn out to be a product buy. [capabilities] [a256a1717dc74c16997a65128246ea88]
+- SAM.gov: https://sam.gov/workspace/contract/opp/a256a1717dc74c16997a65128246ea88/view
 
-Score is rescaled over the rated factors (70/100 of the weight). Unrated: capability_fit.
+Score is rescaled over the rated factors (90/100 of the weight). Unrated: contract_value_fit.
 
-**What they are buying:** DOJ Headquarters has posted a Sources Sought/RFI titled "Fountainhead" under NAICS 541512 and PSC DA01. It is a total small business set-aside. The notice gives no scope description, value or place of performance, so the actual requirement is unclear. [f3142a61940f44bea4117d2d2bae91fd]
+**What they are buying:** Navajo Area Indian Health Service is soliciting a Pharmacy Patient Workflow Tracking System, with work performed in Gallup, NM. It is a total small business set-aside under NAICS 541512. The notice gives only a title, with no scope or value detail. [a256a1717dc74c16997a65128246ea88]
 
 | Factor | Weight | Rating | Evidence | Rationale |
 |---|---|---|---|---|
-| capability_fit | 30 | null | — | The notice gives only a title, NAICS 541512 and PSC DA01, with no scope description. Capability fit cannot be rated until the RFI documents are read. |
-| past_performance | 20 | 2/4 | Past performance includes an $8.2M cloud modernization prime contract, a $4.5M help desk subcontract and a $2.1M dashboards prime contract. [capabilities] | The work is related IT, but the scope of this notice is unknown, so comparability cannot be confirmed. |
-| competition | 15 | 1/4 | Accenture Federal Services is the top-ranked DOJ recipient for 541512 at about $329M. [d41a6b8a-9d6a-0d28-7e24-989e31731aad-C]<br>Leidos is the second-ranked DOJ recipient for 541512 at about $288M. [e77c753b-6638-3d5b-442e-c1225ca669d6-C] | Large primes dominate DOJ 541512 spending, and no incumbent for this requirement is identified. The small business set-aside removes some of those large firms from this competition. |
-| set_aside_advantage | 10 | 2/4 | The set-aside is "Small Business Set Aside - Total" (SBA). [f3142a61940f44bea4117d2d2bae91fd] | A total small business set-aside narrows the field, but Acme holds no special certification that few others share. |
-| contract_value_fit | 10 | 2/4 | An FBI 541512 delivery order to Brytech is about $15.75M. [CONT_AWD_15F06727F0000041_1549_GS35F575AA_4732]<br>A Bureau of Prisons 541512 delivery order to BCT Partners is $10,000. [CONT_AWD_15B51427F00000046_1540_15BNAS21D00000087_1540] | The notice states no value, and the DOJ 541512 awards shown range from about $10K to about $15.75M, so the fit is uncertain. |
-| timeline_feasibility | 10 | 3/4 | This is a Sources Sought notice with a response deadline of 2026-12-24, 24 days from today. [f3142a61940f44bea4117d2d2bae91fd] | A sources-sought notice needs only a capability response, and 24 days is enough time for that. |
-| agency_familiarity | 5 | 0/4 | The listed customers are a veterans health agency, an Interior bureau and a defense logistics office, with no DOJ work. [capabilities] | Acme has no stated history with DOJ or any of its sub-agencies. |
+| capability_fit | 30 | 2/4 | Title is 'Pharmacy Patient Workflow Tracking System' under NAICS 541512, with no scope detail. [a256a1717dc74c16997a65128246ea88]<br>Core competencies include custom web and API development, data engineering and dashboards for program offices. [capabilities] | A workflow tracking system plausibly overlaps custom development and data work, but no named service matches it exactly and the scope is unclear, so a partial-overlap rating fits. |
+| past_performance | 20 | 3/4 | Prime on a veterans health agency scheduling system modernization (2021-2024, $8.2M) on AWS GovCloud. [capabilities] | Comparable healthcare application work at meaningful size exists, but nothing is a pharmacy workflow system, so it sits between the 2 and 4 anchors. |
+| competition | 15 | 1/4 | Serco Inc ranks 4th for HHS under NAICS 541512 with about $601M in awards. [89bcff2a-2813-19f6-92a5-47dd33313207-C]<br>General Dynamics Information Technology ranks 1st for HHS under NAICS 541512 with about $1.37B in awards. [455555be-773d-eab1-1e6b-7b94400b757e-C] | Two of the top HHS recipients for this NAICS, General Dynamics Information Technology (rank 1) and Serco (rank 4), have very large award totals, which points toward 0. The small-business set-aside restricts who can bid and no incumbent for this Indian Health Service requirement is shown, so I rate 1. |
+| set_aside_advantage | 10 | 2/4 | Set-aside is 'Small Business Set Aside - Total'. [a256a1717dc74c16997a65128246ea88] | A total small business set-aside matches the 2 anchor, and the company holds no narrower certification. |
+| contract_value_fit | 10 | null | — | The notice gives no contract value and the cited records give no basis for estimating one for this requirement, so I leave this unrated. |
+| timeline_feasibility | 10 | 1/4 | Solicitation with response deadline 2026-12-09, 9 days from today. [a256a1717dc74c16997a65128246ea88] | The code-computed anchor is 1: 9 days is between the 0 and 2 anchors for a solicitation that needs a full quote. |
+| agency_familiarity | 5 | 0/4 | Past customers listed are a veterans health agency, an Interior bureau and a defense logistics office, with no HHS or Indian Health Service work. [capabilities] | The capabilities statement names no history with HHS or the Indian Health Service. |
 
 **Risks**
 
-- Scope is undefined, so fit and past-performance comparability are unconfirmed (f3142a61940f44bea4117d2d2bae91fd).
-- Large primes such as Accenture and Leidos dominate DOJ 541512 spend (d41a6b8a-9d6a-0d28-7e24-989e31731aad-C).
-- Acme has no DOJ past performance listed (capabilities).
+- Only 9 days remain for a full solicitation response (a256a1717dc74c16997a65128246ea88).
+- Large primes dominate HHS NAICS 541512 awards (455555be-773d-eab1-1e6b-7b94400b757e-C).
+- The notice gives no scope detail, so capability fit is uncertain (a256a1717dc74c16997a65128246ea88).
 
 **Open questions for the capture manager**
 
-- What is the actual scope of "Fountainhead"? Check the SAM.gov attachments.
-- Is there an incumbent or an existing contract vehicle?
-- What are the estimated value and place of performance?
-- Are any security or clearance requirements likely to apply?
+- Read the full solicitation: is this custom development, a COTS or SaaS purchase, or an integration with an existing pharmacy system?
+- What are the estimated value and the evaluation criteria?
+- Is there an incumbent system or vendor at Navajo Area IHS?
+- Are there security, EHR integration (e.g. RPMS) or on-site requirements in Gallup, NM?
+- Is a teaming partner needed to meet the 9-day deadline?
 
 **Reviewer:** approved
 
-## 4. D--Rapid Deployment, Operations & Sustainment Support [a6ddec3385a54a7b8373f35f08d23f37]
+## 3. D--Rapid Deployment, Operations & Sustainment Support [a6ddec3385a54a7b8373f35f08d23f37]
 
-**Recommendation: NO-BID** · Score: 41.2 / 100 · Confidence: normal
+**Recommendation: NO-BID** · Score: 38.8 / 100 · Confidence: normal
 
 - Agency: INTERIOR, DEPARTMENT OF THE / BUREAU OF INDIAN AFFAIRS [a6ddec3385a54a7b8373f35f08d23f37]
 - Type: Sources Sought · Solicitation: DOIASAM270018 [a6ddec3385a54a7b8373f35f08d23f37]
 - Response deadline: 2026-12-04 (4 days) [a6ddec3385a54a7b8373f35f08d23f37]
 - NAICS 541519 · Set-aside: none (full and open) [a6ddec3385a54a7b8373f35f08d23f37]
-- Why it was shortlisted: Interior BIA IT operations and sustainment support (PSC DD01) matches Acme's ongoing Interior bureau help desk/field IT support past performance and ITIL-based Tier 1-3 operations. [capabilities] [a6ddec3385a54a7b8373f35f08d23f37]
+- Why it was shortlisted: Bureau of Indian Affairs operations and sustainment support builds on Acme's Interior bureau service desk work and its ITIL-based operations and Tier 1-3 support. [capabilities] [a6ddec3385a54a7b8373f35f08d23f37]
 - SAM.gov: https://sam.gov/workspace/contract/opp/a6ddec3385a54a7b8373f35f08d23f37/view
 
-**What they are buying:** The Bureau of Indian Affairs has posted a Sources Sought notice for "Rapid Deployment, Operations & Sustainment Support" (PSC DD01, NAICS 541519). The notice gives no scope detail or value. It looks like IT operations and sustainment support, and the agency is gauging market interest. [a6ddec3385a54a7b8373f35f08d23f37]
+**What they are buying:** The Bureau of Indian Affairs posted a Sources Sought notice titled "Rapid Deployment, Operations & Sustainment Support" under NAICS 541519 and PSC DD01. The notice gives no scope detail, value or place of performance, so the exact work is unclear. It is a market-research notice, and the response deadline is 4 days away. [a6ddec3385a54a7b8373f35f08d23f37]
 
 | Factor | Weight | Rating | Evidence | Rationale |
 |---|---|---|---|---|
-| capability_fit | 30 | 2/4 | Title is "Rapid Deployment, Operations & Sustainment Support" under NAICS 541519 with no detailed scope in the notice. [a6ddec3385a54a7b8373f35f08d23f37]<br>Lists 541519 as a NAICS code and offers DevSecOps, cloud migration, and Tier 1-3 IT service desk and operations. [capabilities] | Operations and sustainment support plausibly overlaps with the company's O&M and DevSecOps work, but the scope is unclear and 'rapid deployment' may need a partner. |
-| past_performance | 20 | 2/4 | Past work includes an $8.2M cloud scheduling modernization (prime) and a $4.5M Interior help desk and field IT support (subcontractor). [capabilities] | The related IT operations work is comparable in size, but none of it is a clear rapid-deployment and sustainment contract, so I rated it related. |
-| competition | 15 | 1/4 | Accenture Federal Services ranks #1 among Interior 541519 recipients at about $137.9M. [d41a6b8a-9d6a-0d28-7e24-989e31731aad-C]<br>CACI is ranked #3 among Interior 541519 recipients at about $78.6M. [28eee911-76af-7147-f760-4ec5f90bec2d-C]<br>Cyberstar holds a $2.17M BIA IT business support task order under the ITSS IDIQ. [CONT_AWD_140A1627F0130_1450_140A1624D0041_1450] | Large primes dominate Interior 541519 spending. BIA's own task orders go to ITSS IDIQ holders, which suggests an entrenched vendor pool. |
-| set_aside_advantage | 10 | 0/4 | The notice has no set-aside (set_aside is null). [a6ddec3385a54a7b8373f35f08d23f37] | No set-aside is shown, so the field is unrestricted and the company has no advantage. |
-| contract_value_fit | 10 | 3/4 | A comparable BIA/BIE IT business support task order was about $2.17M for 12 months. [CONT_AWD_140A1627F0130_1450_140A1624D0041_1450]<br>A BIA/BIE cybersecurity task order was about $1.2M for 6 months. [CONT_AWD_140A1627F0128_1450_140A1624D0036_1450]<br>Typical deal size is $500K to $10M. [capabilities] | Similar BIA awards run from about $1.2M to $2.2M, which falls within the company's typical range. The value of this notice is unknown. |
-| timeline_feasibility | 10 | 1/4 | Sources Sought posted 2026-11-25 with a response deadline of 2026-12-04, which is 4 days from today. [a6ddec3385a54a7b8373f35f08d23f37] | Fewer than 5 days remain, which is the 0 anchor. I rated it 1 because a sources-sought notice needs only a short capability response. |
-| agency_familiarity | 5 | 2/4 | The company is a subcontractor on an Interior bureau help desk and field IT support contract (2019-present), but the bureau is not named as BIA. [capabilities] | The company has Interior department experience, but the capabilities statement does not name BIA as a customer. |
+| capability_fit | 30 | 2/4 | The title is "Rapid Deployment, Operations & Sustainment Support" under NAICS 541519, with no scope description. [a6ddec3385a54a7b8373f35f08d23f37]<br>Acme lists 541519 as a NAICS code, plus DevSecOps, cloud modernization and ITIL-based service desk operations. [capabilities] | The operations and sustainment wording overlaps with Acme's services, but the notice has no scope detail, so I rated the fit as partial. |
+| past_performance | 20 | 2/4 | Past performance includes an Interior bureau help desk subcontract ($4.5M) and an $8.2M prime cloud modernization contract. [capabilities]<br>The notice does not describe scope or size, so comparability cannot be confirmed. [a6ddec3385a54a7b8373f35f08d23f37] | Acme has related operations and sustainment work, but without a scope description I cannot confirm it matches this requirement. |
+| competition | 15 | 1/4 | Accenture Federal Services is ranked first among 541519 recipients at Interior with $137,871,055.07. [d41a6b8a-9d6a-0d28-7e24-989e31731aad-C]<br>CACI, INC. - FEDERAL ranks third with $78,592,779.55 at Interior in 541519. [28eee911-76af-7147-f760-4ec5f90bec2d-C]<br>CYBERSTAR LLC received a BIA/BIE delivery order for IT business support services under the ITSS IDIQ ($2,170,866.13). [CONT_AWD_140A1627F0130_1450_140A1624D0041_1450] | The top 541519 recipients at Interior hold very large award totals, and BIA task orders go to several vendors under an IDIQ, so the field looks hard to beat. I found no incumbent for this specific requirement. |
+| set_aside_advantage | 10 | 0/4 | The set_aside and set_aside_code fields are null, so no set-aside is indicated. [a6ddec3385a54a7b8373f35f08d23f37] | No set-aside is shown, so Acme gets no advantage from one. |
+| contract_value_fit | 10 | 3/4 | A recent BIA/BIE 541519 delivery order to Akima Data Management was $1,227,142.16. [CONT_AWD_140A1627F0128_1450_140A1624D0036_1450]<br>Another recent BIA/BIE 541519 order to Chickasaw Service Solutions was $782,586.50. [CONT_AWD_140A1627F0129_1450_140A1624D0040_1450]<br>Acme's typical deal size is $500K to $10M. [capabilities] | The notice gives no value. Similar BIA awards cited here fall within Acme's typical range, but the scope uncertainty keeps this below 4. |
+| timeline_feasibility | 10 | 0/4 | The response deadline is 2026-12-04, 4 days after today, 2026-11-30. [a6ddec3385a54a7b8373f35f08d23f37] | The code-computed anchor is 0 because fewer than 5 days remain. |
+| agency_familiarity | 5 | 2/4 | Acme has subcontracted on an Interior bureau help desk and field IT support contract from 2019 to the present. [capabilities]<br>The buying office is the Bureau of Indian Affairs, Department of the Interior. [a6ddec3385a54a7b8373f35f08d23f37] | Acme has Interior experience, but its capabilities statement does not name BIA, so I treated this as the same department with a different or unconfirmed sub-agency. |
 
 **Risks**
 
-- Large primes dominate Interior 541519 awards (d41a6b8a-9d6a-0d28-7e24-989e31731aad-C).
-- BIA IT work appears to flow through the ITSS IDIQ, which the company may not hold (CONT_AWD_140A1627F0130_1450_140A1624D0041_1450).
-- The notice is unrestricted and gives only a title, so scope and value are unknown (a6ddec3385a54a7b8373f35f08d23f37).
-- Only 4 days remain to respond (a6ddec3385a54a7b8373f35f08d23f37).
+- Only 4 days remain before the response deadline (a6ddec3385a54a7b8373f35f08d23f37).
+- The notice gives no scope detail or value, so the capability and size fit are uncertain (a6ddec3385a54a7b8373f35f08d23f37).
+- Large recipients such as Accenture Federal Services and CACI lead Interior 541519 spending (d41a6b8a-9d6a-0d28-7e24-989e31731aad-C).
+- No set-aside is indicated, so competition is unrestricted (a6ddec3385a54a7b8373f35f08d23f37).
 
 **Open questions for the capture manager**
 
-- What does the full SAM.gov description say about scope, value, and any clearance requirements?
-- Does Acme hold, or can it team onto, the BIA ITSS IDIQ?
-- Is the Interior bureau in Acme's help desk subcontract BIA?
-- Can a capability statement be turned around by 2026-12-04?
+- Ask whether the full sources-sought document gives a scope, an estimated value and a set-aside plan.
+- Check whether this work is a follow-on to an existing BIA contract or task order, and who the incumbent is.
+- Confirm whether the Interior bureau in Acme's help desk subcontract is BIA.
+- Decide whether a short capability statement can be prepared within 4 days.
 
-**Reviewer:** NOT approved: check these before relying on this notice's ratings
+**Reviewer:** approved
 
-- timeline_feasibility: Only 4 days remain, so the sources-sought floor of 3 (which needs 5+ days) does not apply and the 'fewer than 5 days' anchor gives 0; lower the rating to 0 or justify the departure from the anchor.
+## 4. FIID Advanced Anti-Fraud and Risk-Modeling Proof of Concept [17878c50e7734edf9371b6c03f867aa5]
 
-## 5. FIID Advanced Anti-Fraud and Risk-Modeling Proof of Concept [17878c50e7734edf9371b6c03f867aa5]
-
-**Recommendation: NO-BID** · Score: 40.0 / 100 · Confidence: normal
+**Recommendation: NO-BID** · Score: 36.1 / 100 · Confidence: normal
 
 - Agency: HOMELAND SECURITY, DEPARTMENT OF / INFORMATION TECHNOLOGY DEVELOPMENT AND SUSTAINMENT [17878c50e7734edf9371b6c03f867aa5]
 - Type: Sources Sought · Solicitation: 70FA3127I00000002 [17878c50e7734edf9371b6c03f867aa5]
 - Response deadline: 2026-12-11 (11 days) [17878c50e7734edf9371b6c03f867aa5]
 - NAICS 541512 · Set-aside: none (full and open) [17878c50e7734edf9371b6c03f867aa5]
-- Why it was shortlisted: DHS anti-fraud and risk-modeling proof of concept (PSC DA10) leverages Acme's data engineering pipelines and dashboard experience from the defense logistics work. [capabilities] [17878c50e7734edf9371b6c03f867aa5]
+- Why it was shortlisted: The DHS anti-fraud and risk-modeling proof of concept calls for data engineering and analytics pipelines like Acme's defense logistics dashboards, though the modeling may go beyond its core. [capabilities] [17878c50e7734edf9371b6c03f867aa5]
 - SAM.gov: https://sam.gov/workspace/contract/opp/17878c50e7734edf9371b6c03f867aa5/view
 
-**What they are buying:** DHS (Information Technology Development and Sustainment office) has posted a Sources Sought notice for a proof of concept in advanced anti-fraud and risk modeling. Work would be performed in Washington, DC. The notice is a market-research step, and the vendor response is a capability statement. [17878c50e7734edf9371b6c03f867aa5]
+Score is rescaled over the rated factors (90/100 of the weight). Unrated: contract_value_fit.
+
+**What they are buying:** DHS (Information Technology Development and Sustainment office) has posted a Sources Sought notice for a proof of concept in advanced anti-fraud and risk modeling. The work is in Washington, DC, under NAICS 541512 and PSC DA10. The notice gives no scope detail or value, and it is full and open. [17878c50e7734edf9371b6c03f867aa5]
 
 | Factor | Weight | Rating | Evidence | Rationale |
 |---|---|---|---|---|
-| capability_fit | 30 | 2/4 | Notice is for a 'FIID Advanced Anti-Fraud and Risk-Modeling Proof of Concept' under NAICS 541512, PSC DA10. [17878c50e7734edf9371b6c03f867aa5]<br>Lists data engineering and reporting dashboards and custom API development, but no fraud analytics or risk modeling. [capabilities] | Data engineering and custom development overlap, but advanced fraud and risk modeling is not a named competency, so a teaming partner may be needed. |
-| past_performance | 20 | 2/4 | Defense logistics data dashboards (prime, 2022-2025, $2.1M) built reporting pipelines used by 600 analysts. [capabilities] | The data pipeline and analytics work is related, but it is smaller and in a different domain than fraud and risk modeling. |
-| competition | 15 | 0/4 | CACI is the top DHS recipient under NAICS 541512 at about $768.6M. [28eee911-76af-7147-f760-4ec5f90bec2d-C]<br>SAIC is the rank 3 DHS recipient under NAICS 541512 at about $580M. [20af0683-f17d-1f8f-38ee-2f11bd124559-C] | Large primes such as CACI and SAIC dominate this NAICS at DHS, and no incumbent for this specific work is identified. |
-| set_aside_advantage | 10 | 0/4 | The notice lists no set-aside (set_aside is null). [17878c50e7734edf9371b6c03f867aa5] | No set-aside is listed, so the field is not narrowed in the company's favor. |
-| contract_value_fit | 10 | 3/4 | A DHS report-automation delivery order was awarded at about $642K. [CONT_AWD_70RDA226FR0000072_7001_47QTCA19D00AB_4732]<br>Typical deal size is $500K to $10M. [capabilities] | The notice states no value. A proof of concept at DHS likely falls in the hundreds of thousands to low millions of dollars, which is near or slightly below the company's typical range. |
-| timeline_feasibility | 10 | 3/4 | Sources Sought notice with a response deadline of 2026-12-11, 11 days from today. [17878c50e7734edf9371b6c03f867aa5] | A sources-sought response needs only a capability statement, and 5 or more days remain. |
-| agency_familiarity | 5 | 0/4 | Past customers are a veterans health agency, an Interior bureau and a defense logistics office, with no DHS work listed. [capabilities] | The company names no DHS or DHS sub-agency work. |
+| capability_fit | 30 | 2/4 | Notice title is 'FIID Advanced Anti-Fraud and Risk-Modeling Proof of Concept' under NAICS 541512, PSC DA10. [17878c50e7734edf9371b6c03f867aa5]<br>Lists data engineering and reporting dashboards plus custom API development, but no named anti-fraud or risk-modeling analytics service. [capabilities] | Data engineering and custom development overlap, but fraud analytics and risk modeling is not a named competency, so a partner may be needed for that piece. |
+| past_performance | 20 | 2/4 | Past performance includes a $2.1M defense logistics data dashboards and reporting pipelines contract, which is related data work but not fraud or risk modeling. [capabilities] | Related data work in a different domain, with no fraud or risk-modeling contract listed. |
+| competition | 15 | 0/4 | CACI, Inc. - Federal ranks first for DHS under NAICS 541512 at about $768.6M. [28eee911-76af-7147-f760-4ec5f90bec2d-C]<br>SAIC ranks third at about $580.4M for DHS under NAICS 541512. [20af0683-f17d-1f8f-38ee-2f11bd124559-C] | The top DHS recipients for this NAICS include large primes such as CACI and SAIC. |
+| set_aside_advantage | 10 | 0/4 | The notice lists set_aside as null, so it is not restricted to any small business category. [17878c50e7734edf9371b6c03f867aa5] | Full and open, so the set-aside gives no advantage. |
+| contract_value_fit | 10 | null | — | The notice states no value, and the sampled DHS 541512 awards are too varied to support an estimate for this proof of concept. |
+| timeline_feasibility | 10 | 3/4 | Sources Sought with response deadline 2026-12-11, 11 days after today. [17878c50e7734edf9371b6c03f867aa5] | A sources-sought needs only a capability response, and the code-computed anchor is 3 or 4. |
+| agency_familiarity | 5 | 0/4 | Past performance names a veterans health agency, an Interior bureau and a defense logistics office, with no DHS customer. [capabilities] | The company names no history with DHS or its sub-agencies. |
 
 **Risks**
 
-- Fraud analytics and risk modeling is not a stated competency, so the company may need a teaming partner (capabilities).
-- Large primes dominate DHS 541512 awards (28eee911-76af-7147-f760-4ec5f90bec2d-C).
-- The notice is unrestricted, so the company has no set-aside edge (17878c50e7734edf9371b6c03f867aa5).
-- The company has no DHS past performance (capabilities).
+- Large primes dominate DHS 541512 spending, so a small firm would face strong competition (28eee911-76af-7147-f760-4ec5f90bec2d-C).
+- The notice is full and open, so there is no set-aside protection (17878c50e7734edf9371b6c03f867aa5).
+- Fraud and risk-modeling analytics is not a named capability, so a teaming partner may be needed (capabilities).
 
 **Open questions for the capture manager**
 
-- What does the full notice say about the technical scope, the expected value and any follow-on production contract?
-- Which DHS component runs the FIID program, and is there an incumbent or existing vehicle?
-- Is there a teaming partner with fraud and risk-modeling or machine-learning credentials?
-- Does the work require a clearance level above Secret?
+- What are the full scope, expected value and follow-on plan for this proof of concept, since the notice gives no detail?
+- Is there an incumbent or existing DHS fraud-analytics vehicle for this work?
+- Does the company have a teaming partner with fraud or risk-modeling experience?
+- Is a capability response worth submitting to get on DHS's radar?
 
 **Reviewer:** approved
+
+## 5. Fountainhead [f3142a61940f44bea4117d2d2bae91fd]
+
+**Recommendation: INSUFFICIENT_EVIDENCE** · Score: — / 100 · Confidence: low (3 factors unrated)
+
+- Agency: JUSTICE, DEPARTMENT OF / HEADQUATERS [f3142a61940f44bea4117d2d2bae91fd]
+- Type: Sources Sought · Solicitation: 15DDHQ-27-RFI-FABT02 [f3142a61940f44bea4117d2d2bae91fd]
+- Response deadline: 2026-12-24 (24 days) [f3142a61940f44bea4117d2d2bae91fd]
+- NAICS 541512 · Set-aside: Small Business Set Aside - Total [f3142a61940f44bea4117d2d2bae91fd]
+- Why it was shortlisted: A DOJ small-business set-aside under IT PSC DA01 suits Acme's size and software development capabilities, but the title gives little scope detail, so it needs a closer look. [capabilities] [f3142a61940f44bea4117d2d2bae91fd]
+- SAM.gov: https://sam.gov/workspace/contract/opp/f3142a61940f44bea4117d2d2bae91fd/view
+
+Rated factors carry only 40/100 of the weight, so no score is given. A human needs to gather the missing evidence first.
+
+**What they are buying:** DOJ Headquarters posted a Sources Sought/RFI titled "Fountainhead" (solicitation 15DDHQ-27-RFI-FABT02) under NAICS 541512 and PSC DA01. It is a total small business set-aside. The notice has no description, scope, or value, so what DOJ wants to buy is unclear. [f3142a61940f44bea4117d2d2bae91fd]
+
+| Factor | Weight | Rating | Evidence | Rationale |
+|---|---|---|---|---|
+| capability_fit | 30 | null | — | The notice gives only a title, NAICS 541512 and PSC DA01, with no scope. NAICS 541512 is Acme's primary code, but I can't tell whether the work matches a named service. |
+| past_performance | 20 | null | — | Without a scope or value in the notice, I can't judge whether Acme's three listed contracts are comparable in kind or size. |
+| competition | 15 | 0/4 | Accenture Federal Services is the rank 1 DOJ recipient for NAICS 541512 at about $328.9M. [d41a6b8a-9d6a-0d28-7e24-989e31731aad-C]<br>BRYTECH INC received a $15.7M FBI delivery order under NAICS 541512 starting 2026-12-01. [CONT_AWD_15F06727F0000041_1549_GS35F575AA_4732] | A large prime, Accenture Federal Services, ranks first among DOJ recipients for NAICS 541512, so the 0 anchor applies. The records don't identify an incumbent for this specific requirement. |
+| set_aside_advantage | 10 | 2/4 | Set-aside is 'Small Business Set Aside - Total' (SBA). [f3142a61940f44bea4117d2d2bae91fd] | A total small business set-aside is the 2 anchor. Acme is a small business with no other socioeconomic certification. |
+| contract_value_fit | 10 | null | — | The notice has no value. The DOJ awards shown range from small orders to one $15.7M order for a different requirement, so they don't support an estimate. |
+| timeline_feasibility | 10 | 3/4 | Sources Sought posted 2026-11-24 with a response deadline of 2026-12-24. [f3142a61940f44bea4117d2d2bae91fd] | The code-computed anchor is 3 or 4. A Sources Sought needs only a capability response, and 24 days is just under the 30-day threshold for a 4, so I chose 3. |
+| agency_familiarity | 5 | 0/4 | Past performance names a veterans health agency, an Interior bureau and a defense logistics office, and no DOJ component. [capabilities] | The capabilities statement shows no history with DOJ or any DOJ sub-agency. |
+
+**Risks**
+
+- Accenture Federal Services is the rank 1 DOJ recipient for NAICS 541512 (d41a6b8a-9d6a-0d28-7e24-989e31731aad-C).
+- Acme has no DOJ past performance (capabilities).
+- The notice has no scope, value or place of performance, so fit is unverified (f3142a61940f44bea4117d2d2bae91fd).
+
+**Open questions for the capture manager**
+
+- What is "Fountainhead"? Check the SAM.gov attachments or contact the contracting office for the scope.
+- Is there an incumbent or a predecessor contract for this requirement?
+- What is the estimated value and period of performance?
+- Does the work match Acme's cloud, development, service desk or DevSecOps competencies, or does it need a teaming partner?
+- Is a capability response worth submitting to get on DOJ's radar, given the low-cost Sources Sought format?
+
+**Reviewer:** NOT approved: check these before relying on this notice's ratings
+
+- competition: A 0 requires a strong incumbent who recently won this work or large primes dominating, but the records show no incumbent for this requirement (the BRYTECH order is an unrelated FBI order) and only one top recipient, who also could not bid on a total small business set-aside, so re-rate nearer 2 (mixed field, no identified incumbent) or explain why 0 fits.
 
 ## Appendix: filtered out before ranking
 
