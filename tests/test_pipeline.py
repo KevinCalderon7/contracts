@@ -16,7 +16,7 @@ from agents.__main__ import as_of_datetime, fixtures_recorded_date
 from agents.agencies import usaspending_agency
 from agents.mcp_client import ToolClient
 from agents.pipeline import run_pipeline
-from agents.worker import ResearchWorker, research_all
+from agents.worker import ResearchWorker, research_all, timeline_anchor
 from schemas import FACTOR_WEIGHTS, CompanyProfile, FitRanking, Opportunity, Review
 
 NOW = datetime(2026, 12, 1, 12, 0, tzinfo=timezone.utc)
@@ -141,6 +141,28 @@ def test_worker_that_never_stops_calling_tools_fails_alone(fake_model):
     fake_model(always_call_tools=True)
     result = research(VA_NOTICE)
     assert result.assessment is None and "tool budget" in result.error
+
+
+@pytest.mark.parametrize(
+    "days, kind, expected",
+    [
+        (None, "Solicitation", "null"),
+        (3, "Sources Sought", "0 "),  # under 5 days beats the sources-sought floor
+        (4, "Solicitation", "0 "),
+        (7, "Sources Sought", "3 or 4"),
+        (9, "Solicitation", "1 "),
+        (10, "Solicitation", "2 "),
+        (30, "Combined Synopsis/Solicitation", "4 "),
+    ],
+)
+def test_timeline_anchor_follows_the_rubric(days, kind, expected):
+    assert timeline_anchor(days, kind).startswith(expected)
+
+
+def test_worker_prompt_carries_the_computed_timeline_anchor(fake_model):
+    model = fake_model()
+    research(VA_NOTICE)  # deadline 2026-12-20, 18 days after NOW
+    assert "timeline_feasibility anchor (computed in code from the rubric): 2 (18 days left" in model.worker_prompts[0]
 
 
 def test_agency_names_are_mapped_in_code():
