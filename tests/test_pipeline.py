@@ -11,12 +11,11 @@ from anthropic.types import Message, TextBlock, ToolUseBlock, Usage
 
 import llm
 import runlog
-from agents import worker as worker_mod
 from agents.__main__ import as_of_datetime, fixtures_recorded_date
 from agents.agencies import usaspending_agency
 from agents.mcp_client import ToolClient
 from agents.pipeline import run_pipeline
-from agents.worker import ResearchWorker, research_all, timeline_anchor
+from agents.worker import research_all, timeline_anchor
 from schemas import FACTOR_WEIGHTS, CompanyProfile, FitRanking, Opportunity, Review
 
 NOW = datetime(2026, 12, 1, 12, 0, tzinfo=timezone.utc)

@@ -10,7 +10,6 @@ os.environ["OFFLINE"] = "1"  # before any project import: config reads it at imp
 
 import asyncio  # noqa: E402
 import json  # noqa: E402
-import sys  # noqa: E402
 from pathlib import Path  # noqa: E402
 
 import runlog  # noqa: E402
@@ -22,7 +21,7 @@ RESULTS_DIR = Path(__file__).resolve().parent / "results"
 
 # Pass rate each suite needs. Code and safety must be perfect. Ranking labels are
 # judgment calls on a nondeterministic model, so one miss in five checks is allowed.
-# The full-run rates are starting points: calibrate them after the first real runs.
+# The full-run rates (citations, review) are set for a nondeterministic end-to-end run.
 THRESHOLDS = {
     "filters": 1.0,
     "scoring": 1.0,

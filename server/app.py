@@ -1,10 +1,10 @@
 """The MCP server instance and its read-only tools.
 
-Planned tools (all read-only, all external calls go through cache.py):
-  - search_opportunities  (SAM.gov Opportunities API)       - done
-  - get_award_history     (USAspending)                     - done
-  - get_top_competitors   (USAspending)                     - done
-  - load_skill            (returns a skills/<name>/SKILL.md) - done
+Tools (all read-only, all external calls go through cache.py):
+  - search_opportunities  (SAM.gov Opportunities API)
+  - get_award_history     (USAspending)
+  - get_top_competitors   (USAspending)
+  - load_skill            (returns a skills/<name>/SKILL.md)
 
 Errors are raised as ToolError with a message that tells the model what to do next.
 Note: in mcp>=2, the class formerly called FastMCP is named MCPServer.
